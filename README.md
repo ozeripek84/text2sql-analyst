@@ -1,4 +1,4 @@
-# text2sql-analyst
+# Text2SQL-Analyst-RAG
 
 People who need numbers from a data warehouse often cannot write SQL, and a language model that
 writes SQL for them can be wrong, or dangerous, without anyone noticing. This project answers plain
