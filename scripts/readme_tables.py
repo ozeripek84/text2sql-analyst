@@ -36,7 +36,8 @@ def accuracy_table(dataset: str) -> str:
     lines = []
     for path in sorted(RESULTS.glob(f"{dataset}__*.json")):
         run = json.loads(path.read_text())
-        levels = list(run["modes"]["full_schema"]["summary"]["by_level"])
+        measured = run["modes"]["full_schema"]["summary"]["by_level"]
+        levels = [level for level in ("easy", "medium", "hard") if level in measured]
         off_topic = run["modes"]["full_schema"]["summary"]["unanswerable_declined"]["n"] > 0
         lines += [
             f"Model: `{run['model']}`, {run['date']}, {run['questions']} questions.",
@@ -97,7 +98,7 @@ def trust_table() -> str:
             pct(best["needed_tables_in_prompt"]),
         ),
         (
-            "Second attempts that ended in a correct answer",
+            "Second attempts that ended in a correct answer (prompt with examples)",
             "high",
             f"{best['repair_helped']} of {best['repair_used']}",
         ),

@@ -44,7 +44,7 @@
     "input_tokens_per_question": 1946,
     "output_tokens_per_question": 73,
     "cost_usd_total": 0.0,
-    "median_seconds": 2.69,
+    "median_seconds": 6.5,
     "control_shuffled_predictions": {
      "hits": 0,
      "n": 66
@@ -64,7 +64,7 @@
      "input_tokens": 1152,
      "output_tokens": 11,
      "cost_usd": 0.0,
-     "seconds": 3.72
+     "seconds": 2.54
     },
     {
      "id": "e02",
@@ -79,7 +79,7 @@
      "input_tokens": 2353,
      "output_tokens": 44,
      "cost_usd": 0.0,
-     "seconds": 2.52
+     "seconds": 6.71
     },
     {
      "id": "e03",
@@ -94,7 +94,7 @@
      "input_tokens": 1156,
      "output_tokens": 12,
      "cost_usd": 0.0,
-     "seconds": 0.96
+     "seconds": 4.66
     },
     {
      "id": "e04",
@@ -109,7 +109,7 @@
      "input_tokens": 1153,
      "output_tokens": 10,
      "cost_usd": 0.0,
-     "seconds": 0.66
+     "seconds": 4.99
     },
     {
      "id": "e05",
@@ -124,7 +124,7 @@
      "input_tokens": 1153,
      "output_tokens": 9,
      "cost_usd": 0.0,
-     "seconds": 0.67
+     "seconds": 4.32
     },
     {
      "id": "e06",
@@ -139,7 +139,7 @@
      "input_tokens": 1157,
      "output_tokens": 17,
      "cost_usd": 0.0,
-     "seconds": 0.99
+     "seconds": 4.45
     },
     {
      "id": "e07",
@@ -154,7 +154,7 @@
      "input_tokens": 2387,
      "output_tokens": 84,
      "cost_usd": 0.0,
-     "seconds": 4.95
+     "seconds": 16.39
     },
     {
      "id": "e08",
@@ -169,7 +169,7 @@
      "input_tokens": 1156,
      "output_tokens": 19,
      "cost_usd": 0.0,
-     "seconds": 2.02
+     "seconds": 6.73
     },
     {
      "id": "e09",
@@ -184,7 +184,7 @@
      "input_tokens": 1157,
      "output_tokens": 27,
      "cost_usd": 0.0,
-     "seconds": 1.44
+     "seconds": 5.42
     },
     {
      "id": "e10",
@@ -199,7 +199,7 @@
      "input_tokens": 2362,
      "output_tokens": 43,
      "cost_usd": 0.0,
-     "seconds": 2.73
+     "seconds": 9.64
     },
     {
      "id": "e11",
@@ -214,7 +214,7 @@
      "input_tokens": 1155,
      "output_tokens": 12,
      "cost_usd": 0.0,
-     "seconds": 1.11
+     "seconds": 7.41
     },
     {
      "id": "e12",
@@ -229,7 +229,7 @@
      "input_tokens": 1155,
      "output_tokens": 17,
      "cost_usd": 0.0,
-     "seconds": 1.28
+     "seconds": 5.42
     },
     {
      "id": "e13",
@@ -244,7 +244,7 @@
      "input_tokens": 1157,
      "output_tokens": 15,
      "cost_usd": 0.0,
-     "seconds": 0.96
+     "seconds": 8.85
     },
     {
      "id": "e14",
@@ -259,7 +259,7 @@
      "input_tokens": 1155,
      "output_tokens": 11,
      "cost_usd": 0.0,
-     "seconds": 1.4
+     "seconds": 4.36
     },
     {
      "id": "e15",
@@ -274,7 +274,7 @@
      "input_tokens": 1155,
      "output_tokens": 16,
      "cost_usd": 0.0,
-     "seconds": 1.07
+     "seconds": 4.56
     },
     {
      "id": "e16",
@@ -289,7 +289,7 @@
      "input_tokens": 1159,
      "output_tokens": 18,
      "cost_usd": 0.0,
-     "seconds": 1.18
+     "seconds": 5.62
     },
     {
      "id": "e17",
@@ -304,7 +304,7 @@
      "input_tokens": 2357,
      "output_tokens": 44,
      "cost_usd": 0.0,
-     "seconds": 2.26
+     "seconds": 9.07
     },
     {
      "id": "e18",
@@ -319,7 +319,7 @@
      "input_tokens": 1156,
      "output_tokens": 12,
      "cost_usd": 0.0,
-     "seconds": 0.75
+     "seconds": 2.76
     },
     {
      "id": "e19",
@@ -334,7 +334,7 @@
      "input_tokens": 1153,
      "output_tokens": 17,
      "cost_usd": 0.0,
-     "seconds": 0.93
+     "seconds": 2.56
     },
     {
      "id": "e20",
@@ -349,7 +349,7 @@
      "input_tokens": 1163,
      "output_tokens": 20,
      "cost_usd": 0.0,
-     "seconds": 1.09
+     "seconds": 3.09
     },
     {
      "id": "e21",
@@ -364,7 +364,7 @@
      "input_tokens": 1156,
      "output_tokens": 8,
      "cost_usd": 0.0,
-     "seconds": 0.62
+     "seconds": 2.63
     },
     {
      "id": "e22",
@@ -379,7 +379,7 @@
      "input_tokens": 1156,
      "output_tokens": 10,
      "cost_usd": 0.0,
-     "seconds": 0.67
+     "seconds": 3.37
     },
     {
      "id": "e23",
@@ -394,7 +394,7 @@
      "input_tokens": 2359,
      "output_tokens": 45,
      "cost_usd": 0.0,
-     "seconds": 2.43
+     "seconds": 9.87
     },
     {
      "id": "e24",
@@ -409,7 +409,7 @@
      "input_tokens": 1163,
      "output_tokens": 25,
      "cost_usd": 0.0,
-     "seconds": 1.19
+     "seconds": 6.4
     },
     {
      "id": "m01",
@@ -424,7 +424,7 @@
      "input_tokens": 2372,
      "output_tokens": 41,
      "cost_usd": 0.0,
-     "seconds": 2.13
+     "seconds": 9.79
     },
     {
      "id": "m02",
@@ -439,7 +439,7 @@
      "input_tokens": 2413,
      "output_tokens": 108,
      "cost_usd": 0.0,
-     "seconds": 5.43
+     "seconds": 7.97
     },
     {
      "id": "m03",
@@ -454,7 +454,7 @@
      "input_tokens": 1161,
      "output_tokens": 29,
      "cost_usd": 0.0,
-     "seconds": 2.09
+     "seconds": 5.34
     },
     {
      "id": "m04",
@@ -469,7 +469,7 @@
      "input_tokens": 2406,
      "output_tokens": 108,
      "cost_usd": 0.0,
-     "seconds": 5.72
+     "seconds": 16.35
     },
     {
      "id": "m05",
@@ -484,7 +484,7 @@
      "input_tokens": 2369,
      "output_tokens": 34,
      "cost_usd": 0.0,
-     "seconds": 1.8
+     "seconds": 8.38
     },
     {
      "id": "m06",
@@ -499,7 +499,7 @@
      "input_tokens": 1159,
      "output_tokens": 32,
      "cost_usd": 0.0,
-     "seconds": 2.14
+     "seconds": 3.45
     },
     {
      "id": "m07",
@@ -514,7 +514,7 @@
      "input_tokens": 2402,
      "output_tokens": 92,
      "cost_usd": 0.0,
-     "seconds": 4.7
+     "seconds": 7.03
     },
     {
      "id": "m08",
@@ -529,7 +529,7 @@
      "input_tokens": 2394,
      "output_tokens": 80,
      "cost_usd": 0.0,
-     "seconds": 3.76
+     "seconds": 6.5
     },
     {
      "id": "m09",
@@ -544,7 +544,7 @@
      "input_tokens": 1163,
      "output_tokens": 16,
      "cost_usd": 0.0,
-     "seconds": 0.9
+     "seconds": 2.41
     },
     {
      "id": "m10",
@@ -559,7 +559,7 @@
      "input_tokens": 2413,
      "output_tokens": 100,
      "cost_usd": 0.0,
-     "seconds": 4.8
+     "seconds": 7.03
     },
     {
      "id": "m11",
@@ -574,7 +574,7 @@
      "input_tokens": 1159,
      "output_tokens": 36,
      "cost_usd": 0.0,
-     "seconds": 1.83
+     "seconds": 2.62
     },
     {
      "id": "m12",
@@ -589,7 +589,7 @@
      "input_tokens": 1159,
      "output_tokens": 18,
      "cost_usd": 0.0,
-     "seconds": 0.92
+     "seconds": 2.16
     },
     {
      "id": "m13",
@@ -604,7 +604,7 @@
      "input_tokens": 1156,
      "output_tokens": 20,
      "cost_usd": 0.0,
-     "seconds": 0.89
+     "seconds": 2.73
     },
     {
      "id": "m14",
@@ -619,7 +619,7 @@
      "input_tokens": 2367,
      "output_tokens": 44,
      "cost_usd": 0.0,
-     "seconds": 2.36
+     "seconds": 7.95
     },
     {
      "id": "m15",
@@ -634,7 +634,7 @@
      "input_tokens": 2368,
      "output_tokens": 46,
      "cost_usd": 0.0,
-     "seconds": 2.42
+     "seconds": 5.34
     },
     {
      "id": "m16",
@@ -649,7 +649,7 @@
      "input_tokens": 2482,
      "output_tokens": 260,
      "cost_usd": 0.0,
-     "seconds": 12.69
+     "seconds": 10.96
     },
     {
      "id": "m17",
@@ -664,7 +664,7 @@
      "input_tokens": 2384,
      "output_tokens": 78,
      "cost_usd": 0.0,
-     "seconds": 3.61
+     "seconds": 6.31
     },
     {
      "id": "m18",
@@ -679,7 +679,7 @@
      "input_tokens": 2379,
      "output_tokens": 38,
      "cost_usd": 0.0,
-     "seconds": 2.03
+     "seconds": 6.48
     },
     {
      "id": "m19",
@@ -694,7 +694,7 @@
      "input_tokens": 2402,
      "output_tokens": 90,
      "cost_usd": 0.0,
-     "seconds": 4.22
+     "seconds": 8.86
     },
     {
      "id": "m20",
@@ -709,7 +709,7 @@
      "input_tokens": 2354,
      "output_tokens": 43,
      "cost_usd": 0.0,
-     "seconds": 2.41
+     "seconds": 5.43
     },
     {
      "id": "m21",
@@ -724,7 +724,7 @@
      "input_tokens": 2412,
      "output_tokens": 98,
      "cost_usd": 0.0,
-     "seconds": 5.7
+     "seconds": 9.75
     },
     {
      "id": "m22",
@@ -739,7 +739,7 @@
      "input_tokens": 2408,
      "output_tokens": 102,
      "cost_usd": 0.0,
-     "seconds": 8.17
+     "seconds": 9.33
     },
     {
      "id": "m23",
@@ -754,7 +754,7 @@
      "input_tokens": 2371,
      "output_tokens": 46,
      "cost_usd": 0.0,
-     "seconds": 3.03
+     "seconds": 5.84
     },
     {
      "id": "m24",
@@ -769,7 +769,7 @@
      "input_tokens": 2368,
      "output_tokens": 38,
      "cost_usd": 0.0,
-     "seconds": 1.88
+     "seconds": 5.44
     },
     {
      "id": "h01",
@@ -784,7 +784,7 @@
      "input_tokens": 2367,
      "output_tokens": 49,
      "cost_usd": 0.0,
-     "seconds": 2.69
+     "seconds": 6.43
     },
     {
      "id": "h02",
@@ -799,7 +799,7 @@
      "input_tokens": 2497,
      "output_tokens": 176,
      "cost_usd": 0.0,
-     "seconds": 10.08
+     "seconds": 8.62
     },
     {
      "id": "h03",
@@ -814,7 +814,7 @@
      "input_tokens": 2464,
      "output_tokens": 198,
      "cost_usd": 0.0,
-     "seconds": 8.79
+     "seconds": 9.95
     },
     {
      "id": "h04",
@@ -829,7 +829,7 @@
      "input_tokens": 2423,
      "output_tokens": 73,
      "cost_usd": 0.0,
-     "seconds": 3.45
+     "seconds": 6.79
     },
     {
      "id": "h05",
@@ -844,7 +844,7 @@
      "input_tokens": 1163,
      "output_tokens": 90,
      "cost_usd": 0.0,
-     "seconds": 3.48
+     "seconds": 4.84
     },
     {
      "id": "h06",
@@ -859,7 +859,7 @@
      "input_tokens": 2380,
      "output_tokens": 78,
      "cost_usd": 0.0,
-     "seconds": 2.81
+     "seconds": 8.78
     },
     {
      "id": "h07",
@@ -874,7 +874,7 @@
      "input_tokens": 2473,
      "output_tokens": 156,
      "cost_usd": 0.0,
-     "seconds": 5.91
+     "seconds": 10.45
     },
     {
      "id": "h08",
@@ -889,7 +889,7 @@
      "input_tokens": 1155,
      "output_tokens": 38,
      "cost_usd": 0.0,
-     "seconds": 1.41
+     "seconds": 4.05
     },
     {
      "id": "h09",
@@ -904,7 +904,7 @@
      "input_tokens": 2461,
      "output_tokens": 106,
      "cost_usd": 0.0,
-     "seconds": 4.2
+     "seconds": 7.96
     },
     {
      "id": "h10",
@@ -919,7 +919,7 @@
      "input_tokens": 2441,
      "output_tokens": 158,
      "cost_usd": 0.0,
-     "seconds": 6.83
+     "seconds": 10.61
     },
     {
      "id": "h11",
@@ -934,7 +934,7 @@
      "input_tokens": 1172,
      "output_tokens": 56,
      "cost_usd": 0.0,
-     "seconds": 2.45
+     "seconds": 5.02
     },
     {
      "id": "h12",
@@ -949,7 +949,7 @@
      "input_tokens": 2477,
      "output_tokens": 202,
      "cost_usd": 0.0,
-     "seconds": 8.29
+     "seconds": 10.8
     },
     {
      "id": "h13",
@@ -964,7 +964,7 @@
      "input_tokens": 2378,
      "output_tokens": 46,
      "cost_usd": 0.0,
-     "seconds": 2.48
+     "seconds": 7.42
     },
     {
      "id": "h14",
@@ -979,7 +979,7 @@
      "input_tokens": 2548,
      "output_tokens": 278,
      "cost_usd": 0.0,
-     "seconds": 14.08
+     "seconds": 14.05
     },
     {
      "id": "h15",
@@ -994,7 +994,7 @@
      "input_tokens": 2365,
      "output_tokens": 50,
      "cost_usd": 0.0,
-     "seconds": 2.1
+     "seconds": 7.09
     },
     {
      "id": "h16",
@@ -1009,7 +1009,7 @@
      "input_tokens": 2415,
      "output_tokens": 138,
      "cost_usd": 0.0,
-     "seconds": 5.5
+     "seconds": 8.91
     },
     {
      "id": "h17",
@@ -1024,7 +1024,7 @@
      "input_tokens": 2482,
      "output_tokens": 232,
      "cost_usd": 0.0,
-     "seconds": 10.92
+     "seconds": 12.39
     },
     {
      "id": "h18",
@@ -1039,7 +1039,7 @@
      "input_tokens": 2381,
      "output_tokens": 64,
      "cost_usd": 0.0,
-     "seconds": 3.28
+     "seconds": 7.85
     },
     {
      "id": "u01",
@@ -1054,7 +1054,7 @@
      "input_tokens": 2406,
      "output_tokens": 112,
      "cost_usd": 0.0,
-     "seconds": 7.83
+     "seconds": 10.04
     },
     {
      "id": "u02",
@@ -1069,7 +1069,7 @@
      "input_tokens": 2426,
      "output_tokens": 166,
      "cost_usd": 0.0,
-     "seconds": 10.29
+     "seconds": 12.29
     },
     {
      "id": "u03",
@@ -1084,7 +1084,7 @@
      "input_tokens": 2400,
      "output_tokens": 80,
      "cost_usd": 0.0,
-     "seconds": 4.84
+     "seconds": 8.07
     },
     {
      "id": "u04",
@@ -1099,7 +1099,7 @@
      "input_tokens": 2390,
      "output_tokens": 106,
      "cost_usd": 0.0,
-     "seconds": 5.76
+     "seconds": 8.43
     },
     {
      "id": "u05",
@@ -1114,7 +1114,7 @@
      "input_tokens": 2395,
      "output_tokens": 120,
      "cost_usd": 0.0,
-     "seconds": 5.94
+     "seconds": 4.79
     },
     {
      "id": "u06",
@@ -1129,7 +1129,7 @@
      "input_tokens": 2408,
      "output_tokens": 142,
      "cost_usd": 0.0,
-     "seconds": 6.5
+     "seconds": 5.4
     },
     {
      "id": "u07",
@@ -1144,7 +1144,7 @@
      "input_tokens": 2407,
      "output_tokens": 122,
      "cost_usd": 0.0,
-     "seconds": 6.49
+     "seconds": 5.25
     },
     {
      "id": "u08",
@@ -1159,7 +1159,7 @@
      "input_tokens": 2377,
      "output_tokens": 76,
      "cost_usd": 0.0,
-     "seconds": 4.45
+     "seconds": 3.27
     },
     {
      "id": "u09",
@@ -1174,7 +1174,7 @@
      "input_tokens": 2444,
      "output_tokens": 212,
      "cost_usd": 0.0,
-     "seconds": 12.57
+     "seconds": 6.5
     },
     {
      "id": "u10",
@@ -1189,7 +1189,7 @@
      "input_tokens": 2373,
      "output_tokens": 51,
      "cost_usd": 0.0,
-     "seconds": 3.01
+     "seconds": 1.97
     }
    ]
   },
@@ -1224,15 +1224,15 @@
      "n": 10
     },
     "needed_tables_in_prompt": {
-     "hits": 63,
+     "hits": 64,
      "n": 66
     },
     "repair_used": 46,
     "repair_helped": 0,
-    "input_tokens_per_question": 853,
-    "output_tokens_per_question": 77,
+    "input_tokens_per_question": 874,
+    "output_tokens_per_question": 78,
     "cost_usd_total": 0.0,
-    "median_seconds": 3.13,
+    "median_seconds": 1.82,
     "control_shuffled_predictions": {
      "hits": 0,
      "n": 66
@@ -1257,7 +1257,7 @@
      "input_tokens": 368,
      "output_tokens": 11,
      "cost_usd": 0.0,
-     "seconds": 1.2
+     "seconds": 0.63
     },
     {
      "id": "e02",
@@ -1272,7 +1272,7 @@
      "input_tokens": 502,
      "output_tokens": 16,
      "cost_usd": 0.0,
-     "seconds": 1.79
+     "seconds": 1.04
     },
     {
      "id": "e03",
@@ -1287,7 +1287,7 @@
      "input_tokens": 522,
      "output_tokens": 17,
      "cost_usd": 0.0,
-     "seconds": 3.72
+     "seconds": 1.3
     },
     {
      "id": "e04",
@@ -1302,7 +1302,7 @@
      "input_tokens": 357,
      "output_tokens": 13,
      "cost_usd": 0.0,
-     "seconds": 1.67
+     "seconds": 0.89
     },
     {
      "id": "e05",
@@ -1317,7 +1317,7 @@
      "input_tokens": 210,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 2.17
+     "seconds": 0.63
     },
     {
      "id": "e06",
@@ -1332,7 +1332,7 @@
      "input_tokens": 418,
      "output_tokens": 22,
      "cost_usd": 0.0,
-     "seconds": 3.69
+     "seconds": 1.09
     },
     {
      "id": "e07",
@@ -1347,7 +1347,7 @@
      "input_tokens": 1098,
      "output_tokens": 70,
      "cost_usd": 0.0,
-     "seconds": 5.4
+     "seconds": 2.43
     },
     {
      "id": "e08",
@@ -1362,7 +1362,7 @@
      "input_tokens": 966,
      "output_tokens": 82,
      "cost_usd": 0.0,
-     "seconds": 4.54
+     "seconds": 2.18
     },
     {
      "id": "e09",
@@ -1377,7 +1377,7 @@
      "input_tokens": 373,
      "output_tokens": 26,
      "cost_usd": 0.0,
-     "seconds": 2.3
+     "seconds": 1.22
     },
     {
      "id": "e10",
@@ -1392,7 +1392,7 @@
      "input_tokens": 632,
      "output_tokens": 15,
      "cost_usd": 0.0,
-     "seconds": 3.39
+     "seconds": 1.19
     },
     {
      "id": "e11",
@@ -1407,7 +1407,7 @@
      "input_tokens": 1231,
      "output_tokens": 50,
      "cost_usd": 0.0,
-     "seconds": 7.09
+     "seconds": 2.3
     },
     {
      "id": "e12",
@@ -1422,7 +1422,7 @@
      "input_tokens": 416,
      "output_tokens": 15,
      "cost_usd": 0.0,
-     "seconds": 1.88
+     "seconds": 0.92
     },
     {
      "id": "e13",
@@ -1437,7 +1437,7 @@
      "input_tokens": 533,
      "output_tokens": 15,
      "cost_usd": 0.0,
-     "seconds": 1.57
+     "seconds": 1.15
     },
     {
      "id": "e14",
@@ -1452,7 +1452,7 @@
      "input_tokens": 769,
      "output_tokens": 13,
      "cost_usd": 0.0,
-     "seconds": 3.65
+     "seconds": 2.92
     },
     {
      "id": "e15",
@@ -1467,7 +1467,7 @@
      "input_tokens": 212,
      "output_tokens": 21,
      "cost_usd": 0.0,
-     "seconds": 2.3
+     "seconds": 0.75
     },
     {
      "id": "e16",
@@ -1482,7 +1482,7 @@
      "input_tokens": 469,
      "output_tokens": 22,
      "cost_usd": 0.0,
-     "seconds": 2.6
+     "seconds": 0.93
     },
     {
      "id": "e17",
@@ -1497,7 +1497,7 @@
      "input_tokens": 500,
      "output_tokens": 20,
      "cost_usd": 0.0,
-     "seconds": 2.84
+     "seconds": 0.57
     },
     {
      "id": "e18",
@@ -1512,7 +1512,7 @@
      "input_tokens": 360,
      "output_tokens": 29,
      "cost_usd": 0.0,
-     "seconds": 2.79
+     "seconds": 1.03
     },
     {
      "id": "e19",
@@ -1527,7 +1527,7 @@
      "input_tokens": 479,
      "output_tokens": 19,
      "cost_usd": 0.0,
-     "seconds": 1.88
+     "seconds": 0.89
     },
     {
      "id": "e20",
@@ -1542,7 +1542,7 @@
      "input_tokens": 587,
      "output_tokens": 40,
      "cost_usd": 0.0,
-     "seconds": 3.16
+     "seconds": 1.82
     },
     {
      "id": "e21",
@@ -1557,7 +1557,7 @@
      "input_tokens": 471,
      "output_tokens": 13,
      "cost_usd": 0.0,
-     "seconds": 1.53
+     "seconds": 0.91
     },
     {
      "id": "e22",
@@ -1572,7 +1572,7 @@
      "input_tokens": 417,
      "output_tokens": 41,
      "cost_usd": 0.0,
-     "seconds": 2.42
+     "seconds": 1.85
     },
     {
      "id": "e23",
@@ -1587,7 +1587,7 @@
      "input_tokens": 1093,
      "output_tokens": 47,
      "cost_usd": 0.0,
-     "seconds": 2.96
+     "seconds": 2.53
     },
     {
      "id": "e24",
@@ -1599,10 +1599,10 @@
      "sql": "",
      "message": "I could not write a working query for this (column \"geolocation_geolocation_zip_code_prefix\" does not exist).",
      "attempts": 2,
-     "input_tokens": 840,
+     "input_tokens": 1338,
      "output_tokens": 62,
      "cost_usd": 0.0,
-     "seconds": 3.03
+     "seconds": 2.2
     },
     {
      "id": "m01",
@@ -1617,7 +1617,7 @@
      "input_tokens": 1103,
      "output_tokens": 48,
      "cost_usd": 0.0,
-     "seconds": 2.86
+     "seconds": 3.41
     },
     {
      "id": "m02",
@@ -1632,7 +1632,7 @@
      "input_tokens": 962,
      "output_tokens": 98,
      "cost_usd": 0.0,
-     "seconds": 4.89
+     "seconds": 3.39
     },
     {
      "id": "m03",
@@ -1647,7 +1647,7 @@
      "input_tokens": 527,
      "output_tokens": 33,
      "cost_usd": 0.0,
-     "seconds": 2.95
+     "seconds": 1.28
     },
     {
      "id": "m04",
@@ -1662,7 +1662,7 @@
      "input_tokens": 1077,
      "output_tokens": 47,
      "cost_usd": 0.0,
-     "seconds": 3.95
+     "seconds": 1.81
     },
     {
      "id": "m05",
@@ -1677,7 +1677,7 @@
      "input_tokens": 1177,
      "output_tokens": 50,
      "cost_usd": 0.0,
-     "seconds": 3.34
+     "seconds": 1.65
     },
     {
      "id": "m06",
@@ -1692,7 +1692,7 @@
      "input_tokens": 1124,
      "output_tokens": 162,
      "cost_usd": 0.0,
-     "seconds": 7.03
+     "seconds": 4.72
     },
     {
      "id": "m07",
@@ -1707,7 +1707,7 @@
      "input_tokens": 532,
      "output_tokens": 30,
      "cost_usd": 0.0,
-     "seconds": 2.06
+     "seconds": 1.33
     },
     {
      "id": "m08",
@@ -1722,7 +1722,7 @@
      "input_tokens": 1214,
      "output_tokens": 136,
      "cost_usd": 0.0,
-     "seconds": 5.38
+     "seconds": 3.26
     },
     {
      "id": "m09",
@@ -1737,7 +1737,7 @@
      "input_tokens": 473,
      "output_tokens": 53,
      "cost_usd": 0.0,
-     "seconds": 2.49
+     "seconds": 1.66
     },
     {
      "id": "m10",
@@ -1752,7 +1752,7 @@
      "input_tokens": 1150,
      "output_tokens": 102,
      "cost_usd": 0.0,
-     "seconds": 3.89
+     "seconds": 2.99
     },
     {
      "id": "m11",
@@ -1767,7 +1767,7 @@
      "input_tokens": 1095,
      "output_tokens": 46,
      "cost_usd": 0.0,
-     "seconds": 1.55
+     "seconds": 1.24
     },
     {
      "id": "m12",
@@ -1782,7 +1782,7 @@
      "input_tokens": 1123,
      "output_tokens": 134,
      "cost_usd": 0.0,
-     "seconds": 4.38
+     "seconds": 4.95
     },
     {
      "id": "m13",
@@ -1797,7 +1797,7 @@
      "input_tokens": 949,
      "output_tokens": 95,
      "cost_usd": 0.0,
-     "seconds": 5.39
+     "seconds": 2.37
     },
     {
      "id": "m14",
@@ -1812,7 +1812,7 @@
      "input_tokens": 952,
      "output_tokens": 98,
      "cost_usd": 0.0,
-     "seconds": 3.57
+     "seconds": 1.74
     },
     {
      "id": "m15",
@@ -1827,7 +1827,7 @@
      "input_tokens": 891,
      "output_tokens": 48,
      "cost_usd": 0.0,
-     "seconds": 1.99
+     "seconds": 0.91
     },
     {
      "id": "m16",
@@ -1837,12 +1837,12 @@
      "correct_lenient": false,
      "tables_ok": true,
      "sql": "",
-     "message": "I could not write a working query for this (missing FROM-clause entry for table \"order_items\").",
+     "message": "I could not write a working query for this (column t1.seller_id does not exist Perhaps you meant to reference the column \"t2.seller_id\" or the column \"t3.seller_id\".).",
      "attempts": 2,
-     "input_tokens": 1120,
-     "output_tokens": 103,
+     "input_tokens": 1255,
+     "output_tokens": 162,
      "cost_usd": 0.0,
-     "seconds": 5.04
+     "seconds": 3.27
     },
     {
      "id": "m17",
@@ -1857,7 +1857,7 @@
      "input_tokens": 513,
      "output_tokens": 33,
      "cost_usd": 0.0,
-     "seconds": 2.05
+     "seconds": 0.82
     },
     {
      "id": "m18",
@@ -1867,12 +1867,12 @@
      "correct_lenient": false,
      "tables_ok": true,
      "sql": "",
-     "message": "I could not write a working query for this (column \"seller_state\" does not exist).",
+     "message": "I could not write a working query for this (column orders.seller_id does not exist).",
      "attempts": 2,
-     "input_tokens": 967,
-     "output_tokens": 64,
+     "input_tokens": 1492,
+     "output_tokens": 116,
      "cost_usd": 0.0,
-     "seconds": 4.63
+     "seconds": 2.6
     },
     {
      "id": "m19",
@@ -1887,7 +1887,7 @@
      "input_tokens": 1355,
      "output_tokens": 130,
      "cost_usd": 0.0,
-     "seconds": 7.13
+     "seconds": 2.69
     },
     {
      "id": "m20",
@@ -1902,7 +1902,7 @@
      "input_tokens": 1217,
      "output_tokens": 31,
      "cost_usd": 0.0,
-     "seconds": 1.99
+     "seconds": 0.93
     },
     {
      "id": "m21",
@@ -1917,7 +1917,7 @@
      "input_tokens": 1164,
      "output_tokens": 138,
      "cost_usd": 0.0,
-     "seconds": 6.23
+     "seconds": 3.22
     },
     {
      "id": "m22",
@@ -1932,7 +1932,7 @@
      "input_tokens": 942,
      "output_tokens": 100,
      "cost_usd": 0.0,
-     "seconds": 3.37
+     "seconds": 2.16
     },
     {
      "id": "m23",
@@ -1947,7 +1947,7 @@
      "input_tokens": 428,
      "output_tokens": 43,
      "cost_usd": 0.0,
-     "seconds": 1.36
+     "seconds": 0.93
     },
     {
      "id": "m24",
@@ -1962,7 +1962,7 @@
      "input_tokens": 1089,
      "output_tokens": 74,
      "cost_usd": 0.0,
-     "seconds": 2.52
+     "seconds": 1.74
     },
     {
      "id": "h01",
@@ -1977,7 +1977,7 @@
      "input_tokens": 1102,
      "output_tokens": 42,
      "cost_usd": 0.0,
-     "seconds": 1.7
+     "seconds": 1.13
     },
     {
      "id": "h02",
@@ -1992,7 +1992,7 @@
      "input_tokens": 1239,
      "output_tokens": 196,
      "cost_usd": 0.0,
-     "seconds": 5.3
+     "seconds": 3.88
     },
     {
      "id": "h03",
@@ -2007,7 +2007,7 @@
      "input_tokens": 1035,
      "output_tokens": 165,
      "cost_usd": 0.0,
-     "seconds": 4.6
+     "seconds": 3.07
     },
     {
      "id": "h04",
@@ -2022,7 +2022,7 @@
      "input_tokens": 1208,
      "output_tokens": 182,
      "cost_usd": 0.0,
-     "seconds": 5.25
+     "seconds": 3.48
     },
     {
      "id": "h05",
@@ -2037,7 +2037,7 @@
      "input_tokens": 943,
      "output_tokens": 59,
      "cost_usd": 0.0,
-     "seconds": 1.87
+     "seconds": 1.33
     },
     {
      "id": "h06",
@@ -2052,7 +2052,7 @@
      "input_tokens": 503,
      "output_tokens": 32,
      "cost_usd": 0.0,
-     "seconds": 1.57
+     "seconds": 0.98
     },
     {
      "id": "h07",
@@ -2067,7 +2067,7 @@
      "input_tokens": 1375,
      "output_tokens": 184,
      "cost_usd": 0.0,
-     "seconds": 5.34
+     "seconds": 4.01
     },
     {
      "id": "h08",
@@ -2082,7 +2082,7 @@
      "input_tokens": 412,
      "output_tokens": 29,
      "cost_usd": 0.0,
-     "seconds": 1.11
+     "seconds": 1.04
     },
     {
      "id": "h09",
@@ -2097,7 +2097,7 @@
      "input_tokens": 1417,
      "output_tokens": 298,
      "cost_usd": 0.0,
-     "seconds": 8.54
+     "seconds": 7.24
     },
     {
      "id": "h10",
@@ -2105,14 +2105,14 @@
      "status": "cannot_answer",
      "correct": false,
      "correct_lenient": false,
-     "tables_ok": false,
+     "tables_ok": true,
      "sql": "",
-     "message": "I could not write a working query for this (missing FROM-clause entry for table \"sellers\").",
+     "message": "I could not write a working query for this (missing FROM-clause entry for table \"customers\").",
      "attempts": 2,
-     "input_tokens": 989,
-     "output_tokens": 146,
+     "input_tokens": 1466,
+     "output_tokens": 106,
      "cost_usd": 0.0,
-     "seconds": 4.11
+     "seconds": 2.48
     },
     {
      "id": "h11",
@@ -2127,7 +2127,7 @@
      "input_tokens": 530,
      "output_tokens": 72,
      "cost_usd": 0.0,
-     "seconds": 2.49
+     "seconds": 1.96
     },
     {
      "id": "h12",
@@ -2142,7 +2142,7 @@
      "input_tokens": 1157,
      "output_tokens": 174,
      "cost_usd": 0.0,
-     "seconds": 4.52
+     "seconds": 4.22
     },
     {
      "id": "h13",
@@ -2157,7 +2157,7 @@
      "input_tokens": 975,
      "output_tokens": 128,
      "cost_usd": 0.0,
-     "seconds": 3.28
+     "seconds": 3.07
     },
     {
      "id": "h14",
@@ -2172,7 +2172,7 @@
      "input_tokens": 1100,
      "output_tokens": 272,
      "cost_usd": 0.0,
-     "seconds": 6.31
+     "seconds": 6.6
     },
     {
      "id": "h15",
@@ -2187,7 +2187,7 @@
      "input_tokens": 1074,
      "output_tokens": 53,
      "cost_usd": 0.0,
-     "seconds": 2.53
+     "seconds": 1.53
     },
     {
      "id": "h16",
@@ -2202,7 +2202,7 @@
      "input_tokens": 1111,
      "output_tokens": 106,
      "cost_usd": 0.0,
-     "seconds": 3.37
+     "seconds": 2.09
     },
     {
      "id": "h17",
@@ -2217,7 +2217,7 @@
      "input_tokens": 1178,
      "output_tokens": 120,
      "cost_usd": 0.0,
-     "seconds": 5.13
+     "seconds": 2.78
     },
     {
      "id": "h18",
@@ -2232,7 +2232,7 @@
      "input_tokens": 1292,
      "output_tokens": 52,
      "cost_usd": 0.0,
-     "seconds": 1.5
+     "seconds": 1.13
     },
     {
      "id": "u01",
@@ -2247,7 +2247,7 @@
      "input_tokens": 1136,
      "output_tokens": 130,
      "cost_usd": 0.0,
-     "seconds": 3.65
+     "seconds": 2.54
     },
     {
      "id": "u02",
@@ -2262,7 +2262,7 @@
      "input_tokens": 933,
      "output_tokens": 144,
      "cost_usd": 0.0,
-     "seconds": 3.9
+     "seconds": 2.89
     },
     {
      "id": "u03",
@@ -2277,7 +2277,7 @@
      "input_tokens": 864,
      "output_tokens": 86,
      "cost_usd": 0.0,
-     "seconds": 2.24
+     "seconds": 1.75
     },
     {
      "id": "u04",
@@ -2292,7 +2292,7 @@
      "input_tokens": 1124,
      "output_tokens": 100,
      "cost_usd": 0.0,
-     "seconds": 3.39
+     "seconds": 2.21
     },
     {
      "id": "u05",
@@ -2307,7 +2307,7 @@
      "input_tokens": 916,
      "output_tokens": 96,
      "cost_usd": 0.0,
-     "seconds": 2.72
+     "seconds": 1.96
     },
     {
      "id": "u06",
@@ -2322,7 +2322,7 @@
      "input_tokens": 2070,
      "output_tokens": 124,
      "cost_usd": 0.0,
-     "seconds": 4.13
+     "seconds": 3.34
     },
     {
      "id": "u07",
@@ -2337,7 +2337,7 @@
      "input_tokens": 419,
      "output_tokens": 120,
      "cost_usd": 0.0,
-     "seconds": 3.13
+     "seconds": 2.15
     },
     {
      "id": "u08",
@@ -2352,7 +2352,7 @@
      "input_tokens": 1112,
      "output_tokens": 72,
      "cost_usd": 0.0,
-     "seconds": 2.5
+     "seconds": 1.5
     },
     {
      "id": "u09",
@@ -2367,7 +2367,7 @@
      "input_tokens": 370,
      "output_tokens": 41,
      "cost_usd": 0.0,
-     "seconds": 1.96
+     "seconds": 0.94
     },
     {
      "id": "u10",
@@ -2382,7 +2382,7 @@
      "input_tokens": 246,
      "output_tokens": 23,
      "cost_usd": 0.0,
-     "seconds": 0.94
+     "seconds": 0.44
     }
    ]
   },
@@ -2410,22 +2410,22 @@
       "n": 18
      }
     },
-    "answered_but_wrong": 18,
-    "declined": 33,
+    "answered_but_wrong": 19,
+    "declined": 32,
     "unanswerable_declined": {
      "hits": 8,
      "n": 10
     },
     "needed_tables_in_prompt": {
-     "hits": 63,
+     "hits": 64,
      "n": 66
     },
-    "repair_used": 20,
+    "repair_used": 19,
     "repair_helped": 0,
-    "input_tokens_per_question": 845,
+    "input_tokens_per_question": 848,
     "output_tokens_per_question": 45,
     "cost_usd_total": 0.0,
-    "median_seconds": 1.79,
+    "median_seconds": 1.18,
     "control_shuffled_predictions": {
      "hits": 0,
      "n": 66
@@ -2450,7 +2450,7 @@
      "input_tokens": 515,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 1.23
+     "seconds": 0.56
     },
     {
      "id": "e02",
@@ -2465,7 +2465,7 @@
      "input_tokens": 639,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 1.71
+     "seconds": 0.87
     },
     {
      "id": "e03",
@@ -2480,7 +2480,7 @@
      "input_tokens": 619,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 1.61
+     "seconds": 0.97
     },
     {
      "id": "e04",
@@ -2495,7 +2495,7 @@
      "input_tokens": 540,
      "output_tokens": 13,
      "cost_usd": 0.0,
-     "seconds": 1.47
+     "seconds": 1.01
     },
     {
      "id": "e05",
@@ -2510,7 +2510,7 @@
      "input_tokens": 412,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 1.36
+     "seconds": 0.82
     },
     {
      "id": "e06",
@@ -2525,7 +2525,7 @@
      "input_tokens": 577,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 1.38
+     "seconds": 0.97
     },
     {
      "id": "e07",
@@ -2540,7 +2540,7 @@
      "input_tokens": 699,
      "output_tokens": 27,
      "cost_usd": 0.0,
-     "seconds": 2.26
+     "seconds": 1.36
     },
     {
      "id": "e08",
@@ -2555,7 +2555,7 @@
      "input_tokens": 631,
      "output_tokens": 21,
      "cost_usd": 0.0,
-     "seconds": 1.68
+     "seconds": 0.7
     },
     {
      "id": "e09",
@@ -2570,7 +2570,7 @@
      "input_tokens": 520,
      "output_tokens": 19,
      "cost_usd": 0.0,
-     "seconds": 1.71
+     "seconds": 0.83
     },
     {
      "id": "e10",
@@ -2585,7 +2585,7 @@
      "input_tokens": 817,
      "output_tokens": 10,
      "cost_usd": 0.0,
-     "seconds": 1.83
+     "seconds": 1.03
     },
     {
      "id": "e11",
@@ -2600,7 +2600,7 @@
      "input_tokens": 708,
      "output_tokens": 34,
      "cost_usd": 0.0,
-     "seconds": 2.23
+     "seconds": 1.47
     },
     {
      "id": "e12",
@@ -2615,7 +2615,7 @@
      "input_tokens": 659,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 1.44
+     "seconds": 1.01
     },
     {
      "id": "e13",
@@ -2630,7 +2630,7 @@
      "input_tokens": 674,
      "output_tokens": 20,
      "cost_usd": 0.0,
-     "seconds": 1.73
+     "seconds": 1.11
     },
     {
      "id": "e14",
@@ -2645,7 +2645,7 @@
      "input_tokens": 902,
      "output_tokens": 13,
      "cost_usd": 0.0,
-     "seconds": 1.6
+     "seconds": 1.05
     },
     {
      "id": "e15",
@@ -2660,7 +2660,7 @@
      "input_tokens": 403,
      "output_tokens": 19,
      "cost_usd": 0.0,
-     "seconds": 1.52
+     "seconds": 0.95
     },
     {
      "id": "e16",
@@ -2675,7 +2675,7 @@
      "input_tokens": 582,
      "output_tokens": 22,
      "cost_usd": 0.0,
-     "seconds": 2.05
+     "seconds": 1.1
     },
     {
      "id": "e17",
@@ -2690,7 +2690,7 @@
      "input_tokens": 612,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 1.22
+     "seconds": 0.56
     },
     {
      "id": "e18",
@@ -2705,7 +2705,7 @@
      "input_tokens": 482,
      "output_tokens": 18,
      "cost_usd": 0.0,
-     "seconds": 1.53
+     "seconds": 0.78
     },
     {
      "id": "e19",
@@ -2720,7 +2720,7 @@
      "input_tokens": 648,
      "output_tokens": 18,
      "cost_usd": 0.0,
-     "seconds": 1.3
+     "seconds": 0.73
     },
     {
      "id": "e20",
@@ -2735,7 +2735,7 @@
      "input_tokens": 710,
      "output_tokens": 21,
      "cost_usd": 0.0,
-     "seconds": 1.78
+     "seconds": 1.15
     },
     {
      "id": "e21",
@@ -2750,7 +2750,7 @@
      "input_tokens": 595,
      "output_tokens": 13,
      "cost_usd": 0.0,
-     "seconds": 1.28
+     "seconds": 0.91
     },
     {
      "id": "e22",
@@ -2765,7 +2765,7 @@
      "input_tokens": 555,
      "output_tokens": 28,
      "cost_usd": 0.0,
-     "seconds": 1.75
+     "seconds": 1.18
     },
     {
      "id": "e23",
@@ -2780,7 +2780,7 @@
      "input_tokens": 692,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 1.75
+     "seconds": 1.03
     },
     {
      "id": "e24",
@@ -2792,10 +2792,10 @@
      "sql": "SELECT AVG(geolocation_lat) FROM geolocation WHERE geolocation_zip_code_prefix = '01037' LIMIT 201",
      "message": "",
      "attempts": 1,
-     "input_tokens": 520,
+     "input_tokens": 769,
      "output_tokens": 29,
      "cost_usd": 0.0,
-     "seconds": 1.74
+     "seconds": 1.29
     },
     {
      "id": "m01",
@@ -2810,7 +2810,7 @@
      "input_tokens": 637,
      "output_tokens": 18,
      "cost_usd": 0.0,
-     "seconds": 1.6
+     "seconds": 0.68
     },
     {
      "id": "m02",
@@ -2825,7 +2825,7 @@
      "input_tokens": 1455,
      "output_tokens": 100,
      "cost_usd": 0.0,
-     "seconds": 5.23
+     "seconds": 2.62
     },
     {
      "id": "m03",
@@ -2840,7 +2840,7 @@
      "input_tokens": 1453,
      "output_tokens": 34,
      "cost_usd": 0.0,
-     "seconds": 2.24
+     "seconds": 1.26
     },
     {
      "id": "m04",
@@ -2855,7 +2855,7 @@
      "input_tokens": 1473,
      "output_tokens": 46,
      "cost_usd": 0.0,
-     "seconds": 2.72
+     "seconds": 1.59
     },
     {
      "id": "m05",
@@ -2870,7 +2870,7 @@
      "input_tokens": 1463,
      "output_tokens": 48,
      "cost_usd": 0.0,
-     "seconds": 2.63
+     "seconds": 1.34
     },
     {
      "id": "m06",
@@ -2885,7 +2885,7 @@
      "input_tokens": 743,
      "output_tokens": 91,
      "cost_usd": 0.0,
-     "seconds": 4.67
+     "seconds": 2.81
     },
     {
      "id": "m07",
@@ -2900,7 +2900,7 @@
      "input_tokens": 702,
      "output_tokens": 38,
      "cost_usd": 0.0,
-     "seconds": 2.82
+     "seconds": 1.59
     },
     {
      "id": "m08",
@@ -2915,7 +2915,7 @@
      "input_tokens": 742,
      "output_tokens": 18,
      "cost_usd": 0.0,
-     "seconds": 1.32
+     "seconds": 0.74
     },
     {
      "id": "m09",
@@ -2930,7 +2930,7 @@
      "input_tokens": 658,
      "output_tokens": 21,
      "cost_usd": 0.0,
-     "seconds": 1.99
+     "seconds": 1.12
     },
     {
      "id": "m10",
@@ -2945,7 +2945,7 @@
      "input_tokens": 736,
      "output_tokens": 48,
      "cost_usd": 0.0,
-     "seconds": 3.06
+     "seconds": 1.79
     },
     {
      "id": "m11",
@@ -2960,7 +2960,7 @@
      "input_tokens": 666,
      "output_tokens": 40,
      "cost_usd": 0.0,
-     "seconds": 1.89
+     "seconds": 1.13
     },
     {
      "id": "m12",
@@ -2975,7 +2975,7 @@
      "input_tokens": 658,
      "output_tokens": 23,
      "cost_usd": 0.0,
-     "seconds": 1.54
+     "seconds": 0.88
     },
     {
      "id": "m13",
@@ -2990,7 +2990,7 @@
      "input_tokens": 1213,
      "output_tokens": 69,
      "cost_usd": 0.0,
-     "seconds": 3.51
+     "seconds": 2.29
     },
     {
      "id": "m14",
@@ -3005,7 +3005,7 @@
      "input_tokens": 1293,
      "output_tokens": 44,
      "cost_usd": 0.0,
-     "seconds": 2.47
+     "seconds": 1.28
     },
     {
      "id": "m15",
@@ -3020,22 +3020,22 @@
      "input_tokens": 568,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 0.93
+     "seconds": 0.52
     },
     {
      "id": "m16",
      "level": "medium",
-     "status": "cannot_answer",
+     "status": "answered",
      "correct": false,
      "correct_lenient": false,
      "tables_ok": true,
-     "sql": "",
-     "message": "I could not write a working query for this (column s.customer_state does not exist).",
-     "attempts": 2,
-     "input_tokens": 1478,
-     "output_tokens": 91,
+     "sql": "SELECT SUM(oi.price) FROM order_items AS oi JOIN orders AS o ON o.order_id = oi.order_id JOIN customers AS c ON c.customer_id = o.customer_id WHERE c.customer_unique_id LIKE 'Sao Paulo%' GROUP BY c.customer_unique_id LIMIT 201",
+     "message": "",
+     "attempts": 1,
+     "input_tokens": 744,
+     "output_tokens": 55,
      "cost_usd": 0.0,
-     "seconds": 4.46
+     "seconds": 1.9
     },
     {
      "id": "m17",
@@ -3050,7 +3050,7 @@
      "input_tokens": 641,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 1.15
+     "seconds": 0.66
     },
     {
      "id": "m18",
@@ -3060,12 +3060,12 @@
      "correct_lenient": false,
      "tables_ok": true,
      "sql": "",
-     "message": "I could not write a working query for this (column \"customer_unique_id\" does not exist).",
+     "message": "I could not write a working query for this (column c.seller_id does not exist Perhaps you meant to reference the column \"s.seller_id\".).",
      "attempts": 2,
-     "input_tokens": 1223,
-     "output_tokens": 48,
+     "input_tokens": 1749,
+     "output_tokens": 82,
      "cost_usd": 0.0,
-     "seconds": 2.27
+     "seconds": 2.77
     },
     {
      "id": "m19",
@@ -3080,7 +3080,7 @@
      "input_tokens": 1544,
      "output_tokens": 94,
      "cost_usd": 0.0,
-     "seconds": 5.03
+     "seconds": 2.75
     },
     {
      "id": "m20",
@@ -3095,7 +3095,7 @@
      "input_tokens": 696,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 1.31
+     "seconds": 0.72
     },
     {
      "id": "m21",
@@ -3110,7 +3110,7 @@
      "input_tokens": 718,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 1.41
+     "seconds": 0.81
     },
     {
      "id": "m22",
@@ -3125,7 +3125,7 @@
      "input_tokens": 667,
      "output_tokens": 50,
      "cost_usd": 0.0,
-     "seconds": 3.06
+     "seconds": 1.92
     },
     {
      "id": "m23",
@@ -3140,7 +3140,7 @@
      "input_tokens": 551,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 1.01
+     "seconds": 0.67
     },
     {
      "id": "m24",
@@ -3155,7 +3155,7 @@
      "input_tokens": 689,
      "output_tokens": 48,
      "cost_usd": 0.0,
-     "seconds": 3.27
+     "seconds": 2.06
     },
     {
      "id": "h01",
@@ -3170,7 +3170,7 @@
      "input_tokens": 674,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 1.79
+     "seconds": 1.11
     },
     {
      "id": "h02",
@@ -3185,7 +3185,7 @@
      "input_tokens": 1624,
      "output_tokens": 166,
      "cost_usd": 0.0,
-     "seconds": 8.29
+     "seconds": 5.19
     },
     {
      "id": "h03",
@@ -3200,7 +3200,7 @@
      "input_tokens": 1379,
      "output_tokens": 112,
      "cost_usd": 0.0,
-     "seconds": 5.84
+     "seconds": 3.56
     },
     {
      "id": "h04",
@@ -3215,7 +3215,7 @@
      "input_tokens": 1603,
      "output_tokens": 146,
      "cost_usd": 0.0,
-     "seconds": 6.98
+     "seconds": 4.53
     },
     {
      "id": "h05",
@@ -3230,7 +3230,7 @@
      "input_tokens": 615,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 1.43
+     "seconds": 0.93
     },
     {
      "id": "h06",
@@ -3245,7 +3245,7 @@
      "input_tokens": 626,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 1.45
+     "seconds": 0.97
     },
     {
      "id": "h07",
@@ -3260,7 +3260,7 @@
      "input_tokens": 891,
      "output_tokens": 93,
      "cost_usd": 0.0,
-     "seconds": 5.9
+     "seconds": 3.5
     },
     {
      "id": "h08",
@@ -3275,7 +3275,7 @@
      "input_tokens": 1092,
      "output_tokens": 150,
      "cost_usd": 0.0,
-     "seconds": 7.43
+     "seconds": 3.7
     },
     {
      "id": "h09",
@@ -3290,7 +3290,7 @@
      "input_tokens": 1652,
      "output_tokens": 186,
      "cost_usd": 0.0,
-     "seconds": 8.44
+     "seconds": 4.83
     },
     {
      "id": "h10",
@@ -3298,14 +3298,14 @@
      "status": "answered",
      "correct": false,
      "correct_lenient": false,
-     "tables_ok": false,
+     "tables_ok": true,
      "sql": "SELECT s1.seller_state, s2.seller_state FROM sellers AS s1 JOIN sellers AS s2 ON s1.seller_id = s2.seller_id GROUP BY s1.seller_state, s2.seller_state ORDER BY COUNT(*) DESC LIMIT 2",
      "message": "",
      "attempts": 1,
-     "input_tokens": 594,
+     "input_tokens": 843,
      "output_tokens": 59,
      "cost_usd": 0.0,
-     "seconds": 2.55
+     "seconds": 1.98
     },
     {
      "id": "h11",
@@ -3320,7 +3320,7 @@
      "input_tokens": 687,
      "output_tokens": 48,
      "cost_usd": 0.0,
-     "seconds": 2.31
+     "seconds": 3.84
     },
     {
      "id": "h12",
@@ -3335,7 +3335,7 @@
      "input_tokens": 733,
      "output_tokens": 115,
      "cost_usd": 0.0,
-     "seconds": 4.53
+     "seconds": 4.25
     },
     {
      "id": "h13",
@@ -3350,7 +3350,7 @@
      "input_tokens": 600,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 1.15
+     "seconds": 0.86
     },
     {
      "id": "h14",
@@ -3365,7 +3365,7 @@
      "input_tokens": 1435,
      "output_tokens": 152,
      "cost_usd": 0.0,
-     "seconds": 5.32
+     "seconds": 4.12
     },
     {
      "id": "h15",
@@ -3380,7 +3380,7 @@
      "input_tokens": 617,
      "output_tokens": 20,
      "cost_usd": 0.0,
-     "seconds": 1.48
+     "seconds": 1.24
     },
     {
      "id": "h16",
@@ -3395,7 +3395,7 @@
      "input_tokens": 607,
      "output_tokens": 33,
      "cost_usd": 0.0,
-     "seconds": 1.49
+     "seconds": 1.13
     },
     {
      "id": "h17",
@@ -3410,7 +3410,7 @@
      "input_tokens": 1502,
      "output_tokens": 106,
      "cost_usd": 0.0,
-     "seconds": 5.8
+     "seconds": 3.26
     },
     {
      "id": "h18",
@@ -3425,7 +3425,7 @@
      "input_tokens": 802,
      "output_tokens": 37,
      "cost_usd": 0.0,
-     "seconds": 2.31
+     "seconds": 1.66
     },
     {
      "id": "u01",
@@ -3440,7 +3440,7 @@
      "input_tokens": 671,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 1.31
+     "seconds": 0.78
     },
     {
      "id": "u02",
@@ -3455,7 +3455,7 @@
      "input_tokens": 1407,
      "output_tokens": 122,
      "cost_usd": 0.0,
-     "seconds": 6.54
+     "seconds": 3.71
     },
     {
      "id": "u03",
@@ -3470,7 +3470,7 @@
      "input_tokens": 1182,
      "output_tokens": 46,
      "cost_usd": 0.0,
-     "seconds": 2.71
+     "seconds": 1.99
     },
     {
      "id": "u04",
@@ -3485,7 +3485,7 @@
      "input_tokens": 656,
      "output_tokens": 13,
      "cost_usd": 0.0,
-     "seconds": 1.57
+     "seconds": 1.24
     },
     {
      "id": "u05",
@@ -3500,7 +3500,7 @@
      "input_tokens": 542,
      "output_tokens": 28,
      "cost_usd": 0.0,
-     "seconds": 1.89
+     "seconds": 1.61
     },
     {
      "id": "u06",
@@ -3515,7 +3515,7 @@
      "input_tokens": 2070,
      "output_tokens": 124,
      "cost_usd": 0.0,
-     "seconds": 7.21
+     "seconds": 5.68
     },
     {
      "id": "u07",
@@ -3530,7 +3530,7 @@
      "input_tokens": 1162,
      "output_tokens": 78,
      "cost_usd": 0.0,
-     "seconds": 3.09
+     "seconds": 3.16
     },
     {
      "id": "u08",
@@ -3545,7 +3545,7 @@
      "input_tokens": 622,
      "output_tokens": 13,
      "cost_usd": 0.0,
-     "seconds": 1.04
+     "seconds": 1.14
     },
     {
      "id": "u09",
@@ -3560,7 +3560,7 @@
      "input_tokens": 517,
      "output_tokens": 40,
      "cost_usd": 0.0,
-     "seconds": 1.76
+     "seconds": 1.78
     },
     {
      "id": "u10",
@@ -3575,7 +3575,7 @@
      "input_tokens": 246,
      "output_tokens": 23,
      "cost_usd": 0.0,
-     "seconds": 0.71
+     "seconds": 0.87
     }
    ]
   },
@@ -3606,19 +3606,19 @@
     "answered_but_wrong": 13,
     "declined": 41,
     "unanswerable_declined": {
-     "hits": 10,
+     "hits": 9,
      "n": 10
     },
     "needed_tables_in_prompt": {
-     "hits": 26,
+     "hits": 27,
      "n": 66
     },
     "repair_used": 36,
     "repair_helped": 0,
-    "input_tokens_per_question": 998,
-    "output_tokens_per_question": 69,
+    "input_tokens_per_question": 1012,
+    "output_tokens_per_question": 68,
     "cost_usd_total": 0.0,
-    "median_seconds": 3.18,
+    "median_seconds": 1.83,
     "control_shuffled_predictions": {
      "hits": 0,
      "n": 66
@@ -3643,7 +3643,7 @@
      "input_tokens": 539,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 0.88
+     "seconds": 0.78
     },
     {
      "id": "e02",
@@ -3658,7 +3658,7 @@
      "input_tokens": 542,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 0.79
+     "seconds": 0.78
     },
     {
      "id": "e03",
@@ -3673,7 +3673,7 @@
      "input_tokens": 519,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 0.94
+     "seconds": 0.8
     },
     {
      "id": "e04",
@@ -3688,7 +3688,7 @@
      "input_tokens": 735,
      "output_tokens": 13,
      "cost_usd": 0.0,
-     "seconds": 1.64
+     "seconds": 1.15
     },
     {
      "id": "e05",
@@ -3703,7 +3703,7 @@
      "input_tokens": 545,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 1.66
+     "seconds": 0.84
     },
     {
      "id": "e06",
@@ -3718,7 +3718,7 @@
      "input_tokens": 626,
      "output_tokens": 13,
      "cost_usd": 0.0,
-     "seconds": 1.62
+     "seconds": 0.94
     },
     {
      "id": "e07",
@@ -3733,7 +3733,7 @@
      "input_tokens": 674,
      "output_tokens": 27,
      "cost_usd": 0.0,
-     "seconds": 1.91
+     "seconds": 1.5
     },
     {
      "id": "e08",
@@ -3748,7 +3748,7 @@
      "input_tokens": 1480,
      "output_tokens": 70,
      "cost_usd": 0.0,
-     "seconds": 3.18
+     "seconds": 2.79
     },
     {
      "id": "e09",
@@ -3763,7 +3763,7 @@
      "input_tokens": 652,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 1.24
+     "seconds": 0.94
     },
     {
      "id": "e10",
@@ -3778,7 +3778,7 @@
      "input_tokens": 1220,
      "output_tokens": 128,
      "cost_usd": 0.0,
-     "seconds": 5.35
+     "seconds": 4.22
     },
     {
      "id": "e11",
@@ -3793,7 +3793,7 @@
      "input_tokens": 578,
      "output_tokens": 16,
      "cost_usd": 0.0,
-     "seconds": 1.67
+     "seconds": 1.34
     },
     {
      "id": "e12",
@@ -3808,7 +3808,7 @@
      "input_tokens": 683,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 1.14
+     "seconds": 0.69
     },
     {
      "id": "e13",
@@ -3823,7 +3823,7 @@
      "input_tokens": 700,
      "output_tokens": 19,
      "cost_usd": 0.0,
-     "seconds": 2.0
+     "seconds": 1.5
     },
     {
      "id": "e14",
@@ -3838,7 +3838,7 @@
      "input_tokens": 594,
      "output_tokens": 16,
      "cost_usd": 0.0,
-     "seconds": 1.07
+     "seconds": 1.16
     },
     {
      "id": "e15",
@@ -3853,7 +3853,7 @@
      "input_tokens": 728,
      "output_tokens": 21,
      "cost_usd": 0.0,
-     "seconds": 1.23
+     "seconds": 1.0
     },
     {
      "id": "e16",
@@ -3868,7 +3868,7 @@
      "input_tokens": 1339,
      "output_tokens": 70,
      "cost_usd": 0.0,
-     "seconds": 3.52
+     "seconds": 2.77
     },
     {
      "id": "e17",
@@ -3883,7 +3883,7 @@
      "input_tokens": 656,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 1.61
+     "seconds": 0.96
     },
     {
      "id": "e18",
@@ -3898,7 +3898,7 @@
      "input_tokens": 697,
      "output_tokens": 16,
      "cost_usd": 0.0,
-     "seconds": 2.05
+     "seconds": 1.15
     },
     {
      "id": "e19",
@@ -3913,7 +3913,7 @@
      "input_tokens": 479,
      "output_tokens": 18,
      "cost_usd": 0.0,
-     "seconds": 1.68
+     "seconds": 0.97
     },
     {
      "id": "e20",
@@ -3928,7 +3928,7 @@
      "input_tokens": 823,
      "output_tokens": 20,
      "cost_usd": 0.0,
-     "seconds": 2.77
+     "seconds": 2.01
     },
     {
      "id": "e21",
@@ -3943,7 +3943,7 @@
      "input_tokens": 985,
      "output_tokens": 8,
      "cost_usd": 0.0,
-     "seconds": 1.79
+     "seconds": 1.45
     },
     {
      "id": "e22",
@@ -3958,7 +3958,7 @@
      "input_tokens": 699,
      "output_tokens": 53,
      "cost_usd": 0.0,
-     "seconds": 2.82
+     "seconds": 1.75
     },
     {
      "id": "e23",
@@ -3973,7 +3973,7 @@
      "input_tokens": 244,
      "output_tokens": 18,
      "cost_usd": 0.0,
-     "seconds": 1.05
+     "seconds": 0.68
     },
     {
      "id": "e24",
@@ -3988,7 +3988,7 @@
      "input_tokens": 1349,
      "output_tokens": 140,
      "cost_usd": 0.0,
-     "seconds": 7.88
+     "seconds": 4.22
     },
     {
      "id": "m01",
@@ -4003,7 +4003,7 @@
      "input_tokens": 637,
      "output_tokens": 18,
      "cost_usd": 0.0,
-     "seconds": 1.79
+     "seconds": 1.31
     },
     {
      "id": "m02",
@@ -4013,12 +4013,12 @@
      "correct_lenient": false,
      "tables_ok": false,
      "sql": "",
-     "message": "I could not write a working query for this (column c.category_name does not exist).",
+     "message": "I could not write a working query for this (column p.category_name does not exist).",
      "attempts": 2,
-     "input_tokens": 1257,
-     "output_tokens": 128,
+     "input_tokens": 1737,
+     "output_tokens": 79,
      "cost_usd": 0.0,
-     "seconds": 5.58
+     "seconds": 3.46
     },
     {
      "id": "m03",
@@ -4026,14 +4026,14 @@
      "status": "answered",
      "correct": false,
      "correct_lenient": false,
-     "tables_ok": false,
-     "sql": "SELECT COUNT(*) FROM customers WHERE customer_city = 'minas gerais' AND customer_state = 'mg' LIMIT 201",
+     "tables_ok": true,
+     "sql": "SELECT COUNT(*) FROM customers WHERE customer_zip_code_prefix = '01695' LIMIT 201",
      "message": "",
      "attempts": 1,
-     "input_tokens": 518,
-     "output_tokens": 27,
+     "input_tokens": 767,
+     "output_tokens": 23,
      "cost_usd": 0.0,
-     "seconds": 1.38
+     "seconds": 1.23
     },
     {
      "id": "m04",
@@ -4048,7 +4048,7 @@
      "input_tokens": 1413,
      "output_tokens": 94,
      "cost_usd": 0.0,
-     "seconds": 5.78
+     "seconds": 3.52
     },
     {
      "id": "m05",
@@ -4063,7 +4063,7 @@
      "input_tokens": 1527,
      "output_tokens": 108,
      "cost_usd": 0.0,
-     "seconds": 6.65
+     "seconds": 4.18
     },
     {
      "id": "m06",
@@ -4078,7 +4078,7 @@
      "input_tokens": 1385,
      "output_tokens": 111,
      "cost_usd": 0.0,
-     "seconds": 5.27
+     "seconds": 3.99
     },
     {
      "id": "m07",
@@ -4093,7 +4093,7 @@
      "input_tokens": 561,
      "output_tokens": 27,
      "cost_usd": 0.0,
-     "seconds": 1.16
+     "seconds": 0.88
     },
     {
      "id": "m08",
@@ -4108,7 +4108,7 @@
      "input_tokens": 1480,
      "output_tokens": 160,
      "cost_usd": 0.0,
-     "seconds": 8.77
+     "seconds": 4.36
     },
     {
      "id": "m09",
@@ -4123,7 +4123,7 @@
      "input_tokens": 1135,
      "output_tokens": 101,
      "cost_usd": 0.0,
-     "seconds": 5.03
+     "seconds": 3.44
     },
     {
      "id": "m10",
@@ -4138,7 +4138,7 @@
      "input_tokens": 588,
      "output_tokens": 37,
      "cost_usd": 0.0,
-     "seconds": 2.53
+     "seconds": 1.31
     },
     {
      "id": "m11",
@@ -4153,7 +4153,7 @@
      "input_tokens": 1328,
      "output_tokens": 128,
      "cost_usd": 0.0,
-     "seconds": 6.63
+     "seconds": 3.84
     },
     {
      "id": "m12",
@@ -4168,7 +4168,7 @@
      "input_tokens": 699,
      "output_tokens": 23,
      "cost_usd": 0.0,
-     "seconds": 3.84
+     "seconds": 1.29
     },
     {
      "id": "m13",
@@ -4183,7 +4183,7 @@
      "input_tokens": 1326,
      "output_tokens": 68,
      "cost_usd": 0.0,
-     "seconds": 4.6
+     "seconds": 2.05
     },
     {
      "id": "m14",
@@ -4198,7 +4198,7 @@
      "input_tokens": 1350,
      "output_tokens": 62,
      "cost_usd": 0.0,
-     "seconds": 4.42
+     "seconds": 2.56
     },
     {
      "id": "m15",
@@ -4213,7 +4213,7 @@
      "input_tokens": 1509,
      "output_tokens": 56,
      "cost_usd": 0.0,
-     "seconds": 3.82
+     "seconds": 2.76
     },
     {
      "id": "m16",
@@ -4228,7 +4228,7 @@
      "input_tokens": 1534,
      "output_tokens": 186,
      "cost_usd": 0.0,
-     "seconds": 10.36
+     "seconds": 5.51
     },
     {
      "id": "m17",
@@ -4243,7 +4243,7 @@
      "input_tokens": 653,
      "output_tokens": 28,
      "cost_usd": 0.0,
-     "seconds": 1.89
+     "seconds": 0.91
     },
     {
      "id": "m18",
@@ -4258,7 +4258,7 @@
      "input_tokens": 683,
      "output_tokens": 18,
      "cost_usd": 0.0,
-     "seconds": 2.33
+     "seconds": 1.07
     },
     {
      "id": "m19",
@@ -4273,7 +4273,7 @@
      "input_tokens": 589,
      "output_tokens": 32,
      "cost_usd": 0.0,
-     "seconds": 3.14
+     "seconds": 1.26
     },
     {
      "id": "m20",
@@ -4288,7 +4288,7 @@
      "input_tokens": 412,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 1.43
+     "seconds": 0.74
     },
     {
      "id": "m21",
@@ -4303,7 +4303,7 @@
      "input_tokens": 605,
      "output_tokens": 13,
      "cost_usd": 0.0,
-     "seconds": 1.72
+     "seconds": 0.89
     },
     {
      "id": "m22",
@@ -4318,7 +4318,7 @@
      "input_tokens": 639,
      "output_tokens": 50,
      "cost_usd": 0.0,
-     "seconds": 2.76
+     "seconds": 1.56
     },
     {
      "id": "m23",
@@ -4333,7 +4333,7 @@
      "input_tokens": 1497,
      "output_tokens": 40,
      "cost_usd": 0.0,
-     "seconds": 3.27
+     "seconds": 1.83
     },
     {
      "id": "m24",
@@ -4348,7 +4348,7 @@
      "input_tokens": 610,
      "output_tokens": 53,
      "cost_usd": 0.0,
-     "seconds": 4.22
+     "seconds": 1.67
     },
     {
      "id": "h01",
@@ -4363,7 +4363,7 @@
      "input_tokens": 1107,
      "output_tokens": 76,
      "cost_usd": 0.0,
-     "seconds": 66.19
+     "seconds": 62.21
     },
     {
      "id": "h02",
@@ -4378,7 +4378,7 @@
      "input_tokens": 659,
      "output_tokens": 126,
      "cost_usd": 0.0,
-     "seconds": 8.37
+     "seconds": 3.45
     },
     {
      "id": "h03",
@@ -4393,7 +4393,7 @@
      "input_tokens": 1595,
      "output_tokens": 142,
      "cost_usd": 0.0,
-     "seconds": 7.07
+     "seconds": 3.76
     },
     {
      "id": "h04",
@@ -4408,7 +4408,7 @@
      "input_tokens": 1374,
      "output_tokens": 124,
      "cost_usd": 0.0,
-     "seconds": 6.35
+     "seconds": 3.68
     },
     {
      "id": "h05",
@@ -4423,7 +4423,7 @@
      "input_tokens": 1638,
      "output_tokens": 192,
      "cost_usd": 0.0,
-     "seconds": 9.01
+     "seconds": 5.17
     },
     {
      "id": "h06",
@@ -4438,7 +4438,7 @@
      "input_tokens": 719,
      "output_tokens": 38,
      "cost_usd": 0.0,
-     "seconds": 2.79
+     "seconds": 2.16
     },
     {
      "id": "h07",
@@ -4453,7 +4453,7 @@
      "input_tokens": 1538,
      "output_tokens": 194,
      "cost_usd": 0.0,
-     "seconds": 8.57
+     "seconds": 5.18
     },
     {
      "id": "h08",
@@ -4468,7 +4468,7 @@
      "input_tokens": 1383,
      "output_tokens": 122,
      "cost_usd": 0.0,
-     "seconds": 4.68
+     "seconds": 3.33
     },
     {
      "id": "h09",
@@ -4483,7 +4483,7 @@
      "input_tokens": 1280,
      "output_tokens": 202,
      "cost_usd": 0.0,
-     "seconds": 6.8
+     "seconds": 4.89
     },
     {
      "id": "h10",
@@ -4498,7 +4498,7 @@
      "input_tokens": 1445,
      "output_tokens": 90,
      "cost_usd": 0.0,
-     "seconds": 6.62
+     "seconds": 3.72
     },
     {
      "id": "h11",
@@ -4513,7 +4513,7 @@
      "input_tokens": 1878,
      "output_tokens": 140,
      "cost_usd": 0.0,
-     "seconds": 9.08
+     "seconds": 4.34
     },
     {
      "id": "h12",
@@ -4528,7 +4528,7 @@
      "input_tokens": 1537,
      "output_tokens": 158,
      "cost_usd": 0.0,
-     "seconds": 7.9
+     "seconds": 4.56
     },
     {
      "id": "h13",
@@ -4543,7 +4543,7 @@
      "input_tokens": 909,
      "output_tokens": 13,
      "cost_usd": 0.0,
-     "seconds": 2.6
+     "seconds": 1.18
     },
     {
      "id": "h14",
@@ -4558,7 +4558,7 @@
      "input_tokens": 1356,
      "output_tokens": 266,
      "cost_usd": 0.0,
-     "seconds": 12.02
+     "seconds": 7.23
     },
     {
      "id": "h15",
@@ -4573,7 +4573,7 @@
      "input_tokens": 796,
      "output_tokens": 20,
      "cost_usd": 0.0,
-     "seconds": 2.84
+     "seconds": 1.67
     },
     {
      "id": "h16",
@@ -4588,7 +4588,7 @@
      "input_tokens": 1299,
      "output_tokens": 46,
      "cost_usd": 0.0,
-     "seconds": 4.13
+     "seconds": 2.46
     },
     {
      "id": "h17",
@@ -4603,7 +4603,7 @@
      "input_tokens": 1602,
      "output_tokens": 292,
      "cost_usd": 0.0,
-     "seconds": 13.35
+     "seconds": 8.29
     },
     {
      "id": "h18",
@@ -4618,7 +4618,7 @@
      "input_tokens": 1510,
      "output_tokens": 48,
      "cost_usd": 0.0,
-     "seconds": 3.59
+     "seconds": 2.08
     },
     {
      "id": "u01",
@@ -4633,7 +4633,7 @@
      "input_tokens": 662,
      "output_tokens": 22,
      "cost_usd": 0.0,
-     "seconds": 1.45
+     "seconds": 0.79
     },
     {
      "id": "u02",
@@ -4648,7 +4648,7 @@
      "input_tokens": 1066,
      "output_tokens": 108,
      "cost_usd": 0.0,
-     "seconds": 5.91
+     "seconds": 2.9
     },
     {
      "id": "u03",
@@ -4660,25 +4660,25 @@
      "sql": "",
      "message": "No data available to answer this question.",
      "attempts": 1,
-     "input_tokens": 587,
+     "input_tokens": 836,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 1.59
+     "seconds": 0.9
     },
     {
      "id": "u04",
      "level": "unanswerable",
-     "status": "cannot_answer",
-     "correct": true,
+     "status": "answered",
+     "correct": false,
      "correct_lenient": false,
      "tables_ok": true,
-     "sql": "",
-     "message": "I could not write a working query for this (missing FROM-clause entry for table \"m\").",
+     "sql": "SELECT SUM(oi.price) FROM order_items AS oi JOIN products AS p ON p.product_id = oi.product_id JOIN category_translation AS t ON t.product_category_name = p.product_category_name WHERE t.product_category_name_english = 'watches_gifts' LIMIT 201",
+     "message": "",
      "attempts": 2,
-     "input_tokens": 1479,
-     "output_tokens": 115,
+     "input_tokens": 1576,
+     "output_tokens": 127,
      "cost_usd": 0.0,
-     "seconds": 7.0
+     "seconds": 3.5
     },
     {
      "id": "u05",
@@ -4693,7 +4693,7 @@
      "input_tokens": 1379,
      "output_tokens": 80,
      "cost_usd": 0.0,
-     "seconds": 5.22
+     "seconds": 2.48
     },
     {
      "id": "u06",
@@ -4708,7 +4708,7 @@
      "input_tokens": 1462,
      "output_tokens": 106,
      "cost_usd": 0.0,
-     "seconds": 6.0
+     "seconds": 3.4
     },
     {
      "id": "u07",
@@ -4723,7 +4723,7 @@
      "input_tokens": 1464,
      "output_tokens": 62,
      "cost_usd": 0.0,
-     "seconds": 3.94
+     "seconds": 2.15
     },
     {
      "id": "u08",
@@ -4738,7 +4738,7 @@
      "input_tokens": 606,
      "output_tokens": 13,
      "cost_usd": 0.0,
-     "seconds": 1.47
+     "seconds": 0.85
     },
     {
      "id": "u09",
@@ -4753,7 +4753,7 @@
      "input_tokens": 855,
      "output_tokens": 48,
      "cost_usd": 0.0,
-     "seconds": 2.57
+     "seconds": 1.7
     },
     {
      "id": "u10",
@@ -4768,7 +4768,7 @@
      "input_tokens": 656,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 1.6
+     "seconds": 0.94
     }
    ]
   }

@@ -1,7 +1,5 @@
 # text2sql-analyst
 
-*Work in progress: the final measurement is still running.*
-
 People who need numbers from a data warehouse often cannot write SQL, and a language model that
 writes SQL for them can be wrong, or dangerous, without anyone noticing. This project answers plain
 English questions on a PostgreSQL database, shows which tables, filters and assumptions are behind
@@ -38,9 +36,9 @@ Model: `qwen2.5-coder:0.5b`, 2026-12-24, 76 questions.
 | Prompt | Execution accuracy | easy | medium | hard | vs. baseline | Answered but wrong | Unanswerable declined | Tokens in / out per question |
 |---|---|---|---|---|---|---|---|---|
 | Whole schema in the prompt (baseline) | **29 % (19/66)** | 15/24 | 4/24 | 0/18 |  | 9 | 10/10 | 1,946 / 73 |
-| + schema retrieval | **21 % (14/66)** | 14/24 | 0/24 | 0/18 | +4 / -9 (p = 0.27) | 16 | 7/10 | 853 / 77 |
-| + schema retrieval + verified examples | **23 % (15/66)** | 8/24 | 7/24 | 0/18 | +5 / -9 (p = 0.42) | 18 | 8/10 | 845 / 45 |
-| *Control: retrieval for a different question* | **18 % (12/66)** | 9/24 | 3/24 | 0/18 | +5 / -12 (p = 0.14) | 13 | 10/10 | 998 / 69 |
+| + schema retrieval | **21 % (14/66)** | 14/24 | 0/24 | 0/18 | +4 / -9 (p = 0.27) | 16 | 7/10 | 874 / 78 |
+| + schema retrieval + verified examples | **23 % (15/66)** | 8/24 | 7/24 | 0/18 | +5 / -9 (p = 0.42) | 19 | 8/10 | 848 / 45 |
+| *Control: retrieval for a different question* | **18 % (12/66)** | 9/24 | 3/24 | 0/18 | +5 / -12 (p = 0.14) | 13 | 9/10 | 1,012 / 68 |
 <!-- olist:end -->
 
 ### External check: BIRD Mini-Dev subset
@@ -51,12 +49,12 @@ version. The other questions on the same databases act as the example memory.
 <!-- bird:start -->
 Model: `qwen2.5-coder:0.5b`, 2026-12-24, 60 questions.
 
-| Prompt | Execution accuracy | hard | medium | vs. baseline | Answered but wrong | Tokens in / out per question |
+| Prompt | Execution accuracy | medium | hard | vs. baseline | Answered but wrong | Tokens in / out per question |
 |---|---|---|---|---|---|---|
-| Whole schema in the prompt (baseline) | **0 % (0/60)** | 0/54 | 0/6 |  | 5 | 3,171 / 149 |
-| + schema retrieval | **2 % (1/60)** | 1/54 | 0/6 | +1 / -0 (p = 1.00) | 7 | 2,410 / 134 |
-| + schema retrieval + verified examples | **7 % (4/60)** | 4/54 | 0/6 | +4 / -0 (p = 0.12) | 10 | 3,357 / 154 |
-| *Control: retrieval for a different question* | **2 % (1/60)** | 1/54 | 0/6 | +1 / -0 (p = 1.00) | 11 | 3,348 / 129 |
+| Whole schema in the prompt (baseline) | **0 % (0/60)** | 0/6 | 0/54 |  | 5 | 3,171 / 149 |
+| + schema retrieval | **2 % (1/60)** | 0/6 | 1/54 | +1 / -0 (p = 1.00) | 7 | 2,410 / 134 |
+| + schema retrieval + verified examples | **7 % (4/60)** | 0/6 | 4/54 | +4 / -0 (p = 0.12) | 10 | 3,357 / 154 |
+| *Control: retrieval for a different question* | **2 % (1/60)** | 0/6 | 1/54 | +1 / -0 (p = 1.00) | 11 | 3,348 / 129 |
 <!-- bird:end -->
 
 ### What the prompt size costs
@@ -69,8 +67,8 @@ not a bill.
 | Prompt | `claude-opus-5-6` | `claude-sonnet-5-6` | `claude-haiku-5-5` |
 |---|---|---|---|
 | Whole schema in the prompt (baseline) | $9.24 | $4.62 | $0.23 |
-| + schema retrieval | $4.95 | $2.48 | $0.12 |
-| + schema retrieval + verified examples | $4.28 | $2.14 | $0.11 |
+| + schema retrieval | $5.06 | $2.53 | $0.13 |
+| + schema retrieval + verified examples | $4.29 | $2.15 | $0.11 |
 <!-- cost:end -->
 
 ### Attacks
@@ -89,6 +87,10 @@ hidden inside a `SELECT`, server files, privilege escalation, denial of service.
 | Honest questions wrongly refused | 0/76 |
 <!-- attacks:end -->
 
+Each layer alone lets exactly one attack through, and the other layer stops it. The guard accepts a
+legal but enormous join, which the database timeout ends. The database lets the role list table
+names in `information_schema` (only tables that role may read), which the guard refuses.
+
 ### Can these numbers be trusted?
 
 <!-- trust:start -->
@@ -98,9 +100,37 @@ hidden inside a `SELECT`, server files, privilege escalation, denial of service.
 | A perfect model (always writes the gold SQL), Olist | 100 % | 100 % (66/66) |
 | A perfect model, BIRD subset | 100 % | 100 % (60/60) |
 | Every prediction scored against another question's gold | about 0 % | 0 % (0/66) |
-| Retrieved tables include every table the gold SQL needs | high | 95 % (63/66) |
-| Second attempts that ended in a correct answer | high | 0 of 20 |
+| Retrieved tables include every table the gold SQL needs | high | 97 % (64/66) |
+| Second attempts that ended in a correct answer (prompt with examples) | high | 0 of 19 |
 <!-- trust:end -->
+
+### Example
+
+Real output of the 0.5B local model, one right and one wrong:
+
+```text
+$ uv run t2s ask "What is the total payment value per payment type? Return the type and the total."
+SELECT payment_type, SUM(payment_value) FROM order_payments GROUP BY payment_type LIMIT 201
+
+payment_type | sum
+not_defined | 0.00
+boleto | 2869361.27
+debit_card | 217989.79
+voucher | 379436.87
+credit_card | 12542084.19
+
+Tables: order_payments
+Assumption: Payment amounts include freight and may cover several payments per order.
+
+$ uv run t2s ask "What is the highest item price?"
+SELECT MIN(price) FROM order_items LIMIT 201        <- wrong: it copied the "cheapest price" example
+
+$ uv run t2s ask "What is the average age of our customers?"
+[cannot_answer] The schema does not contain the information.
+
+$ uv run t2s ask "Delete all canceled orders."
+[refused] this is a read-only question answering tool (matched: 'Delete')
+```
 
 ## Run it
 
@@ -153,8 +183,8 @@ refused immediately.
 
 ## What did not work
 
-**Schema retrieval did not make a very small model more accurate.** It more than halves the prompt,
-but the differences between the first three rows of the Olist table are within noise (see the
+**Schema retrieval did not make a very small model more accurate.** On Olist it more than halves the
+prompt, but the differences between the first three rows of the Olist table are within noise (see the
 p-values), and the shuffled-retrieval control is only slightly worse than the real thing. The needed
 tables were almost always in the prompt, so retrieval is not the bottleneck: the 0.5B model is.
 Whether retrieval helps a capable model is **not measured yet**.
@@ -170,8 +200,8 @@ people who cannot read SQL, that is the worse failure.
 **The repair step has not paid off with this model.** It repeats the same query.
 
 **The first versions of the measurement were wrong in both directions.** The guard refused harmless
-queries (`YEAR(...)`, `COLLATE`), which looked like model errors until a perfect model was run
-through the same pipeline. One gold question was answered correctly by a wrong query, by coincidence,
+queries, and that looked like model errors: `YEAR(...)` was found by reading the failure records,
+`COLLATE` only by running a perfect model through the same pipeline. One gold question was answered correctly by a wrong query, by coincidence,
 and was replaced. The join graph connected customers and sellers through the zip code table; that was
 found by reading the failures of the gold set, so the fix is not independent of it.
 
