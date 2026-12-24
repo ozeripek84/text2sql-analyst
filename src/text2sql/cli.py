@@ -44,8 +44,12 @@ def main() -> None:
         print(" | ".join(answer.columns))
         for row in answer.rows[:20]:
             print(" | ".join(str(v) for v in row))
-        for note in answer.explanation.assumptions:
-            print("*", note)
+        e = answer.explanation
+        print("\nTables:", ", ".join(e.tables))
+        if e.filters:
+            print("Filters:", "; ".join(e.filters))
+        for note in e.assumptions:
+            print("Assumption:", note)
     else:
         app = config.ROOT / "app.py"
         sys.exit(subprocess.call([sys.executable, "-m", "streamlit", "run", str(app)]))

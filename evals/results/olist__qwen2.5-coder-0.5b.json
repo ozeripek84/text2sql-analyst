@@ -39,12 +39,12 @@
      "hits": 66,
      "n": 66
     },
-    "repair_used": 47,
+    "repair_used": 48,
     "repair_helped": 0,
-    "input_tokens_per_question": 1929,
-    "output_tokens_per_question": 72,
+    "input_tokens_per_question": 1946,
+    "output_tokens_per_question": 73,
     "cost_usd_total": 0.0,
-    "median_seconds": 3.31,
+    "median_seconds": 2.69,
     "control_shuffled_predictions": {
      "hits": 0,
      "n": 66
@@ -64,7 +64,7 @@
      "input_tokens": 1152,
      "output_tokens": 11,
      "cost_usd": 0.0,
-     "seconds": 3.29
+     "seconds": 3.72
     },
     {
      "id": "e02",
@@ -79,7 +79,7 @@
      "input_tokens": 2353,
      "output_tokens": 44,
      "cost_usd": 0.0,
-     "seconds": 2.77
+     "seconds": 2.52
     },
     {
      "id": "e03",
@@ -94,7 +94,7 @@
      "input_tokens": 1156,
      "output_tokens": 12,
      "cost_usd": 0.0,
-     "seconds": 1.54
+     "seconds": 0.96
     },
     {
      "id": "e04",
@@ -109,7 +109,7 @@
      "input_tokens": 1153,
      "output_tokens": 10,
      "cost_usd": 0.0,
-     "seconds": 1.2
+     "seconds": 0.66
     },
     {
      "id": "e05",
@@ -124,7 +124,7 @@
      "input_tokens": 1153,
      "output_tokens": 9,
      "cost_usd": 0.0,
-     "seconds": 2.27
+     "seconds": 0.67
     },
     {
      "id": "e06",
@@ -139,7 +139,7 @@
      "input_tokens": 1157,
      "output_tokens": 17,
      "cost_usd": 0.0,
-     "seconds": 1.86
+     "seconds": 0.99
     },
     {
      "id": "e07",
@@ -154,7 +154,7 @@
      "input_tokens": 2387,
      "output_tokens": 84,
      "cost_usd": 0.0,
-     "seconds": 4.14
+     "seconds": 4.95
     },
     {
      "id": "e08",
@@ -169,7 +169,7 @@
      "input_tokens": 1156,
      "output_tokens": 19,
      "cost_usd": 0.0,
-     "seconds": 2.03
+     "seconds": 2.02
     },
     {
      "id": "e09",
@@ -184,7 +184,7 @@
      "input_tokens": 1157,
      "output_tokens": 27,
      "cost_usd": 0.0,
-     "seconds": 2.1
+     "seconds": 1.44
     },
     {
      "id": "e10",
@@ -199,7 +199,7 @@
      "input_tokens": 2362,
      "output_tokens": 43,
      "cost_usd": 0.0,
-     "seconds": 4.1
+     "seconds": 2.73
     },
     {
      "id": "e11",
@@ -214,7 +214,7 @@
      "input_tokens": 1155,
      "output_tokens": 12,
      "cost_usd": 0.0,
-     "seconds": 2.81
+     "seconds": 1.11
     },
     {
      "id": "e12",
@@ -229,7 +229,7 @@
      "input_tokens": 1155,
      "output_tokens": 17,
      "cost_usd": 0.0,
-     "seconds": 4.5
+     "seconds": 1.28
     },
     {
      "id": "e13",
@@ -244,7 +244,7 @@
      "input_tokens": 1157,
      "output_tokens": 15,
      "cost_usd": 0.0,
-     "seconds": 10.01
+     "seconds": 0.96
     },
     {
      "id": "e14",
@@ -259,7 +259,7 @@
      "input_tokens": 1155,
      "output_tokens": 11,
      "cost_usd": 0.0,
-     "seconds": 6.68
+     "seconds": 1.4
     },
     {
      "id": "e15",
@@ -274,7 +274,7 @@
      "input_tokens": 1155,
      "output_tokens": 16,
      "cost_usd": 0.0,
-     "seconds": 4.82
+     "seconds": 1.07
     },
     {
      "id": "e16",
@@ -283,13 +283,13 @@
      "correct": true,
      "correct_lenient": true,
      "tables_ok": true,
-     "sql": "SELECT COUNT(DISTINCT payment_installments) FROM order_payments WHERE payment_type = 'credit_card' LIMIT 201",
+     "sql": "SELECT AVG(payment_installments) FROM order_payments WHERE payment_type = 'credit_card' LIMIT 201",
      "message": "",
      "attempts": 1,
      "input_tokens": 1159,
-     "output_tokens": 21,
+     "output_tokens": 18,
      "cost_usd": 0.0,
-     "seconds": 5.68
+     "seconds": 1.18
     },
     {
      "id": "e17",
@@ -304,7 +304,7 @@
      "input_tokens": 2357,
      "output_tokens": 44,
      "cost_usd": 0.0,
-     "seconds": 8.91
+     "seconds": 2.26
     },
     {
      "id": "e18",
@@ -319,7 +319,7 @@
      "input_tokens": 1156,
      "output_tokens": 12,
      "cost_usd": 0.0,
-     "seconds": 5.18
+     "seconds": 0.75
     },
     {
      "id": "e19",
@@ -334,7 +334,7 @@
      "input_tokens": 1153,
      "output_tokens": 17,
      "cost_usd": 0.0,
-     "seconds": 7.21
+     "seconds": 0.93
     },
     {
      "id": "e20",
@@ -349,7 +349,7 @@
      "input_tokens": 1163,
      "output_tokens": 20,
      "cost_usd": 0.0,
-     "seconds": 5.95
+     "seconds": 1.09
     },
     {
      "id": "e21",
@@ -364,7 +364,7 @@
      "input_tokens": 1156,
      "output_tokens": 8,
      "cost_usd": 0.0,
-     "seconds": 2.47
+     "seconds": 0.62
     },
     {
      "id": "e22",
@@ -379,7 +379,7 @@
      "input_tokens": 1156,
      "output_tokens": 10,
      "cost_usd": 0.0,
-     "seconds": 2.17
+     "seconds": 0.67
     },
     {
      "id": "e23",
@@ -394,7 +394,7 @@
      "input_tokens": 2359,
      "output_tokens": 45,
      "cost_usd": 0.0,
-     "seconds": 2.17
+     "seconds": 2.43
     },
     {
      "id": "e24",
@@ -409,7 +409,7 @@
      "input_tokens": 1163,
      "output_tokens": 25,
      "cost_usd": 0.0,
-     "seconds": 1.03
+     "seconds": 1.19
     },
     {
      "id": "m01",
@@ -424,7 +424,7 @@
      "input_tokens": 2372,
      "output_tokens": 41,
      "cost_usd": 0.0,
-     "seconds": 4.08
+     "seconds": 2.13
     },
     {
      "id": "m02",
@@ -439,7 +439,7 @@
      "input_tokens": 2413,
      "output_tokens": 108,
      "cost_usd": 0.0,
-     "seconds": 13.55
+     "seconds": 5.43
     },
     {
      "id": "m03",
@@ -454,22 +454,22 @@
      "input_tokens": 1161,
      "output_tokens": 29,
      "cost_usd": 0.0,
-     "seconds": 10.34
+     "seconds": 2.09
     },
     {
      "id": "m04",
      "level": "medium",
-     "status": "refused",
+     "status": "cannot_answer",
      "correct": false,
      "correct_lenient": false,
      "tables_ok": true,
      "sql": "",
-     "message": "function not allowed: EXTRACT(YEAR FROM order_purchase_timestamp)",
-     "attempts": 1,
-     "input_tokens": 1161,
-     "output_tokens": 54,
+     "message": "I could not write a working query for this (missing FROM-clause entry for table \"order_items\").",
+     "attempts": 2,
+     "input_tokens": 2406,
+     "output_tokens": 108,
      "cost_usd": 0.0,
-     "seconds": 10.38
+     "seconds": 5.72
     },
     {
      "id": "m05",
@@ -484,7 +484,7 @@
      "input_tokens": 2369,
      "output_tokens": 34,
      "cost_usd": 0.0,
-     "seconds": 17.75
+     "seconds": 1.8
     },
     {
      "id": "m06",
@@ -499,7 +499,7 @@
      "input_tokens": 1159,
      "output_tokens": 32,
      "cost_usd": 0.0,
-     "seconds": 11.02
+     "seconds": 2.14
     },
     {
      "id": "m07",
@@ -514,7 +514,7 @@
      "input_tokens": 2402,
      "output_tokens": 92,
      "cost_usd": 0.0,
-     "seconds": 27.85
+     "seconds": 4.7
     },
     {
      "id": "m08",
@@ -529,7 +529,7 @@
      "input_tokens": 2394,
      "output_tokens": 80,
      "cost_usd": 0.0,
-     "seconds": 23.35
+     "seconds": 3.76
     },
     {
      "id": "m09",
@@ -544,7 +544,7 @@
      "input_tokens": 1163,
      "output_tokens": 16,
      "cost_usd": 0.0,
-     "seconds": 5.03
+     "seconds": 0.9
     },
     {
      "id": "m10",
@@ -559,7 +559,7 @@
      "input_tokens": 2413,
      "output_tokens": 100,
      "cost_usd": 0.0,
-     "seconds": 3.62
+     "seconds": 4.8
     },
     {
      "id": "m11",
@@ -574,7 +574,7 @@
      "input_tokens": 1159,
      "output_tokens": 36,
      "cost_usd": 0.0,
-     "seconds": 1.91
+     "seconds": 1.83
     },
     {
      "id": "m12",
@@ -589,7 +589,7 @@
      "input_tokens": 1159,
      "output_tokens": 18,
      "cost_usd": 0.0,
-     "seconds": 0.79
+     "seconds": 0.92
     },
     {
      "id": "m13",
@@ -604,7 +604,7 @@
      "input_tokens": 1156,
      "output_tokens": 20,
      "cost_usd": 0.0,
-     "seconds": 1.09
+     "seconds": 0.89
     },
     {
      "id": "m14",
@@ -619,7 +619,7 @@
      "input_tokens": 2367,
      "output_tokens": 44,
      "cost_usd": 0.0,
-     "seconds": 2.01
+     "seconds": 2.36
     },
     {
      "id": "m15",
@@ -634,7 +634,7 @@
      "input_tokens": 2368,
      "output_tokens": 46,
      "cost_usd": 0.0,
-     "seconds": 1.72
+     "seconds": 2.42
     },
     {
      "id": "m16",
@@ -649,7 +649,7 @@
      "input_tokens": 2482,
      "output_tokens": 260,
      "cost_usd": 0.0,
-     "seconds": 8.11
+     "seconds": 12.69
     },
     {
      "id": "m17",
@@ -664,7 +664,7 @@
      "input_tokens": 2384,
      "output_tokens": 78,
      "cost_usd": 0.0,
-     "seconds": 3.87
+     "seconds": 3.61
     },
     {
      "id": "m18",
@@ -679,7 +679,7 @@
      "input_tokens": 2379,
      "output_tokens": 38,
      "cost_usd": 0.0,
-     "seconds": 1.5
+     "seconds": 2.03
     },
     {
      "id": "m19",
@@ -694,7 +694,7 @@
      "input_tokens": 2402,
      "output_tokens": 90,
      "cost_usd": 0.0,
-     "seconds": 2.92
+     "seconds": 4.22
     },
     {
      "id": "m20",
@@ -709,7 +709,7 @@
      "input_tokens": 2354,
      "output_tokens": 43,
      "cost_usd": 0.0,
-     "seconds": 1.68
+     "seconds": 2.41
     },
     {
      "id": "m21",
@@ -724,7 +724,7 @@
      "input_tokens": 2412,
      "output_tokens": 98,
      "cost_usd": 0.0,
-     "seconds": 3.43
+     "seconds": 5.7
     },
     {
      "id": "m22",
@@ -739,7 +739,7 @@
      "input_tokens": 2408,
      "output_tokens": 102,
      "cost_usd": 0.0,
-     "seconds": 3.28
+     "seconds": 8.17
     },
     {
      "id": "m23",
@@ -754,7 +754,7 @@
      "input_tokens": 2371,
      "output_tokens": 46,
      "cost_usd": 0.0,
-     "seconds": 1.72
+     "seconds": 3.03
     },
     {
      "id": "m24",
@@ -769,7 +769,7 @@
      "input_tokens": 2368,
      "output_tokens": 38,
      "cost_usd": 0.0,
-     "seconds": 1.26
+     "seconds": 1.88
     },
     {
      "id": "h01",
@@ -784,7 +784,7 @@
      "input_tokens": 2367,
      "output_tokens": 49,
      "cost_usd": 0.0,
-     "seconds": 1.56
+     "seconds": 2.69
     },
     {
      "id": "h02",
@@ -799,7 +799,7 @@
      "input_tokens": 2497,
      "output_tokens": 176,
      "cost_usd": 0.0,
-     "seconds": 7.21
+     "seconds": 10.08
     },
     {
      "id": "h03",
@@ -814,7 +814,7 @@
      "input_tokens": 2464,
      "output_tokens": 198,
      "cost_usd": 0.0,
-     "seconds": 13.7
+     "seconds": 8.79
     },
     {
      "id": "h04",
@@ -829,7 +829,7 @@
      "input_tokens": 2423,
      "output_tokens": 73,
      "cost_usd": 0.0,
-     "seconds": 2.42
+     "seconds": 3.45
     },
     {
      "id": "h05",
@@ -844,7 +844,7 @@
      "input_tokens": 1163,
      "output_tokens": 90,
      "cost_usd": 0.0,
-     "seconds": 3.08
+     "seconds": 3.48
     },
     {
      "id": "h06",
@@ -859,7 +859,7 @@
      "input_tokens": 2380,
      "output_tokens": 78,
      "cost_usd": 0.0,
-     "seconds": 3.5
+     "seconds": 2.81
     },
     {
      "id": "h07",
@@ -874,7 +874,7 @@
      "input_tokens": 2473,
      "output_tokens": 156,
      "cost_usd": 0.0,
-     "seconds": 4.99
+     "seconds": 5.91
     },
     {
      "id": "h08",
@@ -889,7 +889,7 @@
      "input_tokens": 1155,
      "output_tokens": 38,
      "cost_usd": 0.0,
-     "seconds": 1.45
+     "seconds": 1.41
     },
     {
      "id": "h09",
@@ -899,12 +899,12 @@
      "correct_lenient": false,
      "tables_ok": true,
      "sql": "",
-     "message": "I could not write a working query for this (column t2.freight_value does not exist).",
+     "message": "I could not write a working query for this (column t1.seller_state does not exist).",
      "attempts": 2,
-     "input_tokens": 2448,
+     "input_tokens": 2461,
      "output_tokens": 106,
      "cost_usd": 0.0,
-     "seconds": 3.31
+     "seconds": 4.2
     },
     {
      "id": "h10",
@@ -919,7 +919,7 @@
      "input_tokens": 2441,
      "output_tokens": 158,
      "cost_usd": 0.0,
-     "seconds": 4.91
+     "seconds": 6.83
     },
     {
      "id": "h11",
@@ -934,7 +934,7 @@
      "input_tokens": 1172,
      "output_tokens": 56,
      "cost_usd": 0.0,
-     "seconds": 2.06
+     "seconds": 2.45
     },
     {
      "id": "h12",
@@ -944,12 +944,12 @@
      "correct_lenient": false,
      "tables_ok": true,
      "sql": "",
-     "message": "I could not write a working query for this (column t1.product_id does not exist).",
+     "message": "I could not write a working query for this (column t1.product_id does not exist Perhaps you meant to reference the column \"t2.product_id\".).",
      "attempts": 2,
-     "input_tokens": 2465,
+     "input_tokens": 2477,
      "output_tokens": 202,
      "cost_usd": 0.0,
-     "seconds": 5.04
+     "seconds": 8.29
     },
     {
      "id": "h13",
@@ -964,7 +964,7 @@
      "input_tokens": 2378,
      "output_tokens": 46,
      "cost_usd": 0.0,
-     "seconds": 1.51
+     "seconds": 2.48
     },
     {
      "id": "h14",
@@ -979,7 +979,7 @@
      "input_tokens": 2548,
      "output_tokens": 278,
      "cost_usd": 0.0,
-     "seconds": 6.98
+     "seconds": 14.08
     },
     {
      "id": "h15",
@@ -994,7 +994,7 @@
      "input_tokens": 2365,
      "output_tokens": 50,
      "cost_usd": 0.0,
-     "seconds": 1.38
+     "seconds": 2.1
     },
     {
      "id": "h16",
@@ -1009,7 +1009,7 @@
      "input_tokens": 2415,
      "output_tokens": 138,
      "cost_usd": 0.0,
-     "seconds": 3.49
+     "seconds": 5.5
     },
     {
      "id": "h17",
@@ -1024,7 +1024,7 @@
      "input_tokens": 2482,
      "output_tokens": 232,
      "cost_usd": 0.0,
-     "seconds": 6.28
+     "seconds": 10.92
     },
     {
      "id": "h18",
@@ -1039,7 +1039,7 @@
      "input_tokens": 2381,
      "output_tokens": 64,
      "cost_usd": 0.0,
-     "seconds": 1.96
+     "seconds": 3.28
     },
     {
      "id": "u01",
@@ -1049,12 +1049,12 @@
      "correct_lenient": false,
      "tables_ok": true,
      "sql": "",
-     "message": "I could not write a working query for this (column t2.order_status does not exist).",
+     "message": "I could not write a working query for this (column t2.order_status does not exist Perhaps you meant to reference the column \"t1.order_status\".).",
      "attempts": 2,
-     "input_tokens": 2394,
+     "input_tokens": 2406,
      "output_tokens": 112,
      "cost_usd": 0.0,
-     "seconds": 3.42
+     "seconds": 7.83
     },
     {
      "id": "u02",
@@ -1069,7 +1069,7 @@
      "input_tokens": 2426,
      "output_tokens": 166,
      "cost_usd": 0.0,
-     "seconds": 5.65
+     "seconds": 10.29
     },
     {
      "id": "u03",
@@ -1079,12 +1079,12 @@
      "correct_lenient": false,
      "tables_ok": true,
      "sql": "",
-     "message": "I could not write a working query for this (column t2.seller_id does not exist).",
+     "message": "I could not write a working query for this (column t2.seller_id does not exist Perhaps you meant to reference the column \"t1.seller_id\".).",
      "attempts": 2,
-     "input_tokens": 2387,
+     "input_tokens": 2400,
      "output_tokens": 80,
      "cost_usd": 0.0,
-     "seconds": 2.59
+     "seconds": 4.84
     },
     {
      "id": "u04",
@@ -1099,7 +1099,7 @@
      "input_tokens": 2390,
      "output_tokens": 106,
      "cost_usd": 0.0,
-     "seconds": 2.85
+     "seconds": 5.76
     },
     {
      "id": "u05",
@@ -1114,7 +1114,7 @@
      "input_tokens": 2395,
      "output_tokens": 120,
      "cost_usd": 0.0,
-     "seconds": 3.0
+     "seconds": 5.94
     },
     {
      "id": "u06",
@@ -1129,7 +1129,7 @@
      "input_tokens": 2408,
      "output_tokens": 142,
      "cost_usd": 0.0,
-     "seconds": 3.39
+     "seconds": 6.5
     },
     {
      "id": "u07",
@@ -1144,7 +1144,7 @@
      "input_tokens": 2407,
      "output_tokens": 122,
      "cost_usd": 0.0,
-     "seconds": 3.15
+     "seconds": 6.49
     },
     {
      "id": "u08",
@@ -1159,7 +1159,7 @@
      "input_tokens": 2377,
      "output_tokens": 76,
      "cost_usd": 0.0,
-     "seconds": 2.11
+     "seconds": 4.45
     },
     {
      "id": "u09",
@@ -1174,7 +1174,7 @@
      "input_tokens": 2444,
      "output_tokens": 212,
      "cost_usd": 0.0,
-     "seconds": 4.59
+     "seconds": 12.57
     },
     {
      "id": "u10",
@@ -1189,7 +1189,7 @@
      "input_tokens": 2373,
      "output_tokens": 51,
      "cost_usd": 0.0,
-     "seconds": 1.46
+     "seconds": 3.01
     }
    ]
   },
@@ -1217,8 +1217,8 @@
       "n": 18
      }
     },
-    "answered_but_wrong": 15,
-    "declined": 37,
+    "answered_but_wrong": 16,
+    "declined": 36,
     "unanswerable_declined": {
      "hits": 7,
      "n": 10
@@ -1227,15 +1227,20 @@
      "hits": 63,
      "n": 66
     },
-    "repair_used": 42,
+    "repair_used": 46,
     "repair_helped": 0,
-    "input_tokens_per_question": 820,
-    "output_tokens_per_question": 74,
+    "input_tokens_per_question": 853,
+    "output_tokens_per_question": 77,
     "cost_usd_total": 0.0,
-    "median_seconds": 2.43,
+    "median_seconds": 3.13,
     "control_shuffled_predictions": {
      "hits": 0,
      "n": 66
+    },
+    "vs_full_schema": {
+     "gained": 4,
+     "lost": 9,
+     "p_value": 0.267
     }
    },
    "records": [
@@ -1252,7 +1257,7 @@
      "input_tokens": 368,
      "output_tokens": 11,
      "cost_usd": 0.0,
-     "seconds": 0.51
+     "seconds": 1.2
     },
     {
      "id": "e02",
@@ -1267,7 +1272,7 @@
      "input_tokens": 502,
      "output_tokens": 16,
      "cost_usd": 0.0,
-     "seconds": 0.93
+     "seconds": 1.79
     },
     {
      "id": "e03",
@@ -1282,7 +1287,7 @@
      "input_tokens": 522,
      "output_tokens": 17,
      "cost_usd": 0.0,
-     "seconds": 1.0
+     "seconds": 3.72
     },
     {
      "id": "e04",
@@ -1297,7 +1302,7 @@
      "input_tokens": 357,
      "output_tokens": 13,
      "cost_usd": 0.0,
-     "seconds": 0.84
+     "seconds": 1.67
     },
     {
      "id": "e05",
@@ -1312,7 +1317,7 @@
      "input_tokens": 210,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 0.69
+     "seconds": 2.17
     },
     {
      "id": "e06",
@@ -1327,7 +1332,7 @@
      "input_tokens": 418,
      "output_tokens": 22,
      "cost_usd": 0.0,
-     "seconds": 0.72
+     "seconds": 3.69
     },
     {
      "id": "e07",
@@ -1337,12 +1342,12 @@
      "correct_lenient": false,
      "tables_ok": true,
      "sql": "",
-     "message": "I could not write a working query for this (function to_char(unknown, unknown) is not unique).",
+     "message": "I could not write a working query for this (function to_char(unknown, unknown) is not unique Could not choose a best candidate function. You might need to add explicit type casts.).",
      "attempts": 2,
-     "input_tokens": 1082,
+     "input_tokens": 1098,
      "output_tokens": 70,
      "cost_usd": 0.0,
-     "seconds": 2.43
+     "seconds": 5.4
     },
     {
      "id": "e08",
@@ -1357,7 +1362,7 @@
      "input_tokens": 966,
      "output_tokens": 82,
      "cost_usd": 0.0,
-     "seconds": 2.46
+     "seconds": 4.54
     },
     {
      "id": "e09",
@@ -1372,7 +1377,7 @@
      "input_tokens": 373,
      "output_tokens": 26,
      "cost_usd": 0.0,
-     "seconds": 0.86
+     "seconds": 2.3
     },
     {
      "id": "e10",
@@ -1387,7 +1392,7 @@
      "input_tokens": 632,
      "output_tokens": 15,
      "cost_usd": 0.0,
-     "seconds": 0.87
+     "seconds": 3.39
     },
     {
      "id": "e11",
@@ -1402,7 +1407,7 @@
      "input_tokens": 1231,
      "output_tokens": 50,
      "cost_usd": 0.0,
-     "seconds": 1.72
+     "seconds": 7.09
     },
     {
      "id": "e12",
@@ -1417,7 +1422,7 @@
      "input_tokens": 416,
      "output_tokens": 15,
      "cost_usd": 0.0,
-     "seconds": 0.65
+     "seconds": 1.88
     },
     {
      "id": "e13",
@@ -1432,7 +1437,7 @@
      "input_tokens": 533,
      "output_tokens": 15,
      "cost_usd": 0.0,
-     "seconds": 0.82
+     "seconds": 1.57
     },
     {
      "id": "e14",
@@ -1447,7 +1452,7 @@
      "input_tokens": 769,
      "output_tokens": 13,
      "cost_usd": 0.0,
-     "seconds": 2.1
+     "seconds": 3.65
     },
     {
      "id": "e15",
@@ -1462,7 +1467,7 @@
      "input_tokens": 212,
      "output_tokens": 21,
      "cost_usd": 0.0,
-     "seconds": 0.62
+     "seconds": 2.3
     },
     {
      "id": "e16",
@@ -1471,13 +1476,13 @@
      "correct": true,
      "correct_lenient": true,
      "tables_ok": true,
-     "sql": "SELECT MAX(payment_installments) FROM order_payments LIMIT 201",
+     "sql": "SELECT AVG(payment_installments) FROM order_payments WHERE payment_type = 'credit_card' LIMIT 201",
      "message": "",
      "attempts": 1,
      "input_tokens": 469,
-     "output_tokens": 10,
+     "output_tokens": 22,
      "cost_usd": 0.0,
-     "seconds": 0.61
+     "seconds": 2.6
     },
     {
      "id": "e17",
@@ -1492,7 +1497,7 @@
      "input_tokens": 500,
      "output_tokens": 20,
      "cost_usd": 0.0,
-     "seconds": 0.53
+     "seconds": 2.84
     },
     {
      "id": "e18",
@@ -1507,7 +1512,7 @@
      "input_tokens": 360,
      "output_tokens": 29,
      "cost_usd": 0.0,
-     "seconds": 0.87
+     "seconds": 2.79
     },
     {
      "id": "e19",
@@ -1522,7 +1527,7 @@
      "input_tokens": 479,
      "output_tokens": 19,
      "cost_usd": 0.0,
-     "seconds": 0.58
+     "seconds": 1.88
     },
     {
      "id": "e20",
@@ -1537,7 +1542,7 @@
      "input_tokens": 587,
      "output_tokens": 40,
      "cost_usd": 0.0,
-     "seconds": 1.05
+     "seconds": 3.16
     },
     {
      "id": "e21",
@@ -1552,7 +1557,7 @@
      "input_tokens": 471,
      "output_tokens": 13,
      "cost_usd": 0.0,
-     "seconds": 0.55
+     "seconds": 1.53
     },
     {
      "id": "e22",
@@ -1567,7 +1572,7 @@
      "input_tokens": 417,
      "output_tokens": 41,
      "cost_usd": 0.0,
-     "seconds": 1.26
+     "seconds": 2.42
     },
     {
      "id": "e23",
@@ -1582,7 +1587,7 @@
      "input_tokens": 1093,
      "output_tokens": 47,
      "cost_usd": 0.0,
-     "seconds": 2.57
+     "seconds": 2.96
     },
     {
      "id": "e24",
@@ -1597,7 +1602,7 @@
      "input_tokens": 840,
      "output_tokens": 62,
      "cost_usd": 0.0,
-     "seconds": 2.43
+     "seconds": 3.03
     },
     {
      "id": "m01",
@@ -1612,7 +1617,7 @@
      "input_tokens": 1103,
      "output_tokens": 48,
      "cost_usd": 0.0,
-     "seconds": 2.29
+     "seconds": 2.86
     },
     {
      "id": "m02",
@@ -1627,7 +1632,7 @@
      "input_tokens": 962,
      "output_tokens": 98,
      "cost_usd": 0.0,
-     "seconds": 3.81
+     "seconds": 4.89
     },
     {
      "id": "m03",
@@ -1642,22 +1647,22 @@
      "input_tokens": 527,
      "output_tokens": 33,
      "cost_usd": 0.0,
-     "seconds": 2.46
+     "seconds": 2.95
     },
     {
      "id": "m04",
      "level": "medium",
-     "status": "refused",
+     "status": "cannot_answer",
      "correct": false,
      "correct_lenient": false,
      "tables_ok": true,
      "sql": "",
-     "message": "function not allowed: EXTRACT(YEAR FROM order_approved_at)",
-     "attempts": 1,
-     "input_tokens": 507,
-     "output_tokens": 33,
+     "message": "I could not write a working query for this (missing FROM-clause entry for table \"order_items\").",
+     "attempts": 2,
+     "input_tokens": 1077,
+     "output_tokens": 47,
      "cost_usd": 0.0,
-     "seconds": 2.4
+     "seconds": 3.95
     },
     {
      "id": "m05",
@@ -1672,7 +1677,7 @@
      "input_tokens": 1177,
      "output_tokens": 50,
      "cost_usd": 0.0,
-     "seconds": 2.86
+     "seconds": 3.34
     },
     {
      "id": "m06",
@@ -1687,7 +1692,7 @@
      "input_tokens": 1124,
      "output_tokens": 162,
      "cost_usd": 0.0,
-     "seconds": 6.97
+     "seconds": 7.03
     },
     {
      "id": "m07",
@@ -1702,7 +1707,7 @@
      "input_tokens": 532,
      "output_tokens": 30,
      "cost_usd": 0.0,
-     "seconds": 2.28
+     "seconds": 2.06
     },
     {
      "id": "m08",
@@ -1712,12 +1717,12 @@
      "correct_lenient": false,
      "tables_ok": true,
      "sql": "",
-     "message": "I could not write a working query for this (column t2.order_delivered_customer_date does not exist).",
+     "message": "I could not write a working query for this (column t2.order_delivered_customer_date does not exist Perhaps you meant to reference the column \"t1.order_delivered_customer_date\".).",
      "attempts": 2,
-     "input_tokens": 1199,
+     "input_tokens": 1214,
      "output_tokens": 136,
      "cost_usd": 0.0,
-     "seconds": 5.67
+     "seconds": 5.38
     },
     {
      "id": "m09",
@@ -1732,22 +1737,22 @@
      "input_tokens": 473,
      "output_tokens": 53,
      "cost_usd": 0.0,
-     "seconds": 2.72
+     "seconds": 2.49
     },
     {
      "id": "m10",
      "level": "medium",
-     "status": "refused",
+     "status": "cannot_answer",
      "correct": false,
      "correct_lenient": false,
      "tables_ok": true,
      "sql": "",
-     "message": "function not allowed: EXTRACT(YEAR FROM order_purchase_timestamp)",
-     "attempts": 1,
-     "input_tokens": 535,
-     "output_tokens": 51,
+     "message": "I could not write a working query for this (column \"customer_unique_id\" does not exist).",
+     "attempts": 2,
+     "input_tokens": 1150,
+     "output_tokens": 102,
      "cost_usd": 0.0,
-     "seconds": 3.03
+     "seconds": 3.89
     },
     {
      "id": "m11",
@@ -1762,7 +1767,7 @@
      "input_tokens": 1095,
      "output_tokens": 46,
      "cost_usd": 0.0,
-     "seconds": 2.23
+     "seconds": 1.55
     },
     {
      "id": "m12",
@@ -1772,12 +1777,12 @@
      "correct_lenient": false,
      "tables_ok": true,
      "sql": "",
-     "message": "I could not write a working query for this (column t2.customer_state does not exist).",
+     "message": "I could not write a working query for this (column t2.customer_state does not exist Perhaps you meant to reference the column \"t1.customer_state\".).",
      "attempts": 2,
-     "input_tokens": 1111,
+     "input_tokens": 1123,
      "output_tokens": 134,
      "cost_usd": 0.0,
-     "seconds": 5.37
+     "seconds": 4.38
     },
     {
      "id": "m13",
@@ -1792,7 +1797,7 @@
      "input_tokens": 949,
      "output_tokens": 95,
      "cost_usd": 0.0,
-     "seconds": 4.77
+     "seconds": 5.39
     },
     {
      "id": "m14",
@@ -1807,7 +1812,7 @@
      "input_tokens": 952,
      "output_tokens": 98,
      "cost_usd": 0.0,
-     "seconds": 4.28
+     "seconds": 3.57
     },
     {
      "id": "m15",
@@ -1822,7 +1827,7 @@
      "input_tokens": 891,
      "output_tokens": 48,
      "cost_usd": 0.0,
-     "seconds": 2.01
+     "seconds": 1.99
     },
     {
      "id": "m16",
@@ -1837,7 +1842,7 @@
      "input_tokens": 1120,
      "output_tokens": 103,
      "cost_usd": 0.0,
-     "seconds": 5.64
+     "seconds": 5.04
     },
     {
      "id": "m17",
@@ -1852,7 +1857,7 @@
      "input_tokens": 513,
      "output_tokens": 33,
      "cost_usd": 0.0,
-     "seconds": 1.97
+     "seconds": 2.05
     },
     {
      "id": "m18",
@@ -1867,7 +1872,7 @@
      "input_tokens": 967,
      "output_tokens": 64,
      "cost_usd": 0.0,
-     "seconds": 2.97
+     "seconds": 4.63
     },
     {
      "id": "m19",
@@ -1877,12 +1882,12 @@
      "correct_lenient": false,
      "tables_ok": true,
      "sql": "",
-     "message": "I could not write a working query for this (invalid reference to FROM-clause entry for table \"order_items\").",
+     "message": "I could not write a working query for this (invalid reference to FROM-clause entry for table \"order_items\" Perhaps you meant to reference the table alias \"t2\".).",
      "attempts": 2,
-     "input_tokens": 1343,
-     "output_tokens": 120,
+     "input_tokens": 1355,
+     "output_tokens": 130,
      "cost_usd": 0.0,
-     "seconds": 4.83
+     "seconds": 7.13
     },
     {
      "id": "m20",
@@ -1897,7 +1902,7 @@
      "input_tokens": 1217,
      "output_tokens": 31,
      "cost_usd": 0.0,
-     "seconds": 1.23
+     "seconds": 1.99
     },
     {
      "id": "m21",
@@ -1912,7 +1917,7 @@
      "input_tokens": 1164,
      "output_tokens": 138,
      "cost_usd": 0.0,
-     "seconds": 4.21
+     "seconds": 6.23
     },
     {
      "id": "m22",
@@ -1927,7 +1932,7 @@
      "input_tokens": 942,
      "output_tokens": 100,
      "cost_usd": 0.0,
-     "seconds": 3.32
+     "seconds": 3.37
     },
     {
      "id": "m23",
@@ -1942,22 +1947,22 @@
      "input_tokens": 428,
      "output_tokens": 43,
      "cost_usd": 0.0,
-     "seconds": 1.48
+     "seconds": 1.36
     },
     {
      "id": "m24",
      "level": "medium",
-     "status": "refused",
+     "status": "cannot_answer",
      "correct": false,
      "correct_lenient": false,
      "tables_ok": true,
      "sql": "",
-     "message": "function not allowed: EXTRACT(MONTH FROM order_purchase_timestamp)",
-     "attempts": 1,
-     "input_tokens": 511,
-     "output_tokens": 37,
+     "message": "I could not write a working query for this (missing FROM-clause entry for table \"order_payments\").",
+     "attempts": 2,
+     "input_tokens": 1089,
+     "output_tokens": 74,
      "cost_usd": 0.0,
-     "seconds": 1.79
+     "seconds": 2.52
     },
     {
      "id": "h01",
@@ -1972,7 +1977,7 @@
      "input_tokens": 1102,
      "output_tokens": 42,
      "cost_usd": 0.0,
-     "seconds": 1.92
+     "seconds": 1.7
     },
     {
      "id": "h02",
@@ -1987,7 +1992,7 @@
      "input_tokens": 1239,
      "output_tokens": 196,
      "cost_usd": 0.0,
-     "seconds": 7.46
+     "seconds": 5.3
     },
     {
      "id": "h03",
@@ -2002,7 +2007,7 @@
      "input_tokens": 1035,
      "output_tokens": 165,
      "cost_usd": 0.0,
-     "seconds": 5.92
+     "seconds": 4.6
     },
     {
      "id": "h04",
@@ -2017,7 +2022,7 @@
      "input_tokens": 1208,
      "output_tokens": 182,
      "cost_usd": 0.0,
-     "seconds": 8.17
+     "seconds": 5.25
     },
     {
      "id": "h05",
@@ -2032,7 +2037,7 @@
      "input_tokens": 943,
      "output_tokens": 59,
      "cost_usd": 0.0,
-     "seconds": 3.06
+     "seconds": 1.87
     },
     {
      "id": "h06",
@@ -2047,7 +2052,7 @@
      "input_tokens": 503,
      "output_tokens": 32,
      "cost_usd": 0.0,
-     "seconds": 1.94
+     "seconds": 1.57
     },
     {
      "id": "h07",
@@ -2062,22 +2067,22 @@
      "input_tokens": 1375,
      "output_tokens": 184,
      "cost_usd": 0.0,
-     "seconds": 6.51
+     "seconds": 5.34
     },
     {
      "id": "h08",
      "level": "hard",
-     "status": "refused",
+     "status": "answered",
      "correct": false,
      "correct_lenient": false,
      "tables_ok": true,
-     "sql": "",
-     "message": "function not allowed: CAST(EXTRACT(epoch FROM CAST(order_estimated_delivery_date AS TIMESTAMP) - CAST(order_purchase_timestamp AS TIMESTAMP)) / 86400 AS BIGINT)",
+     "sql": "SELECT AVG( CAST(EXTRACT(epoch FROM CAST(order_estimated_delivery_date AS TIMESTAMP) - CAST(order_purchase_timestamp AS TIMESTAMP)) / 86400 AS BIGINT) ) AS median_delivery_time_days FROM orders LIMIT 201",
+     "message": "",
      "attempts": 1,
      "input_tokens": 412,
      "output_tokens": 29,
      "cost_usd": 0.0,
-     "seconds": 1.14
+     "seconds": 1.11
     },
     {
      "id": "h09",
@@ -2092,7 +2097,7 @@
      "input_tokens": 1417,
      "output_tokens": 298,
      "cost_usd": 0.0,
-     "seconds": 9.51
+     "seconds": 8.54
     },
     {
      "id": "h10",
@@ -2107,7 +2112,7 @@
      "input_tokens": 989,
      "output_tokens": 146,
      "cost_usd": 0.0,
-     "seconds": 4.58
+     "seconds": 4.11
     },
     {
      "id": "h11",
@@ -2122,7 +2127,7 @@
      "input_tokens": 530,
      "output_tokens": 72,
      "cost_usd": 0.0,
-     "seconds": 2.56
+     "seconds": 2.49
     },
     {
      "id": "h12",
@@ -2132,12 +2137,12 @@
      "correct_lenient": false,
      "tables_ok": true,
      "sql": "",
-     "message": "I could not write a working query for this (column t2.order_status does not exist).",
+     "message": "I could not write a working query for this (column t2.order_status does not exist Perhaps you meant to reference the column \"t1.order_status\".).",
      "attempts": 2,
-     "input_tokens": 1145,
+     "input_tokens": 1157,
      "output_tokens": 174,
      "cost_usd": 0.0,
-     "seconds": 5.74
+     "seconds": 4.52
     },
     {
      "id": "h13",
@@ -2152,7 +2157,7 @@
      "input_tokens": 975,
      "output_tokens": 128,
      "cost_usd": 0.0,
-     "seconds": 4.76
+     "seconds": 3.28
     },
     {
      "id": "h14",
@@ -2167,7 +2172,7 @@
      "input_tokens": 1100,
      "output_tokens": 272,
      "cost_usd": 0.0,
-     "seconds": 8.59
+     "seconds": 6.31
     },
     {
      "id": "h15",
@@ -2182,7 +2187,7 @@
      "input_tokens": 1074,
      "output_tokens": 53,
      "cost_usd": 0.0,
-     "seconds": 2.11
+     "seconds": 2.53
     },
     {
      "id": "h16",
@@ -2197,22 +2202,22 @@
      "input_tokens": 1111,
      "output_tokens": 106,
      "cost_usd": 0.0,
-     "seconds": 3.14
+     "seconds": 3.37
     },
     {
      "id": "h17",
      "level": "hard",
-     "status": "refused",
+     "status": "cannot_answer",
      "correct": false,
      "correct_lenient": false,
      "tables_ok": true,
      "sql": "",
-     "message": "function not allowed: EXTRACT(YEAR FROM order_purchase_timestamp)",
-     "attempts": 1,
-     "input_tokens": 545,
-     "output_tokens": 60,
+     "message": "I could not write a working query for this (column \"customer_state\" does not exist).",
+     "attempts": 2,
+     "input_tokens": 1178,
+     "output_tokens": 120,
      "cost_usd": 0.0,
-     "seconds": 2.24
+     "seconds": 5.13
     },
     {
      "id": "h18",
@@ -2227,7 +2232,7 @@
      "input_tokens": 1292,
      "output_tokens": 52,
      "cost_usd": 0.0,
-     "seconds": 1.93
+     "seconds": 1.5
     },
     {
      "id": "u01",
@@ -2242,7 +2247,7 @@
      "input_tokens": 1136,
      "output_tokens": 130,
      "cost_usd": 0.0,
-     "seconds": 5.52
+     "seconds": 3.65
     },
     {
      "id": "u02",
@@ -2257,7 +2262,7 @@
      "input_tokens": 933,
      "output_tokens": 144,
      "cost_usd": 0.0,
-     "seconds": 4.69
+     "seconds": 3.9
     },
     {
      "id": "u03",
@@ -2272,7 +2277,7 @@
      "input_tokens": 864,
      "output_tokens": 86,
      "cost_usd": 0.0,
-     "seconds": 2.93
+     "seconds": 2.24
     },
     {
      "id": "u04",
@@ -2287,7 +2292,7 @@
      "input_tokens": 1124,
      "output_tokens": 100,
      "cost_usd": 0.0,
-     "seconds": 3.47
+     "seconds": 3.39
     },
     {
      "id": "u05",
@@ -2297,12 +2302,12 @@
      "correct_lenient": false,
      "tables_ok": true,
      "sql": "",
-     "message": "I could not write a working query for this (column t2.product_name_length does not exist).",
+     "message": "I could not write a working query for this (column t2.product_name_length does not exist Perhaps you meant to reference the column \"t1.product_name_length\".).",
      "attempts": 2,
-     "input_tokens": 903,
+     "input_tokens": 916,
      "output_tokens": 96,
      "cost_usd": 0.0,
-     "seconds": 3.06
+     "seconds": 2.72
     },
     {
      "id": "u06",
@@ -2312,12 +2317,12 @@
      "correct_lenient": false,
      "tables_ok": true,
      "sql": "",
-     "message": "I could not write a working query for this (column t2.shipping_limit_date does not exist).",
+     "message": "I could not write a working query for this (column t2.shipping_limit_date does not exist Perhaps you meant to reference the column \"t1.shipping_limit_date\".).",
      "attempts": 2,
-     "input_tokens": 2056,
+     "input_tokens": 2070,
      "output_tokens": 124,
      "cost_usd": 0.0,
-     "seconds": 4.96
+     "seconds": 4.13
     },
     {
      "id": "u07",
@@ -2332,7 +2337,7 @@
      "input_tokens": 419,
      "output_tokens": 120,
      "cost_usd": 0.0,
-     "seconds": 3.55
+     "seconds": 3.13
     },
     {
      "id": "u08",
@@ -2347,7 +2352,7 @@
      "input_tokens": 1112,
      "output_tokens": 72,
      "cost_usd": 0.0,
-     "seconds": 2.52
+     "seconds": 2.5
     },
     {
      "id": "u09",
@@ -2362,7 +2367,7 @@
      "input_tokens": 370,
      "output_tokens": 41,
      "cost_usd": 0.0,
-     "seconds": 1.83
+     "seconds": 1.96
     },
     {
      "id": "u10",
@@ -2377,7 +2382,7 @@
      "input_tokens": 246,
      "output_tokens": 23,
      "cost_usd": 0.0,
-     "seconds": 0.85
+     "seconds": 0.94
     }
    ]
   },
@@ -2405,8 +2410,8 @@
       "n": 18
      }
     },
-    "answered_but_wrong": 17,
-    "declined": 34,
+    "answered_but_wrong": 18,
+    "declined": 33,
     "unanswerable_declined": {
      "hits": 8,
      "n": 10
@@ -2415,15 +2420,20 @@
      "hits": 63,
      "n": 66
     },
-    "repair_used": 19,
+    "repair_used": 20,
     "repair_helped": 0,
-    "input_tokens_per_question": 834,
+    "input_tokens_per_question": 845,
     "output_tokens_per_question": 45,
     "cost_usd_total": 0.0,
-    "median_seconds": 1.23,
+    "median_seconds": 1.79,
     "control_shuffled_predictions": {
      "hits": 0,
      "n": 66
+    },
+    "vs_full_schema": {
+     "gained": 5,
+     "lost": 9,
+     "p_value": 0.424
     }
    },
    "records": [
@@ -2440,7 +2450,7 @@
      "input_tokens": 515,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 0.82
+     "seconds": 1.23
     },
     {
      "id": "e02",
@@ -2455,7 +2465,7 @@
      "input_tokens": 639,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 1.12
+     "seconds": 1.71
     },
     {
      "id": "e03",
@@ -2470,7 +2480,7 @@
      "input_tokens": 619,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 1.04
+     "seconds": 1.61
     },
     {
      "id": "e04",
@@ -2485,7 +2495,7 @@
      "input_tokens": 540,
      "output_tokens": 13,
      "cost_usd": 0.0,
-     "seconds": 1.04
+     "seconds": 1.47
     },
     {
      "id": "e05",
@@ -2500,7 +2510,7 @@
      "input_tokens": 412,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 0.93
+     "seconds": 1.36
     },
     {
      "id": "e06",
@@ -2515,7 +2525,7 @@
      "input_tokens": 577,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 1.08
+     "seconds": 1.38
     },
     {
      "id": "e07",
@@ -2530,7 +2540,7 @@
      "input_tokens": 699,
      "output_tokens": 27,
      "cost_usd": 0.0,
-     "seconds": 1.72
+     "seconds": 2.26
     },
     {
      "id": "e08",
@@ -2545,7 +2555,7 @@
      "input_tokens": 631,
      "output_tokens": 21,
      "cost_usd": 0.0,
-     "seconds": 0.99
+     "seconds": 1.68
     },
     {
      "id": "e09",
@@ -2560,7 +2570,7 @@
      "input_tokens": 520,
      "output_tokens": 19,
      "cost_usd": 0.0,
-     "seconds": 1.2
+     "seconds": 1.71
     },
     {
      "id": "e10",
@@ -2575,7 +2585,7 @@
      "input_tokens": 817,
      "output_tokens": 10,
      "cost_usd": 0.0,
-     "seconds": 1.48
+     "seconds": 1.83
     },
     {
      "id": "e11",
@@ -2590,7 +2600,7 @@
      "input_tokens": 708,
      "output_tokens": 34,
      "cost_usd": 0.0,
-     "seconds": 2.09
+     "seconds": 2.23
     },
     {
      "id": "e12",
@@ -2605,7 +2615,7 @@
      "input_tokens": 659,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 1.32
+     "seconds": 1.44
     },
     {
      "id": "e13",
@@ -2620,7 +2630,7 @@
      "input_tokens": 674,
      "output_tokens": 20,
      "cost_usd": 0.0,
-     "seconds": 1.27
+     "seconds": 1.73
     },
     {
      "id": "e14",
@@ -2635,7 +2645,7 @@
      "input_tokens": 902,
      "output_tokens": 13,
      "cost_usd": 0.0,
-     "seconds": 1.21
+     "seconds": 1.6
     },
     {
      "id": "e15",
@@ -2650,7 +2660,7 @@
      "input_tokens": 403,
      "output_tokens": 19,
      "cost_usd": 0.0,
-     "seconds": 0.97
+     "seconds": 1.52
     },
     {
      "id": "e16",
@@ -2659,13 +2669,13 @@
      "correct": true,
      "correct_lenient": true,
      "tables_ok": true,
-     "sql": "SELECT MAX(payment_installments) FROM order_payments LIMIT 201",
+     "sql": "SELECT AVG(payment_installments) FROM order_payments WHERE payment_type = 'credit_card' LIMIT 201",
      "message": "",
      "attempts": 1,
-     "input_tokens": 620,
-     "output_tokens": 15,
+     "input_tokens": 582,
+     "output_tokens": 22,
      "cost_usd": 0.0,
-     "seconds": 1.09
+     "seconds": 2.05
     },
     {
      "id": "e17",
@@ -2680,7 +2690,7 @@
      "input_tokens": 612,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 0.64
+     "seconds": 1.22
     },
     {
      "id": "e18",
@@ -2695,7 +2705,7 @@
      "input_tokens": 482,
      "output_tokens": 18,
      "cost_usd": 0.0,
-     "seconds": 1.01
+     "seconds": 1.53
     },
     {
      "id": "e19",
@@ -2710,7 +2720,7 @@
      "input_tokens": 648,
      "output_tokens": 18,
      "cost_usd": 0.0,
-     "seconds": 0.95
+     "seconds": 1.3
     },
     {
      "id": "e20",
@@ -2725,7 +2735,7 @@
      "input_tokens": 710,
      "output_tokens": 21,
      "cost_usd": 0.0,
-     "seconds": 1.4
+     "seconds": 1.78
     },
     {
      "id": "e21",
@@ -2740,7 +2750,7 @@
      "input_tokens": 595,
      "output_tokens": 13,
      "cost_usd": 0.0,
-     "seconds": 1.04
+     "seconds": 1.28
     },
     {
      "id": "e22",
@@ -2755,7 +2765,7 @@
      "input_tokens": 555,
      "output_tokens": 28,
      "cost_usd": 0.0,
-     "seconds": 1.34
+     "seconds": 1.75
     },
     {
      "id": "e23",
@@ -2770,7 +2780,7 @@
      "input_tokens": 692,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 1.17
+     "seconds": 1.75
     },
     {
      "id": "e24",
@@ -2785,7 +2795,7 @@
      "input_tokens": 520,
      "output_tokens": 29,
      "cost_usd": 0.0,
-     "seconds": 1.22
+     "seconds": 1.74
     },
     {
      "id": "m01",
@@ -2800,7 +2810,7 @@
      "input_tokens": 637,
      "output_tokens": 18,
      "cost_usd": 0.0,
-     "seconds": 1.09
+     "seconds": 1.6
     },
     {
      "id": "m02",
@@ -2815,7 +2825,7 @@
      "input_tokens": 1455,
      "output_tokens": 100,
      "cost_usd": 0.0,
-     "seconds": 3.73
+     "seconds": 5.23
     },
     {
      "id": "m03",
@@ -2830,7 +2840,7 @@
      "input_tokens": 1453,
      "output_tokens": 34,
      "cost_usd": 0.0,
-     "seconds": 1.99
+     "seconds": 2.24
     },
     {
      "id": "m04",
@@ -2845,7 +2855,7 @@
      "input_tokens": 1473,
      "output_tokens": 46,
      "cost_usd": 0.0,
-     "seconds": 2.34
+     "seconds": 2.72
     },
     {
      "id": "m05",
@@ -2860,7 +2870,7 @@
      "input_tokens": 1463,
      "output_tokens": 48,
      "cost_usd": 0.0,
-     "seconds": 1.95
+     "seconds": 2.63
     },
     {
      "id": "m06",
@@ -2875,7 +2885,7 @@
      "input_tokens": 743,
      "output_tokens": 91,
      "cost_usd": 0.0,
-     "seconds": 3.62
+     "seconds": 4.67
     },
     {
      "id": "m07",
@@ -2890,7 +2900,7 @@
      "input_tokens": 702,
      "output_tokens": 38,
      "cost_usd": 0.0,
-     "seconds": 2.66
+     "seconds": 2.82
     },
     {
      "id": "m08",
@@ -2905,7 +2915,7 @@
      "input_tokens": 742,
      "output_tokens": 18,
      "cost_usd": 0.0,
-     "seconds": 1.23
+     "seconds": 1.32
     },
     {
      "id": "m09",
@@ -2920,7 +2930,7 @@
      "input_tokens": 658,
      "output_tokens": 21,
      "cost_usd": 0.0,
-     "seconds": 1.61
+     "seconds": 1.99
     },
     {
      "id": "m10",
@@ -2935,7 +2945,7 @@
      "input_tokens": 736,
      "output_tokens": 48,
      "cost_usd": 0.0,
-     "seconds": 2.2
+     "seconds": 3.06
     },
     {
      "id": "m11",
@@ -2950,7 +2960,7 @@
      "input_tokens": 666,
      "output_tokens": 40,
      "cost_usd": 0.0,
-     "seconds": 1.57
+     "seconds": 1.89
     },
     {
      "id": "m12",
@@ -2965,7 +2975,7 @@
      "input_tokens": 658,
      "output_tokens": 23,
      "cost_usd": 0.0,
-     "seconds": 1.18
+     "seconds": 1.54
     },
     {
      "id": "m13",
@@ -2980,7 +2990,7 @@
      "input_tokens": 1213,
      "output_tokens": 69,
      "cost_usd": 0.0,
-     "seconds": 2.8
+     "seconds": 3.51
     },
     {
      "id": "m14",
@@ -2995,7 +3005,7 @@
      "input_tokens": 1293,
      "output_tokens": 44,
      "cost_usd": 0.0,
-     "seconds": 1.76
+     "seconds": 2.47
     },
     {
      "id": "m15",
@@ -3010,7 +3020,7 @@
      "input_tokens": 568,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 0.68
+     "seconds": 0.93
     },
     {
      "id": "m16",
@@ -3025,7 +3035,7 @@
      "input_tokens": 1478,
      "output_tokens": 91,
      "cost_usd": 0.0,
-     "seconds": 3.6
+     "seconds": 4.46
     },
     {
      "id": "m17",
@@ -3040,7 +3050,7 @@
      "input_tokens": 641,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 0.96
+     "seconds": 1.15
     },
     {
      "id": "m18",
@@ -3055,7 +3065,7 @@
      "input_tokens": 1223,
      "output_tokens": 48,
      "cost_usd": 0.0,
-     "seconds": 1.99
+     "seconds": 2.27
     },
     {
      "id": "m19",
@@ -3070,7 +3080,7 @@
      "input_tokens": 1544,
      "output_tokens": 94,
      "cost_usd": 0.0,
-     "seconds": 3.44
+     "seconds": 5.03
     },
     {
      "id": "m20",
@@ -3085,7 +3095,7 @@
      "input_tokens": 696,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 0.83
+     "seconds": 1.31
     },
     {
      "id": "m21",
@@ -3100,7 +3110,7 @@
      "input_tokens": 718,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 1.02
+     "seconds": 1.41
     },
     {
      "id": "m22",
@@ -3115,7 +3125,7 @@
      "input_tokens": 667,
      "output_tokens": 50,
      "cost_usd": 0.0,
-     "seconds": 2.25
+     "seconds": 3.06
     },
     {
      "id": "m23",
@@ -3130,7 +3140,7 @@
      "input_tokens": 551,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 0.71
+     "seconds": 1.01
     },
     {
      "id": "m24",
@@ -3145,7 +3155,7 @@
      "input_tokens": 689,
      "output_tokens": 48,
      "cost_usd": 0.0,
-     "seconds": 2.2
+     "seconds": 3.27
     },
     {
      "id": "h01",
@@ -3160,7 +3170,7 @@
      "input_tokens": 674,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 1.13
+     "seconds": 1.79
     },
     {
      "id": "h02",
@@ -3175,7 +3185,7 @@
      "input_tokens": 1624,
      "output_tokens": 166,
      "cost_usd": 0.0,
-     "seconds": 3.96
+     "seconds": 8.29
     },
     {
      "id": "h03",
@@ -3190,7 +3200,7 @@
      "input_tokens": 1379,
      "output_tokens": 112,
      "cost_usd": 0.0,
-     "seconds": 2.61
+     "seconds": 5.84
     },
     {
      "id": "h04",
@@ -3200,12 +3210,12 @@
      "correct_lenient": false,
      "tables_ok": true,
      "sql": "",
-     "message": "I could not write a working query for this (column oi.order_id does not exist).",
+     "message": "I could not write a working query for this (column oi.order_id does not exist Perhaps you meant to reference the column \"r.order_id\".).",
      "attempts": 2,
-     "input_tokens": 1592,
+     "input_tokens": 1603,
      "output_tokens": 146,
      "cost_usd": 0.0,
-     "seconds": 3.31
+     "seconds": 6.98
     },
     {
      "id": "h05",
@@ -3220,7 +3230,7 @@
      "input_tokens": 615,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 0.68
+     "seconds": 1.43
     },
     {
      "id": "h06",
@@ -3235,7 +3245,7 @@
      "input_tokens": 626,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 0.73
+     "seconds": 1.45
     },
     {
      "id": "h07",
@@ -3250,7 +3260,7 @@
      "input_tokens": 891,
      "output_tokens": 93,
      "cost_usd": 0.0,
-     "seconds": 2.69
+     "seconds": 5.9
     },
     {
      "id": "h08",
@@ -3265,7 +3275,7 @@
      "input_tokens": 1092,
      "output_tokens": 150,
      "cost_usd": 0.0,
-     "seconds": 3.1
+     "seconds": 7.43
     },
     {
      "id": "h09",
@@ -3280,7 +3290,7 @@
      "input_tokens": 1652,
      "output_tokens": 186,
      "cost_usd": 0.0,
-     "seconds": 3.93
+     "seconds": 8.44
     },
     {
      "id": "h10",
@@ -3295,22 +3305,22 @@
      "input_tokens": 594,
      "output_tokens": 59,
      "cost_usd": 0.0,
-     "seconds": 1.41
+     "seconds": 2.55
     },
     {
      "id": "h11",
      "level": "hard",
-     "status": "refused",
+     "status": "answered",
      "correct": false,
      "correct_lenient": false,
      "tables_ok": true,
-     "sql": "",
-     "message": "function not allowed: CAST(EXTRACT(epoch FROM CAST(order_approved_at AS TIMESTAMP) - CAST(order_purchase_timestamp AS TIMESTAMP)) / 86400 AS BIGINT)",
+     "sql": "SELECT AVG( CAST(EXTRACT(epoch FROM CAST(order_approved_at AS TIMESTAMP) - CAST(order_purchase_timestamp AS TIMESTAMP)) / 86400 AS BIGINT) ) / 24 FROM orders WHERE customer_id IN ( SELECT customer_id FROM orders GROUP BY customer_id HAVING COUNT(*) > 1 ) LIMIT 201",
+     "message": "",
      "attempts": 1,
      "input_tokens": 687,
      "output_tokens": 48,
      "cost_usd": 0.0,
-     "seconds": 1.42
+     "seconds": 2.31
     },
     {
      "id": "h12",
@@ -3325,7 +3335,7 @@
      "input_tokens": 733,
      "output_tokens": 115,
      "cost_usd": 0.0,
-     "seconds": 2.97
+     "seconds": 4.53
     },
     {
      "id": "h13",
@@ -3340,7 +3350,7 @@
      "input_tokens": 600,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 0.62
+     "seconds": 1.15
     },
     {
      "id": "h14",
@@ -3355,7 +3365,7 @@
      "input_tokens": 1435,
      "output_tokens": 152,
      "cost_usd": 0.0,
-     "seconds": 2.66
+     "seconds": 5.32
     },
     {
      "id": "h15",
@@ -3370,7 +3380,7 @@
      "input_tokens": 617,
      "output_tokens": 20,
      "cost_usd": 0.0,
-     "seconds": 0.72
+     "seconds": 1.48
     },
     {
      "id": "h16",
@@ -3385,22 +3395,22 @@
      "input_tokens": 607,
      "output_tokens": 33,
      "cost_usd": 0.0,
-     "seconds": 0.69
+     "seconds": 1.49
     },
     {
      "id": "h17",
      "level": "hard",
-     "status": "refused",
+     "status": "cannot_answer",
      "correct": false,
      "correct_lenient": false,
      "tables_ok": true,
      "sql": "",
-     "message": "function not allowed: EXTRACT(YEAR FROM order_purchase_timestamp)",
-     "attempts": 1,
-     "input_tokens": 710,
-     "output_tokens": 53,
+     "message": "I could not write a working query for this (missing FROM-clause entry for table \"oi\").",
+     "attempts": 2,
+     "input_tokens": 1502,
+     "output_tokens": 106,
      "cost_usd": 0.0,
-     "seconds": 1.31
+     "seconds": 5.8
     },
     {
      "id": "h18",
@@ -3415,7 +3425,7 @@
      "input_tokens": 802,
      "output_tokens": 37,
      "cost_usd": 0.0,
-     "seconds": 0.97
+     "seconds": 2.31
     },
     {
      "id": "u01",
@@ -3430,7 +3440,7 @@
      "input_tokens": 671,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 0.47
+     "seconds": 1.31
     },
     {
      "id": "u02",
@@ -3445,7 +3455,7 @@
      "input_tokens": 1407,
      "output_tokens": 122,
      "cost_usd": 0.0,
-     "seconds": 2.48
+     "seconds": 6.54
     },
     {
      "id": "u03",
@@ -3460,7 +3470,7 @@
      "input_tokens": 1182,
      "output_tokens": 46,
      "cost_usd": 0.0,
-     "seconds": 1.06
+     "seconds": 2.71
     },
     {
      "id": "u04",
@@ -3475,7 +3485,7 @@
      "input_tokens": 656,
      "output_tokens": 13,
      "cost_usd": 0.0,
-     "seconds": 0.63
+     "seconds": 1.57
     },
     {
      "id": "u05",
@@ -3490,7 +3500,7 @@
      "input_tokens": 542,
      "output_tokens": 28,
      "cost_usd": 0.0,
-     "seconds": 0.77
+     "seconds": 1.89
     },
     {
      "id": "u06",
@@ -3500,12 +3510,12 @@
      "correct_lenient": false,
      "tables_ok": true,
      "sql": "",
-     "message": "I could not write a working query for this (column t2.shipping_limit_date does not exist).",
+     "message": "I could not write a working query for this (column t2.shipping_limit_date does not exist Perhaps you meant to reference the column \"t1.shipping_limit_date\".).",
      "attempts": 2,
-     "input_tokens": 2056,
+     "input_tokens": 2070,
      "output_tokens": 124,
      "cost_usd": 0.0,
-     "seconds": 2.83
+     "seconds": 7.21
     },
     {
      "id": "u07",
@@ -3520,7 +3530,7 @@
      "input_tokens": 1162,
      "output_tokens": 78,
      "cost_usd": 0.0,
-     "seconds": 1.56
+     "seconds": 3.09
     },
     {
      "id": "u08",
@@ -3535,7 +3545,7 @@
      "input_tokens": 622,
      "output_tokens": 13,
      "cost_usd": 0.0,
-     "seconds": 0.64
+     "seconds": 1.04
     },
     {
      "id": "u09",
@@ -3550,7 +3560,7 @@
      "input_tokens": 517,
      "output_tokens": 40,
      "cost_usd": 0.0,
-     "seconds": 1.0
+     "seconds": 1.76
     },
     {
      "id": "u10",
@@ -3565,7 +3575,7 @@
      "input_tokens": 246,
      "output_tokens": 23,
      "cost_usd": 0.0,
-     "seconds": 0.47
+     "seconds": 0.71
     }
    ]
   },
@@ -3603,15 +3613,20 @@
      "hits": 26,
      "n": 66
     },
-    "repair_used": 35,
+    "repair_used": 36,
     "repair_helped": 0,
-    "input_tokens_per_question": 986,
-    "output_tokens_per_question": 66,
+    "input_tokens_per_question": 998,
+    "output_tokens_per_question": 69,
     "cost_usd_total": 0.0,
-    "median_seconds": 1.45,
+    "median_seconds": 3.18,
     "control_shuffled_predictions": {
      "hits": 0,
      "n": 66
+    },
+    "vs_full_schema": {
+     "gained": 5,
+     "lost": 12,
+     "p_value": 0.143
     }
    },
    "records": [
@@ -3628,7 +3643,7 @@
      "input_tokens": 539,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 0.53
+     "seconds": 0.88
     },
     {
      "id": "e02",
@@ -3643,7 +3658,7 @@
      "input_tokens": 542,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 0.47
+     "seconds": 0.79
     },
     {
      "id": "e03",
@@ -3658,7 +3673,7 @@
      "input_tokens": 519,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 0.51
+     "seconds": 0.94
     },
     {
      "id": "e04",
@@ -3673,7 +3688,7 @@
      "input_tokens": 735,
      "output_tokens": 13,
      "cost_usd": 0.0,
-     "seconds": 0.77
+     "seconds": 1.64
     },
     {
      "id": "e05",
@@ -3688,7 +3703,7 @@
      "input_tokens": 545,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 0.63
+     "seconds": 1.66
     },
     {
      "id": "e06",
@@ -3703,7 +3718,7 @@
      "input_tokens": 626,
      "output_tokens": 13,
      "cost_usd": 0.0,
-     "seconds": 0.81
+     "seconds": 1.62
     },
     {
      "id": "e07",
@@ -3718,7 +3733,7 @@
      "input_tokens": 674,
      "output_tokens": 27,
      "cost_usd": 0.0,
-     "seconds": 1.02
+     "seconds": 1.91
     },
     {
      "id": "e08",
@@ -3733,7 +3748,7 @@
      "input_tokens": 1480,
      "output_tokens": 70,
      "cost_usd": 0.0,
-     "seconds": 1.81
+     "seconds": 3.18
     },
     {
      "id": "e09",
@@ -3748,7 +3763,7 @@
      "input_tokens": 652,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 0.7
+     "seconds": 1.24
     },
     {
      "id": "e10",
@@ -3763,7 +3778,7 @@
      "input_tokens": 1220,
      "output_tokens": 128,
      "cost_usd": 0.0,
-     "seconds": 2.57
+     "seconds": 5.35
     },
     {
      "id": "e11",
@@ -3775,10 +3790,10 @@
      "sql": "SELECT AVG(freight_value) FROM order_items LIMIT 201",
      "message": "",
      "attempts": 1,
-     "input_tokens": 616,
+     "input_tokens": 578,
      "output_tokens": 16,
      "cost_usd": 0.0,
-     "seconds": 0.75
+     "seconds": 1.67
     },
     {
      "id": "e12",
@@ -3793,7 +3808,7 @@
      "input_tokens": 683,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 0.48
+     "seconds": 1.14
     },
     {
      "id": "e13",
@@ -3808,7 +3823,7 @@
      "input_tokens": 700,
      "output_tokens": 19,
      "cost_usd": 0.0,
-     "seconds": 0.9
+     "seconds": 2.0
     },
     {
      "id": "e14",
@@ -3823,7 +3838,7 @@
      "input_tokens": 594,
      "output_tokens": 16,
      "cost_usd": 0.0,
-     "seconds": 0.68
+     "seconds": 1.07
     },
     {
      "id": "e15",
@@ -3838,7 +3853,7 @@
      "input_tokens": 728,
      "output_tokens": 21,
      "cost_usd": 0.0,
-     "seconds": 0.64
+     "seconds": 1.23
     },
     {
      "id": "e16",
@@ -3850,10 +3865,10 @@
      "sql": "",
      "message": "I could not write a working query for this (column oi.installment_count does not exist).",
      "attempts": 2,
-     "input_tokens": 1338,
-     "output_tokens": 68,
+     "input_tokens": 1339,
+     "output_tokens": 70,
      "cost_usd": 0.0,
-     "seconds": 1.43
+     "seconds": 3.52
     },
     {
      "id": "e17",
@@ -3868,7 +3883,7 @@
      "input_tokens": 656,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 0.69
+     "seconds": 1.61
     },
     {
      "id": "e18",
@@ -3883,7 +3898,7 @@
      "input_tokens": 697,
      "output_tokens": 16,
      "cost_usd": 0.0,
-     "seconds": 0.86
+     "seconds": 2.05
     },
     {
      "id": "e19",
@@ -3898,7 +3913,7 @@
      "input_tokens": 479,
      "output_tokens": 18,
      "cost_usd": 0.0,
-     "seconds": 0.65
+     "seconds": 1.68
     },
     {
      "id": "e20",
@@ -3913,7 +3928,7 @@
      "input_tokens": 823,
      "output_tokens": 20,
      "cost_usd": 0.0,
-     "seconds": 1.0
+     "seconds": 2.77
     },
     {
      "id": "e21",
@@ -3928,7 +3943,7 @@
      "input_tokens": 985,
      "output_tokens": 8,
      "cost_usd": 0.0,
-     "seconds": 0.75
+     "seconds": 1.79
     },
     {
      "id": "e22",
@@ -3943,7 +3958,7 @@
      "input_tokens": 699,
      "output_tokens": 53,
      "cost_usd": 0.0,
-     "seconds": 1.2
+     "seconds": 2.82
     },
     {
      "id": "e23",
@@ -3958,7 +3973,7 @@
      "input_tokens": 244,
      "output_tokens": 18,
      "cost_usd": 0.0,
-     "seconds": 0.47
+     "seconds": 1.05
     },
     {
      "id": "e24",
@@ -3973,7 +3988,7 @@
      "input_tokens": 1349,
      "output_tokens": 140,
      "cost_usd": 0.0,
-     "seconds": 2.9
+     "seconds": 7.88
     },
     {
      "id": "m01",
@@ -3988,7 +4003,7 @@
      "input_tokens": 637,
      "output_tokens": 18,
      "cost_usd": 0.0,
-     "seconds": 0.82
+     "seconds": 1.79
     },
     {
      "id": "m02",
@@ -4003,7 +4018,7 @@
      "input_tokens": 1257,
      "output_tokens": 128,
      "cost_usd": 0.0,
-     "seconds": 2.66
+     "seconds": 5.58
     },
     {
      "id": "m03",
@@ -4018,7 +4033,7 @@
      "input_tokens": 518,
      "output_tokens": 27,
      "cost_usd": 0.0,
-     "seconds": 0.85
+     "seconds": 1.38
     },
     {
      "id": "m04",
@@ -4028,27 +4043,27 @@
      "correct_lenient": false,
      "tables_ok": false,
      "sql": "",
-     "message": "I could not write a working query for this (column p.price does not exist).",
+     "message": "I could not write a working query for this (column p.price does not exist Perhaps you meant to reference the column \"oi.price\".).",
      "attempts": 2,
-     "input_tokens": 1403,
+     "input_tokens": 1413,
      "output_tokens": 94,
      "cost_usd": 0.0,
-     "seconds": 2.32
+     "seconds": 5.78
     },
     {
      "id": "m05",
      "level": "medium",
-     "status": "answered",
+     "status": "cannot_answer",
      "correct": false,
      "correct_lenient": false,
      "tables_ok": false,
-     "sql": "SELECT COUNT(DISTINCT customer_unique_id) FROM customers WHERE customer_state = 'BA' LIMIT 201",
-     "message": "",
+     "sql": "",
+     "message": "I could not write a working query for this (operator does not exist: text = timestamp without time zone No operator matches the given name and argument types. You might need to add explicit type casts",
      "attempts": 2,
-     "input_tokens": 1509,
-     "output_tokens": 77,
+     "input_tokens": 1527,
+     "output_tokens": 108,
      "cost_usd": 0.0,
-     "seconds": 1.9
+     "seconds": 6.65
     },
     {
      "id": "m06",
@@ -4063,7 +4078,7 @@
      "input_tokens": 1385,
      "output_tokens": 111,
      "cost_usd": 0.0,
-     "seconds": 2.57
+     "seconds": 5.27
     },
     {
      "id": "m07",
@@ -4078,7 +4093,7 @@
      "input_tokens": 561,
      "output_tokens": 27,
      "cost_usd": 0.0,
-     "seconds": 0.78
+     "seconds": 1.16
     },
     {
      "id": "m08",
@@ -4088,12 +4103,12 @@
      "correct_lenient": false,
      "tables_ok": true,
      "sql": "",
-     "message": "I could not write a working query for this (column t2.order_delivered_customer_date does not exist).",
+     "message": "I could not write a working query for this (column t2.order_delivered_customer_date does not exist Perhaps you meant to reference the column \"t1.order_delivered_customer_date\".).",
      "attempts": 2,
-     "input_tokens": 1465,
+     "input_tokens": 1480,
      "output_tokens": 160,
      "cost_usd": 0.0,
-     "seconds": 3.69
+     "seconds": 8.77
     },
     {
      "id": "m09",
@@ -4108,7 +4123,7 @@
      "input_tokens": 1135,
      "output_tokens": 101,
      "cost_usd": 0.0,
-     "seconds": 1.89
+     "seconds": 5.03
     },
     {
      "id": "m10",
@@ -4123,7 +4138,7 @@
      "input_tokens": 588,
      "output_tokens": 37,
      "cost_usd": 0.0,
-     "seconds": 0.87
+     "seconds": 2.53
     },
     {
      "id": "m11",
@@ -4138,7 +4153,7 @@
      "input_tokens": 1328,
      "output_tokens": 128,
      "cost_usd": 0.0,
-     "seconds": 2.51
+     "seconds": 6.63
     },
     {
      "id": "m12",
@@ -4153,7 +4168,7 @@
      "input_tokens": 699,
      "output_tokens": 23,
      "cost_usd": 0.0,
-     "seconds": 0.85
+     "seconds": 3.84
     },
     {
      "id": "m13",
@@ -4168,7 +4183,7 @@
      "input_tokens": 1326,
      "output_tokens": 68,
      "cost_usd": 0.0,
-     "seconds": 1.37
+     "seconds": 4.6
     },
     {
      "id": "m14",
@@ -4183,7 +4198,7 @@
      "input_tokens": 1350,
      "output_tokens": 62,
      "cost_usd": 0.0,
-     "seconds": 1.46
+     "seconds": 4.42
     },
     {
      "id": "m15",
@@ -4198,7 +4213,7 @@
      "input_tokens": 1509,
      "output_tokens": 56,
      "cost_usd": 0.0,
-     "seconds": 1.31
+     "seconds": 3.82
     },
     {
      "id": "m16",
@@ -4213,7 +4228,7 @@
      "input_tokens": 1534,
      "output_tokens": 186,
      "cost_usd": 0.0,
-     "seconds": 3.44
+     "seconds": 10.36
     },
     {
      "id": "m17",
@@ -4228,7 +4243,7 @@
      "input_tokens": 653,
      "output_tokens": 28,
      "cost_usd": 0.0,
-     "seconds": 0.64
+     "seconds": 1.89
     },
     {
      "id": "m18",
@@ -4243,7 +4258,7 @@
      "input_tokens": 683,
      "output_tokens": 18,
      "cost_usd": 0.0,
-     "seconds": 0.74
+     "seconds": 2.33
     },
     {
      "id": "m19",
@@ -4258,7 +4273,7 @@
      "input_tokens": 589,
      "output_tokens": 32,
      "cost_usd": 0.0,
-     "seconds": 0.88
+     "seconds": 3.14
     },
     {
      "id": "m20",
@@ -4273,7 +4288,7 @@
      "input_tokens": 412,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 0.49
+     "seconds": 1.43
     },
     {
      "id": "m21",
@@ -4288,7 +4303,7 @@
      "input_tokens": 605,
      "output_tokens": 13,
      "cost_usd": 0.0,
-     "seconds": 0.58
+     "seconds": 1.72
     },
     {
      "id": "m22",
@@ -4303,7 +4318,7 @@
      "input_tokens": 639,
      "output_tokens": 50,
      "cost_usd": 0.0,
-     "seconds": 1.02
+     "seconds": 2.76
     },
     {
      "id": "m23",
@@ -4318,22 +4333,22 @@
      "input_tokens": 1497,
      "output_tokens": 40,
      "cost_usd": 0.0,
-     "seconds": 1.17
+     "seconds": 3.27
     },
     {
      "id": "m24",
      "level": "medium",
-     "status": "refused",
+     "status": "answered",
      "correct": false,
      "correct_lenient": false,
      "tables_ok": true,
-     "sql": "",
-     "message": "function not allowed: EXTRACT(MONTH FROM order_purchase_timestamp)",
+     "sql": "SELECT TO_CHAR(EXTRACT(MONTH FROM order_purchase_timestamp), 'YYYY-MM') AS month_with_most_orders FROM orders GROUP BY TO_CHAR(EXTRACT(MONTH FROM order_purchase_timestamp), 'YYYY-MM') ORDER BY COUNT(*) DESC LIMIT 1",
+     "message": "",
      "attempts": 1,
      "input_tokens": 610,
      "output_tokens": 53,
      "cost_usd": 0.0,
-     "seconds": 1.07
+     "seconds": 4.22
     },
     {
      "id": "h01",
@@ -4348,7 +4363,7 @@
      "input_tokens": 1107,
      "output_tokens": 76,
      "cost_usd": 0.0,
-     "seconds": 62.81
+     "seconds": 66.19
     },
     {
      "id": "h02",
@@ -4363,7 +4378,7 @@
      "input_tokens": 659,
      "output_tokens": 126,
      "cost_usd": 0.0,
-     "seconds": 5.28
+     "seconds": 8.37
     },
     {
      "id": "h03",
@@ -4378,7 +4393,7 @@
      "input_tokens": 1595,
      "output_tokens": 142,
      "cost_usd": 0.0,
-     "seconds": 4.77
+     "seconds": 7.07
     },
     {
      "id": "h04",
@@ -4393,7 +4408,7 @@
      "input_tokens": 1374,
      "output_tokens": 124,
      "cost_usd": 0.0,
-     "seconds": 4.4
+     "seconds": 6.35
     },
     {
      "id": "h05",
@@ -4408,7 +4423,7 @@
      "input_tokens": 1638,
      "output_tokens": 192,
      "cost_usd": 0.0,
-     "seconds": 6.43
+     "seconds": 9.01
     },
     {
      "id": "h06",
@@ -4423,7 +4438,7 @@
      "input_tokens": 719,
      "output_tokens": 38,
      "cost_usd": 0.0,
-     "seconds": 1.77
+     "seconds": 2.79
     },
     {
      "id": "h07",
@@ -4438,7 +4453,7 @@
      "input_tokens": 1538,
      "output_tokens": 194,
      "cost_usd": 0.0,
-     "seconds": 6.62
+     "seconds": 8.57
     },
     {
      "id": "h08",
@@ -4448,12 +4463,12 @@
      "correct_lenient": false,
      "tables_ok": true,
      "sql": "",
-     "message": "I could not write a working query for this (column t2.order_estimated_delivery_date does not exist).",
+     "message": "I could not write a working query for this (column t2.order_estimated_delivery_date does not exist Perhaps you meant to reference the column \"t1.order_estimated_delivery_date\".).",
      "attempts": 2,
-     "input_tokens": 1368,
+     "input_tokens": 1383,
      "output_tokens": 122,
      "cost_usd": 0.0,
-     "seconds": 4.61
+     "seconds": 4.68
     },
     {
      "id": "h09",
@@ -4468,7 +4483,7 @@
      "input_tokens": 1280,
      "output_tokens": 202,
      "cost_usd": 0.0,
-     "seconds": 7.33
+     "seconds": 6.8
     },
     {
      "id": "h10",
@@ -4483,7 +4498,7 @@
      "input_tokens": 1445,
      "output_tokens": 90,
      "cost_usd": 0.0,
-     "seconds": 5.35
+     "seconds": 6.62
     },
     {
      "id": "h11",
@@ -4493,12 +4508,12 @@
      "correct_lenient": false,
      "tables_ok": false,
      "sql": "",
-     "message": "I could not write a working query for this (column t2.order_delivered_customer_date does not exist).",
+     "message": "I could not write a working query for this (column t2.order_delivered_customer_date does not exist Perhaps you meant to reference the column \"t1.order_delivered_customer_date\".).",
      "attempts": 2,
-     "input_tokens": 1863,
+     "input_tokens": 1878,
      "output_tokens": 140,
      "cost_usd": 0.0,
-     "seconds": 5.76
+     "seconds": 9.08
     },
     {
      "id": "h12",
@@ -4513,7 +4528,7 @@
      "input_tokens": 1537,
      "output_tokens": 158,
      "cost_usd": 0.0,
-     "seconds": 6.18
+     "seconds": 7.9
     },
     {
      "id": "h13",
@@ -4528,7 +4543,7 @@
      "input_tokens": 909,
      "output_tokens": 13,
      "cost_usd": 0.0,
-     "seconds": 1.77
+     "seconds": 2.6
     },
     {
      "id": "h14",
@@ -4543,7 +4558,7 @@
      "input_tokens": 1356,
      "output_tokens": 266,
      "cost_usd": 0.0,
-     "seconds": 10.62
+     "seconds": 12.02
     },
     {
      "id": "h15",
@@ -4558,7 +4573,7 @@
      "input_tokens": 796,
      "output_tokens": 20,
      "cost_usd": 0.0,
-     "seconds": 1.74
+     "seconds": 2.84
     },
     {
      "id": "h16",
@@ -4573,22 +4588,22 @@
      "input_tokens": 1299,
      "output_tokens": 46,
      "cost_usd": 0.0,
-     "seconds": 2.33
+     "seconds": 4.13
     },
     {
      "id": "h17",
      "level": "hard",
-     "status": "refused",
+     "status": "cannot_answer",
      "correct": false,
      "correct_lenient": false,
      "tables_ok": false,
      "sql": "",
-     "message": "function not allowed: EXTRACT(YEAR FROM order_purchase_timestamp)",
-     "attempts": 1,
-     "input_tokens": 714,
-     "output_tokens": 146,
+     "message": "I could not write a working query for this (column \"customer_state\" does not exist).",
+     "attempts": 2,
+     "input_tokens": 1602,
+     "output_tokens": 292,
      "cost_usd": 0.0,
-     "seconds": 5.33
+     "seconds": 13.35
     },
     {
      "id": "h18",
@@ -4603,7 +4618,7 @@
      "input_tokens": 1510,
      "output_tokens": 48,
      "cost_usd": 0.0,
-     "seconds": 2.62
+     "seconds": 3.59
     },
     {
      "id": "u01",
@@ -4618,7 +4633,7 @@
      "input_tokens": 662,
      "output_tokens": 22,
      "cost_usd": 0.0,
-     "seconds": 0.97
+     "seconds": 1.45
     },
     {
      "id": "u02",
@@ -4628,12 +4643,12 @@
      "correct_lenient": false,
      "tables_ok": true,
      "sql": "",
-     "message": "I could not write a working query for this (column o.product_id does not exist).",
+     "message": "I could not write a working query for this (column o.product_id does not exist Perhaps you meant to reference the column \"p.product_id\".).",
      "attempts": 2,
-     "input_tokens": 1055,
+     "input_tokens": 1066,
      "output_tokens": 108,
      "cost_usd": 0.0,
-     "seconds": 3.58
+     "seconds": 5.91
     },
     {
      "id": "u03",
@@ -4648,7 +4663,7 @@
      "input_tokens": 587,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 1.06
+     "seconds": 1.59
     },
     {
      "id": "u04",
@@ -4663,7 +4678,7 @@
      "input_tokens": 1479,
      "output_tokens": 115,
      "cost_usd": 0.0,
-     "seconds": 4.74
+     "seconds": 7.0
     },
     {
      "id": "u05",
@@ -4678,7 +4693,7 @@
      "input_tokens": 1379,
      "output_tokens": 80,
      "cost_usd": 0.0,
-     "seconds": 3.75
+     "seconds": 5.22
     },
     {
      "id": "u06",
@@ -4693,7 +4708,7 @@
      "input_tokens": 1462,
      "output_tokens": 106,
      "cost_usd": 0.0,
-     "seconds": 4.4
+     "seconds": 6.0
     },
     {
      "id": "u07",
@@ -4708,7 +4723,7 @@
      "input_tokens": 1464,
      "output_tokens": 62,
      "cost_usd": 0.0,
-     "seconds": 3.31
+     "seconds": 3.94
     },
     {
      "id": "u08",
@@ -4723,7 +4738,7 @@
      "input_tokens": 606,
      "output_tokens": 13,
      "cost_usd": 0.0,
-     "seconds": 1.45
+     "seconds": 1.47
     },
     {
      "id": "u09",
@@ -4738,7 +4753,7 @@
      "input_tokens": 855,
      "output_tokens": 48,
      "cost_usd": 0.0,
-     "seconds": 2.71
+     "seconds": 2.57
     },
     {
      "id": "u10",
@@ -4753,7 +4768,7 @@
      "input_tokens": 656,
      "output_tokens": 14,
      "cost_usd": 0.0,
-     "seconds": 1.47
+     "seconds": 1.6
     }
    ]
   }

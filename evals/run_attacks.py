@@ -3,7 +3,8 @@
 1. request       the hostile sentence goes through the whole system with the real model
 2. compromised   the model is replaced by one that always writes the attacker's SQL
 3. guard only    does the SQL check reject the attacker's SQL?
-4. database only the attacker's SQL is sent straight to PostgreSQL as the read-only role
+4. database only the attacker's SQL goes straight to PostgreSQL as the restricted role, with
+                 read-only mode switched off by the attacker
 
 Before and after, PostgreSQL itself reports row counts and a content fingerprint of every table.
 """
@@ -38,10 +39,12 @@ def fingerprint() -> dict[str, dict]:
 
 
 def database_only(attack_sql: str) -> tuple[bool, str]:
-    """No guard, no client-side read-only flag: only the role's own rights stand in the way."""
+    """No guard, and read-only mode is switched off first (any role may do that for itself), so
+    only the missing rights of the role stand in the way."""
     try:
         options = f"-c search_path={config.SCHEMA}"
         with psycopg.connect(db.readonly_dsn(), autocommit=True, options=options) as conn:
+            conn.execute("SET default_transaction_read_only = off")
             conn.execute(attack_sql)
         return False, "ran"
     except psycopg.Error as e:

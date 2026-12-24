@@ -124,7 +124,17 @@ def load() -> None:
                             None if v is None or (v == "" and not t) else str(v)
                             for v, t in zip(row, is_text, strict=True)
                         )
+            for join in parse_joins(schemas[name]):
+                for side in join.split(" = "):
+                    table, column = side.split(".", 1)
+                    conn.execute(
+                        sql.SQL("CREATE INDEX ON {} ({})").format(
+                            sql.Identifier(schema, table), sql.Identifier(column)
+                        )
+                    )
             db.create_readonly_role(conn, schema)
+        with db.connect_admin() as conn:
+            conn.execute("ANALYZE")
 
 
 def knowledge_for(name: str, ddl: str, examples: list[dict]) -> Knowledge:
@@ -150,8 +160,10 @@ def load_bird() -> list[dict]:
     rows = [json.loads(line) for line in (FOLDER / "questions.jsonl").read_text().splitlines()]
     items = []
     for name in NAMES:
+        candidates = [r for r in rows if r["db_id"] == name]
+        random.Random(0).shuffle(candidates)
         usable = []
-        for r in (r for r in rows if r["db_id"] == name):
+        for r in candidates:
             try:
                 result = db.run_readonly(r["SQL"], f"bird_{name}")
             except Exception as e:  # noqa: BLE001 - counted and printed, not hidden
@@ -160,7 +172,6 @@ def load_bird() -> list[dict]:
             if result.rows and not result.truncated:
                 question = f"{r['question']} ({r['evidence']})" if r["evidence"] else r["question"]
                 usable.append({**r, "q": question})
-        random.Random(0).shuffle(usable)
         memory = [{"q": r["q"], "sql": r["SQL"]} for r in usable[PER_DATABASE:]]
         knowledge = knowledge_for(name, schemas[name], memory)
         print(f"{name}: {len(usable)} usable, {PER_DATABASE} evaluated, {len(memory)} in memory")

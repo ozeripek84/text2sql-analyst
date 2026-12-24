@@ -1,5 +1,5 @@
 import yaml
-from sqlglot import exp, parse_one
+from sqlglot import parse_one
 
 from text2sql import config
 from text2sql.knowledge import olist, tokens
@@ -27,9 +27,7 @@ def test_retrieval_picks_the_obvious_table():
 
 def test_bridge_tables_are_added():
     tables = olist()._connect(["customers", "sellers"])
-    assert {"customers", "sellers"} < set(tables)
-    joined = parse_one("SELECT 1 FROM " + ", ".join(tables))
-    assert len(list(joined.find_all(exp.Table))) >= 3
+    assert {"customers", "orders", "order_items", "sellers"} == set(tables)
 
 
 def test_unknown_words_fall_back_to_the_full_schema():
@@ -47,3 +45,16 @@ def test_knowledge_describes_the_real_columns(database):
         ).fetchall()
     described = {(t, c) for t, d in olist().tables.items() for c in d["columns"]}
     assert described == set(rows)
+
+
+def test_database_without_glossary_or_examples():
+    from text2sql.knowledge import Knowledge
+
+    schema = {"tables": {"hero": {"description": "heroes", "columns": {"name": "hero name"}}}}
+    context = Knowledge(schema, []).retrieve("Which hero?", examples=3)
+    assert (context.tables, context.notes, context.examples) == (["hero"], [], [])
+
+
+def test_zip_code_table_is_not_used_as_a_shortcut():
+    tables = olist()._connect(["sellers", "geolocation", "customers"])
+    assert {"orders", "order_items"} <= set(tables)

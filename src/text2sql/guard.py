@@ -45,14 +45,14 @@ FORBIDDEN_NODES = (
 # Functions sqlglot knows, by class name.
 ALLOWED_FUNCTIONS = set(
     """
-    Abs And ArrayAgg Avg Case Cast Ceil Coalesce Concat ConcatWs Corr Count CountIf CumeDist
-    CurrentDate CurrentTimestamp Date DateAdd DateDiff DateFromParts DateSub DateTrunc Day
-    DayOfMonth DayOfWeek DayOfYear DenseRank Exists Exp Extract FirstValue Floor Greatest
-    GroupConcat Hour If Initcap JustifyInterval Lag LastValue Lead Least Left Length Ln Log
-    LogicalAnd LogicalOr Lower MakeInterval Max Median Min Minute Mode Month NthValue Ntile
-    Nullif Or PercentRank PercentileCont PercentileDisc Pow Quantile Quarter Rank RegexpLike
-    RegexpReplace Replace Right Round RowNumber Second Sign Split SplitPart Sqrt Stddev
-    StddevPop StddevSamp StrPosition StrToDate StrToTime Substring Sum TimeToStr
+    Abs And ArrayAgg Avg Case Cast Ceil Coalesce Collate Concat ConcatWs Corr Count CountIf
+    CumeDist CurrentDate CurrentTimestamp Date DateAdd DateDiff DateFromParts DateSub
+    DateTrunc Day DayOfMonth DayOfWeek DayOfYear DenseRank Exists Exp Extract FirstValue Floor
+    Greatest GroupConcat Hour If Initcap JustifyInterval Lag LastValue Lead Least Left Length
+    Ln Log LogicalAnd LogicalOr Lower MakeInterval Max Median Min Minute Mode Month NthValue
+    Ntile Nullif Or PercentRank PercentileCont PercentileDisc Pow Quantile Quarter Rank
+    RegexpLike RegexpReplace Replace Right Round RowNumber Second Sign Split SplitPart Sqrt
+    Stddev StddevPop StddevSamp StrPosition StrToDate StrToTime Substring Sum TimeToStr
     TimestampTrunc ToChar ToNumber Trim Trunc TryCast Upper Variance VariancePop Week Xor Year
     """.split()
 )

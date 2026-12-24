@@ -28,7 +28,7 @@ class BM25:
     def __init__(self, documents: list[str], k1: float = 1.5, b: float = 0.75):
         self.docs = [Counter(tokens(d)) for d in documents]
         self.k1, self.b = k1, b
-        self.avg_len = sum(sum(d.values()) for d in self.docs) / len(self.docs)
+        self.avg_len = sum(sum(d.values()) for d in self.docs) / max(1, len(self.docs))
         df = Counter(term for d in self.docs for term in d)
         n = len(self.docs)
         self.idf = {t: math.log(1 + (n - c + 0.5) / (c + 0.5)) for t, c in df.items()}
@@ -64,8 +64,8 @@ class Knowledge:
         self.assumptions: dict[str, str] = schema.get("assumptions", {})
         self.examples = examples
         self._table_index = BM25([self._table_document(t) for t in self.tables])
-        self._note_index = BM25([f"{k} {v}" for k, v in self.glossary.items()] or ["-"])
-        self._example_index = BM25([e["q"] for e in examples] or ["-"])
+        self._note_index = BM25([f"{k} {v}" for k, v in self.glossary.items()])
+        self._example_index = BM25([e["q"] for e in examples])
 
     def _table_document(self, name: str) -> str:
         table = self.tables[name]
@@ -96,6 +96,7 @@ class Knowledge:
             left, right = (side.split(".")[0].strip() for side in join.split("="))
             graph[left].append(right)
             graph[right].append(left)
+        picked = sorted(picked, key=lambda t: not self.tables[t].get("bridge", True))
         connected = {picked[0]}
         for target in picked[1:]:
             paths = deque([[target]])
@@ -105,6 +106,8 @@ class Knowledge:
                 if path[-1] in connected:
                     connected.update(path)
                     break
+                if path[-1] != target and not self.tables[path[-1]].get("bridge", True):
+                    continue
                 for neighbour in graph[path[-1]]:
                     if neighbour not in seen:
                         seen.add(neighbour)

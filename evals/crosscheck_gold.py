@@ -4,6 +4,7 @@ The SQL and the pandas versions share no code path (not even the database), so a
 multiplies rows or a wrong filter in the gold SQL shows up as a mismatch.
 """
 
+import json
 import sys
 
 import pandas as pd
@@ -198,7 +199,10 @@ def main() -> int:
         if not same_result(sql_rows, as_rows(second[g["id"]])):
             mismatches += 1
             print(f"MISMATCH {g['id']}: sql={sql_rows[:3]} pandas={as_rows(second[g['id']])[:3]}")
-    print(f"{len(gold) - mismatches}/{len(gold)} gold answers agree with pandas")
+    result = {"hits": len(gold) - mismatches, "n": len(gold)}
+    path = config.ROOT / "evals/results/gold_crosscheck.json"
+    path.write_text(json.dumps(result) + "\n")
+    print(f"{result['hits']}/{result['n']} gold answers agree with pandas")
     return 1 if mismatches else 0
 
 

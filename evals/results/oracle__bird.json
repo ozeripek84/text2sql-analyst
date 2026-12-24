@@ -1,0 +1,40 @@
+{
+ "accuracy": {
+  "hits": 60,
+  "n": 60
+ },
+ "accuracy_extra_columns_ok": {
+  "hits": 60,
+  "n": 60
+ },
+ "by_level": {
+  "hard": {
+   "hits": 54,
+   "n": 54
+  },
+  "medium": {
+   "hits": 6,
+   "n": 6
+  }
+ },
+ "answered_but_wrong": 0,
+ "declined": 0,
+ "unanswerable_declined": {
+  "hits": 0,
+  "n": 0
+ },
+ "needed_tables_in_prompt": {
+  "hits": 50,
+  "n": 60
+ },
+ "repair_used": 0,
+ "repair_helped": 0,
+ "input_tokens_per_question": 1,
+ "output_tokens_per_question": 1,
+ "cost_usd_total": 0.0,
+ "median_seconds": 0.02,
+ "control_shuffled_predictions": {
+  "hits": 1,
+  "n": 60
+ }
+}

@@ -2,6 +2,7 @@
 
     uv run python evals/run_eval.py                  # Olist gold set, every strategy
     uv run python evals/run_eval.py --dataset bird   # external check (run evals/bird.py first)
+    uv run python evals/run_eval.py --oracle         # self-test: a perfect model must score 100 %
 
 Writes evals/results/<dataset>__<model>.json. README tables are generated from these files.
 """
@@ -21,7 +22,7 @@ import yaml
 from scoring import same_result
 from sqlglot import exp
 
-from text2sql import config, db, pipeline
+from text2sql import config, db, llm, pipeline
 from text2sql.knowledge import Context, Knowledge, olist
 
 RESULTS = Path(__file__).parent / "results"
@@ -146,6 +147,17 @@ def run_mode(mode: str, items: list[dict], gold_rows: dict, budget: float) -> tu
     return summary, records
 
 
+def oracle(items: list[dict]):
+    """A model that always knows the gold SQL. Anything below 100 % is a bug in our own code."""
+    answers = {i["q"]: i["sql"] or "CANNOT_ANSWER: not in the data" for i in items}
+
+    def complete(system: str, messages: list[dict]) -> llm.Reply:
+        question = messages[0]["content"].rsplit("Question: ", 1)[1]
+        return llm.Reply(f"```sql\n{answers[question]}\n```", 1, 1)
+
+    return complete
+
+
 def load_olist() -> list[dict]:
     gold = yaml.safe_load((config.ROOT / "evals/gold.yaml").read_text())
     knowledge: Knowledge = olist()
@@ -155,6 +167,7 @@ def load_olist() -> list[dict]:
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--dataset", choices=["olist", "bird"], default="olist")
+    parser.add_argument("--oracle", action="store_true", help="self-test without a model")
     parser.add_argument("--budget", type=float, default=1.0, help="stop above this many USD")
     parser.add_argument(
         "--modes",
@@ -185,7 +198,14 @@ def main() -> None:
         "questions": len(items),
         "modes": {},
     }
-    pipeline.llm.complete("Reply with OK.", [{"role": "user", "content": "OK?"}])  # warm up
+    if args.oracle:
+        llm.complete = oracle(items)
+        summary, _ = run_mode("retrieval", items, gold_rows, budget=0)
+        path = RESULTS / f"oracle__{args.dataset}.json"
+        path.write_text(json.dumps(summary, indent=1) + "\n")
+        print(f"perfect model: {summary['accuracy']}, wrote {path}")
+        return
+    llm.complete("Reply with OK.", [{"role": "user", "content": "OK?"}])  # warm up
     left = args.budget
     for mode in args.modes:
         summary, records = run_mode(mode, items, gold_rows, left)

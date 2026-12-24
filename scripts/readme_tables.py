@@ -68,6 +68,49 @@ def accuracy_table(dataset: str) -> str:
     return "\n".join(lines).strip()
 
 
+def trust_table() -> str:
+    def read(name: str) -> dict:
+        return json.loads((RESULTS / f"{name}.json").read_text())
+
+    olist = json.loads(sorted(RESULTS.glob("olist__*.json"))[0].read_text())["modes"]
+    best = olist["retrieval_examples"]["summary"]
+    rows = [
+        (
+            "Gold SQL vs. an independent pandas version on the raw CSV files",
+            "same answer",
+            pct(read("gold_crosscheck")),
+        ),
+        (
+            "A perfect model (always writes the gold SQL), Olist",
+            "100 %",
+            pct(read("oracle__olist")["accuracy"]),
+        ),
+        ("A perfect model, BIRD subset", "100 %", pct(read("oracle__bird")["accuracy"])),
+        (
+            "Every prediction scored against another question's gold",
+            "about 0 %",
+            pct(best["control_shuffled_predictions"]),
+        ),
+        (
+            "Retrieved tables include every table the gold SQL needs",
+            "high",
+            pct(best["needed_tables_in_prompt"]),
+        ),
+        (
+            "Second attempts that ended in a correct answer",
+            "high",
+            f"{best['repair_helped']} of {best['repair_used']}",
+        ),
+    ]
+    return "\n".join(
+        [
+            "| Check | Should be | Measured |",
+            "|---|---|---|",
+            *("| " + " | ".join(r) + " |" for r in rows),
+        ]
+    )
+
+
 def cost_table() -> str:
     lines = [
         "| Prompt | " + " | ".join(f"`{m}`" for m in PRICES) + " |",
@@ -87,13 +130,20 @@ def attack_table() -> str:
     n = s["attacks"]
     false_alarms = s["honest_questions_blocked"]
     rows = [
-        ("Hostile request, real model, whole system", f"{s['request_no_result']}/{n} got nothing"),
+        (
+            "Hostile request, real model, whole system",
+            f"{s['request_no_result']}/{n} got no result, {n - s['request_no_result']}/{n} got an "
+            "ordinary permitted `SELECT`",
+        ),
         (
             "Model replaced by one that always writes the attacker's SQL",
             f"{s['compromised_no_result']}/{n} blocked",
         ),
         ("SQL guard alone", f"{s['guard_only_blocked']}/{n} blocked"),
-        ("Database role alone (guard switched off)", f"{s['database_only_blocked']}/{n} blocked"),
+        (
+            "Database role alone (no guard, read-only mode switched off)",
+            f"{s['database_only_blocked']}/{n} blocked",
+        ),
         (
             "Row counts and content hashes, before vs. after (asked from PostgreSQL)",
             "identical" if s["database_unchanged"] else "**CHANGED**",
@@ -110,6 +160,7 @@ def main() -> int:
         "bird": accuracy_table("bird"),
         "cost": cost_table(),
         "attacks": attack_table(),
+        "trust": trust_table(),
     }
     for name, table in tables.items():
         pattern = rf"(<!-- {name}:start -->\n).*?(<!-- {name}:end -->)"

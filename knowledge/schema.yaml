@@ -83,6 +83,7 @@ tables:
       seller_state: two-letter Brazilian state code
   geolocation:
     description: Coordinates of zip code prefixes. Many rows per prefix.
+    bridge: false  # many-to-many: never use it just to connect two other tables
     search: latitude longitude coordinate map geography location zip
     columns:
       geolocation_zip_code_prefix: matches customer_zip_code_prefix and seller_zip_code_prefix
