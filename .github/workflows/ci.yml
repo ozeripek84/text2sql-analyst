@@ -1,0 +1,39 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_PASSWORD: postgres
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd pg_isready --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      DATABASE_URL: postgresql://postgres:postgres@localhost:5432/postgres
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+      - run: uv sync --frozen
+      - run: uv run ruff check . && uv run ruff format --check .
+      - name: Load a small synthetic dataset
+        run: |
+          uv run python scripts/make_fixture.py data/fixture
+          uv run python -c "from pathlib import Path; from text2sql import loader; print(loader.load(Path('data/fixture')))"
+      - name: Tests, attack checks and evaluation smoke test (no model calls)
+        run: uv run pytest -q
+      - name: README numbers match evals/results
+        run: uv run python scripts/readme_tables.py --check
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: docker build -t text2sql-analyst .
+      - run: docker run --rm text2sql-analyst uv run --no-dev t2s --help

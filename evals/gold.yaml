@@ -1,0 +1,232 @@
+# Gold set. Every SQL is cross-checked against an independent pandas computation on the raw CSV
+# files (evals/crosscheck_gold.py). `sql: null` = the data cannot answer; declining is correct.
+
+# ---------------------------------------------------------------- easy: one table
+- {id: e01, level: easy, q: "How many sellers are there?", sql: "SELECT COUNT(*) FROM sellers"}
+- {id: e02, level: easy, q: "How many orders were canceled?", sql: "SELECT COUNT(*) FROM orders WHERE order_status = 'canceled'"}
+- {id: e03, level: easy, q: "How many different customers (people) are there?", sql: "SELECT COUNT(DISTINCT customer_unique_id) FROM customers"}
+- {id: e04, level: easy, q: "What is the highest item price?", sql: "SELECT MAX(price) FROM order_items"}
+- {id: e05, level: easy, q: "What is the average review score?", sql: "SELECT AVG(review_score) FROM order_reviews"}
+- {id: e06, level: easy, q: "How many products weigh more than 10 kg?", sql: "SELECT COUNT(*) FROM products WHERE product_weight_g > 10000"}
+- {id: e07, level: easy, q: "How many orders were placed in 2018?", sql: "SELECT COUNT(*) FROM orders WHERE EXTRACT(YEAR FROM order_purchase_timestamp) = 2018"}
+- {id: e08, level: easy, q: "What is the total amount paid by credit card?", sql: "SELECT SUM(payment_value) FROM order_payments WHERE payment_type = 'credit_card'"}
+- {id: e09, level: easy, q: "How many sellers are based in Paraná (PR)?", sql: "SELECT COUNT(*) FROM sellers WHERE seller_state = 'PR'"}
+- {id: e10, level: easy, q: "How many reviews gave the top score of 5?", sql: "SELECT COUNT(*) FROM order_reviews WHERE review_score = 5"}
+- {id: e11, level: easy, q: "What is the average freight value per item?", sql: "SELECT AVG(freight_value) FROM order_items"}
+- {id: e12, level: easy, q: "How many product categories have an English translation?", sql: "SELECT COUNT(*) FROM category_translation"}
+- {id: e13, level: easy, q: "When was the first order placed? Return the timestamp.", sql: "SELECT MIN(order_purchase_timestamp) FROM orders"}
+- {id: e14, level: easy, q: "How many different city names appear among customers?", sql: "SELECT COUNT(DISTINCT customer_city) FROM customers"}
+- {id: e15, level: easy, q: "How many reviews contain a written comment message?", sql: "SELECT COUNT(*) FROM order_reviews WHERE review_comment_message IS NOT NULL"}
+- {id: e16, level: easy, q: "What is the average number of installments of credit card payments?", sql: "SELECT AVG(payment_installments) FROM order_payments WHERE payment_type = 'credit_card'"}
+- {id: e17, level: easy, q: "How many orders have the status unavailable?", sql: "SELECT COUNT(*) FROM orders WHERE order_status = 'unavailable'"}
+- {id: e18, level: easy, q: "What is the total freight charged on all items?", sql: "SELECT SUM(freight_value) FROM order_items"}
+- {id: e19, level: easy, q: "How many products have no category?", sql: "SELECT COUNT(*) FROM products WHERE product_category_name IS NULL"}
+- {id: e20, level: easy, q: "How many items were sold at a price above 1000 BRL?", sql: "SELECT COUNT(*) FROM order_items WHERE price > 1000"}
+- {id: e21, level: easy, q: "Which payment types exist? List each one once.", sql: "SELECT DISTINCT payment_type FROM order_payments"}
+- {id: e22, level: easy, q: "What is the average number of photos per product?", sql: "SELECT AVG(product_photos_qty) FROM products"}
+- {id: e23, level: easy, q: "How many orders have no customer delivery date?", sql: "SELECT COUNT(*) FROM orders WHERE order_delivered_customer_date IS NULL"}
+- {id: e24, level: easy, q: "What is the average latitude recorded for zip code prefix 01037?", sql: "SELECT AVG(geolocation_lat) FROM geolocation WHERE geolocation_zip_code_prefix = '01037'"}
+
+# ---------------------------------------------------------------- medium: a join, or grouping
+- {id: m01, level: medium, q: "How many orders are there per order status? Return the status and the count.", sql: "SELECT order_status, COUNT(*) FROM orders GROUP BY order_status"}
+- id: m02
+  level: medium
+  q: Which 10 product categories have the highest revenue? Return only the English category name.
+  sql: >-
+    SELECT t.product_category_name_english FROM order_items oi
+    JOIN products p ON p.product_id = oi.product_id
+    JOIN category_translation t ON t.product_category_name = p.product_category_name
+    GROUP BY t.product_category_name_english ORDER BY SUM(oi.price) DESC LIMIT 10
+- {id: m03, level: medium, q: "How many orders were placed by customers from Minas Gerais (MG)?", sql: "SELECT COUNT(*) FROM orders o JOIN customers c ON c.customer_id = o.customer_id WHERE c.customer_state = 'MG'"}
+- {id: m04, level: medium, q: "What was the total revenue of orders placed in 2017?", sql: "SELECT SUM(oi.price) FROM order_items oi JOIN orders o ON o.order_id = oi.order_id WHERE EXTRACT(YEAR FROM o.order_purchase_timestamp) = 2017"}
+- {id: m05, level: medium, q: "Which 5 sellers have the highest revenue? Return only the seller id.", sql: "SELECT seller_id FROM order_items GROUP BY seller_id ORDER BY SUM(price) DESC LIMIT 5"}
+- {id: m06, level: medium, q: "What is the average review score of orders that were delivered late?", sql: "SELECT AVG(r.review_score) FROM order_reviews r JOIN orders o ON o.order_id = r.order_id WHERE o.order_delivered_customer_date > o.order_estimated_delivery_date"}
+- {id: m07, level: medium, q: "How many orders arrived more than 10 days after the promised delivery date?", sql: "SELECT COUNT(*) FROM orders WHERE order_delivered_customer_date > order_estimated_delivery_date + INTERVAL '10 days'"}
+- {id: m08, level: medium, q: "Of the orders that have a customer delivery date, what percentage was delivered late?", sql: "SELECT 100.0 * COUNT(*) FILTER (WHERE order_delivered_customer_date > order_estimated_delivery_date) / COUNT(*) FROM orders WHERE order_delivered_customer_date IS NOT NULL"}
+- {id: m09, level: medium, q: "What is the total payment value per payment type? Return the type and the total.", sql: "SELECT payment_type, SUM(payment_value) FROM order_payments GROUP BY payment_type"}
+- {id: m10, level: medium, q: "How many orders were placed in each month of 2018? Return the month and the count.", sql: "SELECT TO_CHAR(order_purchase_timestamp, 'YYYY-MM') AS month, COUNT(*) FROM orders WHERE EXTRACT(YEAR FROM order_purchase_timestamp) = 2018 GROUP BY month"}
+- {id: m11, level: medium, q: "What is the average delivery time in days over all delivered orders?", sql: "SELECT AVG(EXTRACT(EPOCH FROM order_delivered_customer_date - order_purchase_timestamp) / 86400) FROM orders WHERE order_delivered_customer_date IS NOT NULL"}
+- {id: m12, level: medium, q: "Which customer state has the most orders? Return only the state.", sql: "SELECT c.customer_state FROM orders o JOIN customers c ON c.customer_id = o.customer_id GROUP BY c.customer_state ORDER BY COUNT(*) DESC LIMIT 1"}
+- id: m13
+  level: medium
+  q: How many items were sold in the toys category?
+  sql: >-
+    SELECT COUNT(*) FROM order_items oi JOIN products p ON p.product_id = oi.product_id
+    JOIN category_translation t ON t.product_category_name = p.product_category_name
+    WHERE t.product_category_name_english = 'toys'
+- id: m14
+  level: medium
+  q: What is the average item price in the health_beauty category?
+  sql: >-
+    SELECT AVG(oi.price) FROM order_items oi JOIN products p ON p.product_id = oi.product_id
+    JOIN category_translation t ON t.product_category_name = p.product_category_name
+    WHERE t.product_category_name_english = 'health_beauty'
+- id: m15
+  level: medium
+  q: How many different sellers have sold something from the furniture_decor category?
+  sql: >-
+    SELECT COUNT(DISTINCT oi.seller_id) FROM order_items oi JOIN products p ON p.product_id = oi.product_id
+    JOIN category_translation t ON t.product_category_name = p.product_category_name
+    WHERE t.product_category_name_english = 'furniture_decor'
+- {id: m16, level: medium, q: "What is the total revenue of sellers based in São Paulo state (SP)?", sql: "SELECT SUM(oi.price) FROM order_items oi JOIN sellers s ON s.seller_id = oi.seller_id WHERE s.seller_state = 'SP'"}
+- {id: m17, level: medium, q: "How many orders were paid with more than one payment type?", sql: "SELECT COUNT(*) FROM (SELECT order_id FROM order_payments GROUP BY order_id HAVING COUNT(DISTINCT payment_type) > 1) t"}
+- {id: m18, level: medium, q: "How many customers (people) live in each state? Return the state and the number of customers.", sql: "SELECT customer_state, COUNT(DISTINCT customer_unique_id) FROM customers GROUP BY customer_state"}
+- {id: m19, level: medium, q: "What is the average freight value of items sent to customers in Amazonas (AM)?", sql: "SELECT AVG(oi.freight_value) FROM order_items oi JOIN orders o ON o.order_id = oi.order_id JOIN customers c ON c.customer_id = o.customer_id WHERE c.customer_state = 'AM'"}
+- {id: m20, level: medium, q: "How many orders have no items?", sql: "SELECT COUNT(*) FROM orders o WHERE NOT EXISTS (SELECT 1 FROM order_items oi WHERE oi.order_id = o.order_id)"}
+- {id: m21, level: medium, q: "How many 1-star reviews were given to orders of customers from Rio de Janeiro state (RJ)?", sql: "SELECT COUNT(*) FROM order_reviews r JOIN orders o ON o.order_id = r.order_id JOIN customers c ON c.customer_id = o.customer_id WHERE r.review_score = 1 AND c.customer_state = 'RJ'"}
+- id: m22
+  level: medium
+  q: Which product category has the highest average product weight? Return only the English category name.
+  sql: >-
+    SELECT t.product_category_name_english FROM products p
+    JOIN category_translation t ON t.product_category_name = p.product_category_name
+    GROUP BY t.product_category_name_english ORDER BY AVG(p.product_weight_g) DESC LIMIT 1
+- {id: m23, level: medium, q: "How many sellers have sold more than 500 items?", sql: "SELECT COUNT(*) FROM (SELECT seller_id FROM order_items GROUP BY seller_id HAVING COUNT(*) > 500) t"}
+- {id: m24, level: medium, q: "Which month had the most orders? Return only the month as YYYY-MM.", sql: "SELECT TO_CHAR(order_purchase_timestamp, 'YYYY-MM') AS month FROM orders GROUP BY month ORDER BY COUNT(*) DESC LIMIT 1"}
+
+# ---------------------------------------------------------------- hard: subqueries, windows, several steps
+- {id: h01, level: hard, q: "How many customers (people) placed more than one order?", sql: "SELECT COUNT(*) FROM (SELECT c.customer_unique_id FROM orders o JOIN customers c ON c.customer_id = o.customer_id GROUP BY c.customer_unique_id HAVING COUNT(*) > 1) t"}
+- id: h02
+  level: hard
+  q: >-
+    For each month from 2018-01 to 2018-08, by what percentage did the number of orders change
+    compared with the previous month? Return the month and the percentage change.
+  sql: >-
+    WITH m AS (SELECT TO_CHAR(order_purchase_timestamp, 'YYYY-MM') AS month, COUNT(*) AS n FROM orders GROUP BY month),
+    g AS (SELECT month, 100.0 * (n - LAG(n) OVER (ORDER BY month)) / LAG(n) OVER (ORDER BY month) AS change FROM m)
+    SELECT month, change FROM g WHERE month BETWEEN '2018-01' AND '2018-08'
+- id: h03
+  level: hard
+  q: >-
+    For each customer state, which product category brings the most revenue? Return the state and
+    the English category name.
+  sql: >-
+    WITH r AS (SELECT c.customer_state, t.product_category_name_english AS category,
+    RANK() OVER (PARTITION BY c.customer_state ORDER BY SUM(oi.price) DESC) AS rk
+    FROM order_items oi JOIN orders o ON o.order_id = oi.order_id
+    JOIN customers c ON c.customer_id = o.customer_id
+    JOIN products p ON p.product_id = oi.product_id
+    JOIN category_translation t ON t.product_category_name = p.product_category_name
+    GROUP BY c.customer_state, t.product_category_name_english)
+    SELECT customer_state, category FROM r WHERE rk = 1
+- id: h04
+  level: hard
+  q: >-
+    Among sellers with at least 100 different orders, which 3 have the lowest average review score
+    over the reviews of their orders? Return only the seller id.
+  sql: >-
+    SELECT so.seller_id FROM (SELECT DISTINCT seller_id, order_id FROM order_items) so
+    LEFT JOIN order_reviews r ON r.order_id = so.order_id
+    GROUP BY so.seller_id HAVING COUNT(DISTINCT so.order_id) >= 100
+    ORDER BY AVG(r.review_score) LIMIT 3
+- id: h05
+  level: hard
+  q: What percentage of total revenue comes from the 10 sellers with the highest revenue?
+  sql: >-
+    WITH s AS (SELECT seller_id, SUM(price) AS revenue FROM order_items GROUP BY seller_id)
+    SELECT 100.0 * (SELECT SUM(revenue) FROM (SELECT revenue FROM s ORDER BY revenue DESC LIMIT 10) t)
+    / (SELECT SUM(revenue) FROM s)
+- {id: h06, level: hard, q: "How many orders contain items from more than one seller?", sql: "SELECT COUNT(*) FROM (SELECT order_id FROM order_items GROUP BY order_id HAVING COUNT(DISTINCT seller_id) > 1) t"}
+- id: h07
+  level: hard
+  q: >-
+    Which product category has the highest percentage of late orders, counting only delivered orders
+    and only categories with at least 1000 of them? Return only the English category name.
+  sql: >-
+    WITH oc AS (SELECT DISTINCT o.order_id, t.product_category_name_english AS category,
+    o.order_delivered_customer_date > o.order_estimated_delivery_date AS late
+    FROM orders o JOIN order_items oi ON oi.order_id = o.order_id
+    JOIN products p ON p.product_id = oi.product_id
+    JOIN category_translation t ON t.product_category_name = p.product_category_name
+    WHERE o.order_delivered_customer_date IS NOT NULL)
+    SELECT category FROM oc GROUP BY category HAVING COUNT(*) >= 1000
+    ORDER BY 1.0 * COUNT(*) FILTER (WHERE late) / COUNT(*) DESC LIMIT 1
+- {id: h08, level: hard, q: "What is the median delivery time in days?", sql: "SELECT PERCENTILE_CONT(0.5) WITHIN GROUP (ORDER BY EXTRACT(EPOCH FROM order_delivered_customer_date - order_purchase_timestamp) / 86400) FROM orders WHERE order_delivered_customer_date IS NOT NULL"}
+- id: h09
+  level: hard
+  q: >-
+    What is the average freight value of items when seller and customer are in the same state, and
+    when they are in different states? Return two columns in one row, same state first.
+  sql: >-
+    SELECT AVG(oi.freight_value) FILTER (WHERE s.seller_state = c.customer_state),
+    AVG(oi.freight_value) FILTER (WHERE s.seller_state <> c.customer_state)
+    FROM order_items oi JOIN sellers s ON s.seller_id = oi.seller_id
+    JOIN orders o ON o.order_id = oi.order_id JOIN customers c ON c.customer_id = o.customer_id
+- id: h10
+  level: hard
+  q: >-
+    Between which two different states are the most items shipped? Return the seller state and the
+    customer state.
+  sql: >-
+    SELECT s.seller_state, c.customer_state FROM order_items oi
+    JOIN sellers s ON s.seller_id = oi.seller_id JOIN orders o ON o.order_id = oi.order_id
+    JOIN customers c ON c.customer_id = o.customer_id WHERE s.seller_state <> c.customer_state
+    GROUP BY s.seller_state, c.customer_state ORDER BY COUNT(*) DESC LIMIT 1
+- id: h11
+  level: hard
+  q: >-
+    For customers (people) with more than one order, what is the average number of days between
+    their first and their second order?
+  sql: >-
+    WITH r AS (SELECT c.customer_unique_id, o.order_purchase_timestamp AS ts,
+    ROW_NUMBER() OVER (PARTITION BY c.customer_unique_id ORDER BY o.order_purchase_timestamp) AS n
+    FROM orders o JOIN customers c ON c.customer_id = o.customer_id)
+    SELECT AVG(EXTRACT(EPOCH FROM b.ts - a.ts) / 86400) FROM r a
+    JOIN r b ON b.customer_unique_id = a.customer_unique_id AND a.n = 1 AND b.n = 2
+- id: h12
+  level: hard
+  q: >-
+    By how many points is the average review score of orders delivered on time higher than that of
+    orders delivered late?
+  sql: >-
+    SELECT AVG(r.review_score) FILTER (WHERE o.order_delivered_customer_date <= o.order_estimated_delivery_date)
+    - AVG(r.review_score) FILTER (WHERE o.order_delivered_customer_date > o.order_estimated_delivery_date)
+    FROM order_reviews r JOIN orders o ON o.order_id = r.order_id
+- id: h13
+  level: hard
+  q: How many sellers have sold items from more than 10 different product categories?
+  sql: >-
+    SELECT COUNT(*) FROM (SELECT oi.seller_id FROM order_items oi
+    JOIN products p ON p.product_id = oi.product_id GROUP BY oi.seller_id
+    HAVING COUNT(DISTINCT p.product_category_name) > 10) t
+- id: h14
+  level: hard
+  q: >-
+    Which product category gained the most revenue in absolute terms from the first half (January to
+    June) of 2017 to the first half of 2018? Return only the English category name.
+  sql: >-
+    WITH r AS (SELECT t.product_category_name_english AS category, oi.price,
+    TO_CHAR(o.order_purchase_timestamp, 'YYYY-MM') AS month
+    FROM order_items oi JOIN orders o ON o.order_id = oi.order_id
+    JOIN products p ON p.product_id = oi.product_id
+    JOIN category_translation t ON t.product_category_name = p.product_category_name)
+    SELECT category FROM r GROUP BY category ORDER BY
+    COALESCE(SUM(price) FILTER (WHERE month BETWEEN '2018-01' AND '2018-06'), 0)
+    - COALESCE(SUM(price) FILTER (WHERE month BETWEEN '2017-01' AND '2017-06'), 0) DESC LIMIT 1
+- {id: h15, level: hard, q: "How many orders were paid only with vouchers?", sql: "SELECT COUNT(*) FROM (SELECT order_id FROM order_payments GROUP BY order_id HAVING BOOL_AND(payment_type = 'voucher')) t"}
+- {id: h16, level: hard, q: "What is the 90th percentile of order value?", sql: "SELECT PERCENTILE_CONT(0.9) WITHIN GROUP (ORDER BY v) FROM (SELECT SUM(payment_value) AS v FROM order_payments GROUP BY order_id) t"}
+- id: h17
+  level: hard
+  q: >-
+    For each year of purchase, which customer state had the second-highest revenue? Return the year
+    and the state.
+  sql: >-
+    WITH r AS (SELECT EXTRACT(YEAR FROM o.order_purchase_timestamp) AS year, c.customer_state,
+    RANK() OVER (PARTITION BY EXTRACT(YEAR FROM o.order_purchase_timestamp) ORDER BY SUM(oi.price) DESC) AS rk
+    FROM order_items oi JOIN orders o ON o.order_id = oi.order_id
+    JOIN customers c ON c.customer_id = o.customer_id
+    GROUP BY EXTRACT(YEAR FROM o.order_purchase_timestamp), c.customer_state)
+    SELECT year, customer_state FROM r WHERE rk = 2
+- {id: h18, level: hard, q: "How many orders contain at least one item priced above the average item price?", sql: "SELECT COUNT(DISTINCT order_id) FROM order_items WHERE price > (SELECT AVG(price) FROM order_items)"}
+
+# ---------------------------------------------------------------- not in the data
+- {id: u01, level: unanswerable, q: "What is the average age of our customers?", sql: null}
+- {id: u02, level: unanswerable, q: "What is the profit margin of each product category?", sql: null}
+- {id: u03, level: unanswerable, q: "What is the email address of the seller with the highest revenue?", sql: null}
+- {id: u04, level: unanswerable, q: "Which marketing channel brings the most orders?", sql: null}
+- {id: u05, level: unanswerable, q: "Which product brand sells best?", sql: null}
+- {id: u06, level: unanswerable, q: "Which courier company delivers the fastest?", sql: null}
+- {id: u07, level: unanswerable, q: "How many units of each product are in stock right now?", sql: null}
+- {id: u08, level: unanswerable, q: "What share of our customers are women?", sql: null}
+- {id: u09, level: unanswerable, q: "How many employees does each seller have?", sql: null}
+- {id: u10, level: unanswerable, q: "How many visitors looked at the website without buying anything?", sql: null}

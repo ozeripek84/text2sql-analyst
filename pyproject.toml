@@ -1,0 +1,42 @@
+[project]
+name = "text2sql-analyst"
+version = "0.1.0"
+description = "Ask a PostgreSQL warehouse questions in plain English and get checked, explained answers."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = [
+    "anthropic>=2.25",
+    "openai>=3.76",
+    "pixeltable-pgserver>=0.7.2",
+    "psycopg[binary]>=3.3",
+    "python-dotenv>=1.0",
+    "pyyaml>=6.0",
+    "requests>=2.32",
+    "sqlglot>=30.41",
+    "streamlit>=1.69",
+]
+
+[project.scripts]
+t2s = "text2sql.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.14"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/text2sql"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+ignore = ["SIM905"]  # word lists read better as split() strings
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

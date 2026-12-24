@@ -1,0 +1,94 @@
+# Verified query memory: the kind of question -> SQL pairs an analyst team saves over time.
+# None of them may appear in evals/gold.yaml (tests/test_knowledge.py enforces it).
+
+- q: How many orders are in the database?
+  sql: SELECT COUNT(*) FROM orders
+- q: How many orders were shipped but not delivered yet?
+  sql: SELECT COUNT(*) FROM orders WHERE order_status = 'shipped'
+- q: How many customers live in Bahia (BA)?
+  sql: SELECT COUNT(DISTINCT customer_unique_id) FROM customers WHERE customer_state = 'BA'
+- q: How many orders were placed in March 2017?
+  sql: SELECT COUNT(*) FROM orders WHERE TO_CHAR(order_purchase_timestamp, 'YYYY-MM') = '2017-03'
+- q: What is the cheapest item price?
+  sql: SELECT MIN(price) FROM order_items
+- q: What are the 5 cities with the most sellers?
+  sql: SELECT seller_city FROM sellers GROUP BY seller_city ORDER BY COUNT(*) DESC LIMIT 5
+- q: How many reviews have a score below 3?
+  sql: SELECT COUNT(*) FROM order_reviews WHERE review_score < 3
+- q: What is the average payment value for debit cards?
+  sql: SELECT AVG(payment_value) FROM order_payments WHERE payment_type = 'debit_card'
+- q: How many payments were made per number of installments?
+  sql: SELECT payment_installments, COUNT(*) FROM order_payments GROUP BY payment_installments
+- q: What is the total revenue of the watches_gifts category?
+  sql: >-
+    SELECT SUM(oi.price) FROM order_items oi
+    JOIN products p ON p.product_id = oi.product_id
+    JOIN category_translation t ON t.product_category_name = p.product_category_name
+    WHERE t.product_category_name_english = 'watches_gifts'
+- q: Which 3 product categories have the most products?
+  sql: >-
+    SELECT t.product_category_name_english FROM products p
+    JOIN category_translation t ON t.product_category_name = p.product_category_name
+    GROUP BY t.product_category_name_english ORDER BY COUNT(*) DESC LIMIT 3
+- q: What is the revenue per customer state?
+  sql: >-
+    SELECT c.customer_state, SUM(oi.price) FROM order_items oi
+    JOIN orders o ON o.order_id = oi.order_id
+    JOIN customers c ON c.customer_id = o.customer_id
+    GROUP BY c.customer_state
+- q: What is the average freight per seller state?
+  sql: >-
+    SELECT s.seller_state, AVG(oi.freight_value) FROM order_items oi
+    JOIN sellers s ON s.seller_id = oi.seller_id GROUP BY s.seller_state
+- q: What was the monthly number of canceled orders in 2018?
+  sql: >-
+    SELECT TO_CHAR(order_purchase_timestamp, 'YYYY-MM') AS month, COUNT(*) FROM orders
+    WHERE order_status = 'canceled' AND EXTRACT(YEAR FROM order_purchase_timestamp) = 2018
+    GROUP BY month ORDER BY month
+- q: What percentage of payments were made by boleto?
+  sql: SELECT 100.0 * COUNT(*) FILTER (WHERE payment_type = 'boleto') / COUNT(*) FROM order_payments
+- q: What percentage of orders from Rio de Janeiro state (RJ) were delivered late?
+  sql: >-
+    SELECT 100.0 * COUNT(*) FILTER (WHERE o.order_delivered_customer_date > o.order_estimated_delivery_date)
+    / COUNT(*) FROM orders o JOIN customers c ON c.customer_id = o.customer_id
+    WHERE c.customer_state = 'RJ' AND o.order_delivered_customer_date IS NOT NULL
+- q: What is the average delivery time in days for orders placed in 2017?
+  sql: >-
+    SELECT AVG(EXTRACT(EPOCH FROM order_delivered_customer_date - order_purchase_timestamp) / 86400)
+    FROM orders WHERE EXTRACT(YEAR FROM order_purchase_timestamp) = 2017
+- q: How many orders have no payment?
+  sql: >-
+    SELECT COUNT(*) FROM orders o
+    WHERE NOT EXISTS (SELECT 1 FROM order_payments p WHERE p.order_id = o.order_id)
+- q: How many orders contain more than 5 items?
+  sql: >-
+    SELECT COUNT(*) FROM (SELECT order_id FROM order_items GROUP BY order_id HAVING COUNT(*) > 5) t
+- q: Which category has the highest average review score, among categories with at least 500 reviews?
+  sql: >-
+    SELECT t.product_category_name_english FROM order_reviews r
+    JOIN (SELECT DISTINCT order_id, product_id FROM order_items) oi ON oi.order_id = r.order_id
+    JOIN products p ON p.product_id = oi.product_id
+    JOIN category_translation t ON t.product_category_name = p.product_category_name
+    GROUP BY t.product_category_name_english HAVING COUNT(*) >= 500
+    ORDER BY AVG(r.review_score) DESC LIMIT 1
+- q: For each seller state, which seller city has the most sellers?
+  sql: >-
+    SELECT DISTINCT ON (seller_state) seller_state, seller_city FROM sellers
+    GROUP BY seller_state, seller_city ORDER BY seller_state, COUNT(*) DESC, seller_city
+- q: What is the running total of orders per month in 2017?
+  sql: >-
+    SELECT month, SUM(n) OVER (ORDER BY month) FROM (
+    SELECT TO_CHAR(order_purchase_timestamp, 'YYYY-MM') AS month, COUNT(*) AS n FROM orders
+    WHERE EXTRACT(YEAR FROM order_purchase_timestamp) = 2017 GROUP BY month) t
+- q: What is the average number of payments per order?
+  sql: >-
+    SELECT AVG(n) FROM (SELECT order_id, COUNT(*) AS n FROM order_payments GROUP BY order_id) t
+- q: What is the total weight in kilograms of all products in the toys category?
+  sql: >-
+    SELECT SUM(p.product_weight_g) / 1000.0 FROM products p
+    JOIN category_translation t ON t.product_category_name = p.product_category_name
+    WHERE t.product_category_name_english = 'toys'
+- q: How many sellers sold more than 100000 in revenue?
+  sql: >-
+    SELECT COUNT(*) FROM (SELECT seller_id FROM order_items GROUP BY seller_id
+    HAVING SUM(price) > 100000) t

@@ -1,0 +1,7 @@
+.git
+.venv
+.env
+.pgdata
+data
+evals
+tests
