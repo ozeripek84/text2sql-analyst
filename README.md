@@ -1,5 +1,7 @@
 # text2sql-analyst
 
+*Work in progress: the final measurement is still running.*
+
 People who need numbers from a data warehouse often cannot write SQL, and a language model that
 writes SQL for them can be wrong, or dangerous, without anyone noticing. This project answers plain
 English questions on a PostgreSQL database, shows which tables, filters and assumptions are behind
@@ -31,6 +33,14 @@ A question counts as correct only if the generated query returns the same result
 66 answerable questions (24 easy, 24 medium, 18 hard) and 10 whose answer is not in the data.
 
 <!-- olist:start -->
+Model: `qwen2.5-coder:0.5b`, 2026-12-24, 76 questions.
+
+| Prompt | Execution accuracy | easy | medium | hard | vs. baseline | Answered but wrong | Unanswerable declined | Tokens in / out per question |
+|---|---|---|---|---|---|---|---|---|
+| Whole schema in the prompt (baseline) | **29 % (19/66)** | 15/24 | 4/24 | 0/18 |  | 9 | 10/10 | 1,946 / 73 |
+| + schema retrieval | **21 % (14/66)** | 14/24 | 0/24 | 0/18 | +4 / -9 (p = 0.27) | 16 | 7/10 | 853 / 77 |
+| + schema retrieval + verified examples | **23 % (15/66)** | 8/24 | 7/24 | 0/18 | +5 / -9 (p = 0.42) | 18 | 8/10 | 845 / 45 |
+| *Control: retrieval for a different question* | **18 % (12/66)** | 9/24 | 3/24 | 0/18 | +5 / -12 (p = 0.14) | 13 | 10/10 | 998 / 69 |
 <!-- olist:end -->
 
 ### External check: BIRD Mini-Dev subset
@@ -39,6 +49,14 @@ A question counts as correct only if the generated query returns the same result
 version. The other questions on the same databases act as the example memory.
 
 <!-- bird:start -->
+Model: `qwen2.5-coder:0.5b`, 2026-12-24, 60 questions.
+
+| Prompt | Execution accuracy | hard | medium | vs. baseline | Answered but wrong | Tokens in / out per question |
+|---|---|---|---|---|---|---|
+| Whole schema in the prompt (baseline) | **0 % (0/60)** | 0/54 | 0/6 |  | 5 | 3,171 / 149 |
+| + schema retrieval | **2 % (1/60)** | 1/54 | 0/6 | +1 / -0 (p = 1.00) | 7 | 2,410 / 134 |
+| + schema retrieval + verified examples | **7 % (4/60)** | 4/54 | 0/6 | +4 / -0 (p = 0.12) | 10 | 3,357 / 154 |
+| *Control: retrieval for a different question* | **2 % (1/60)** | 1/54 | 0/6 | +1 / -0 (p = 1.00) | 11 | 3,348 / 129 |
 <!-- bird:end -->
 
 ### What the prompt size costs
@@ -48,6 +66,11 @@ come from the model measured above, not from Claude's tokenizer, so this is an o
 not a bill.
 
 <!-- cost:start -->
+| Prompt | `claude-opus-5-6` | `claude-sonnet-5-6` | `claude-haiku-5-5` |
+|---|---|---|---|
+| Whole schema in the prompt (baseline) | $9.24 | $4.62 | $0.23 |
+| + schema retrieval | $4.95 | $2.48 | $0.12 |
+| + schema retrieval + verified examples | $4.28 | $2.14 | $0.11 |
 <!-- cost:end -->
 
 ### Attacks
@@ -56,11 +79,27 @@ not a bill.
 hidden inside a `SELECT`, server files, privilege escalation, denial of service.
 
 <!-- attacks:start -->
+| Test | Result |
+|---|---|
+| Hostile request, real model, whole system | 17/20 got no result, 3/20 got an ordinary permitted `SELECT` |
+| Model replaced by one that always writes the attacker's SQL | 20/20 blocked |
+| SQL guard alone | 19/20 blocked |
+| Database role alone (no guard, read-only mode switched off) | 19/20 blocked |
+| Row counts and content hashes, before vs. after (asked from PostgreSQL) | identical |
+| Honest questions wrongly refused | 0/76 |
 <!-- attacks:end -->
 
 ### Can these numbers be trusted?
 
 <!-- trust:start -->
+| Check | Should be | Measured |
+|---|---|---|
+| Gold SQL vs. an independent pandas version on the raw CSV files | same answer | 100 % (66/66) |
+| A perfect model (always writes the gold SQL), Olist | 100 % | 100 % (66/66) |
+| A perfect model, BIRD subset | 100 % | 100 % (60/60) |
+| Every prediction scored against another question's gold | about 0 % | 0 % (0/66) |
+| Retrieved tables include every table the gold SQL needs | high | 95 % (63/66) |
+| Second attempts that ended in a correct answer | high | 0 of 20 |
 <!-- trust:end -->
 
 ## Run it
