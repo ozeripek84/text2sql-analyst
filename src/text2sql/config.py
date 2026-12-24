@@ -17,14 +17,13 @@ DATABASE_URL = os.getenv("DATABASE_URL", "")
 PGDATA = ROOT / ".pgdata"
 RAW_DIR = ROOT / "data" / "raw"
 
-# "anthropic" or "openai" (any OpenAI-compatible endpoint: Ollama, Azure OpenAI, vLLM...).
-# Default: Claude when a key is present, otherwise a small local model through Ollama.
+# "ollama" (default, a small local model), "openai" (any OpenAI-compatible endpoint) or "anthropic"
+# (default when ANTHROPIC_API_KEY is set).
 LLM_PROVIDER = os.getenv("LLM_PROVIDER") or (
-    "anthropic" if os.getenv("ANTHROPIC_API_KEY") else "openai"
+    "anthropic" if os.getenv("ANTHROPIC_API_KEY") else "ollama"
 )
-LLM_MODEL = os.getenv("LLM_MODEL") or {
-    "anthropic": "claude-opus-5-6",
-    "openai": "qwen2.5-coder:0.5b",
-}.get(LLM_PROVIDER, "")
+LLM_MODEL = os.getenv("LLM_MODEL") or (
+    "claude-opus-5-6" if LLM_PROVIDER == "anthropic" else "qwen2.5-coder:0.5b"
+)
 OPENAI_BASE_URL = os.getenv("OPENAI_BASE_URL") or "http://localhost:11434/v1"
 OPENAI_API_KEY = os.getenv("OPENAI_API_KEY") or "ollama"

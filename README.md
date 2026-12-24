@@ -143,9 +143,29 @@ uv run t2s setup   # downloads the data (45 MB), loads PostgreSQL, fetches a 400
 uv run t2s demo    # or: uv run t2s ask "What is the average review score?"
 ```
 
-To use Claude, put `ANTHROPIC_API_KEY=...` in `.env` (see `.env.example`). To use another
-OpenAI-compatible endpoint, set `OPENAI_BASE_URL`, `OPENAI_API_KEY` and `LLM_MODEL`. Only Ollama has
-been tested so far. To use your own PostgreSQL, set `DATABASE_URL`.
+### Bring your own model
+
+There is no key in this repository. By default a small free model runs locally through Ollama. To
+connect another one, copy `.env.example` to `.env` and fill in one of these:
+
+```bash
+# any OpenAI-compatible service or local server
+LLM_PROVIDER=openai
+OPENAI_BASE_URL=https://your-service.example/v1
+OPENAI_API_KEY=your-key
+LLM_MODEL=model-name
+
+# Anthropic
+LLM_PROVIDER=anthropic
+ANTHROPIC_API_KEY=your-key
+LLM_MODEL=model-name
+```
+
+The results above were measured with `qwen2.5-coder:0.5b`. To measure your model instead:
+`uv run python evals/run_eval.py`. A hosted model may cost money. All paths are tested against a
+fake server; only Ollama has been used for real.
+
+To use your own PostgreSQL, set `DATABASE_URL`.
 
 Reproduce the measurements:
 

@@ -33,7 +33,7 @@ def main() -> None:
         loader.download()
         for table, rows in loader.load().items():
             print(f"  {table:28} {rows:>9,} rows")
-        if config.LLM_PROVIDER == "openai" and "localhost" in config.OPENAI_BASE_URL:
+        if config.LLM_PROVIDER != "anthropic" and "localhost" in config.OPENAI_BASE_URL:
             pull_local_model()
         print("Ready. Try: uv run t2s demo")
     elif args.command == "ask":

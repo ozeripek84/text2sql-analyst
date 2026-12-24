@@ -1,7 +1,7 @@
 """One thin function over two APIs. Switching provider is one setting: LLM_PROVIDER."""
 
 from dataclasses import dataclass
-from functools import lru_cache
+from functools import lru_cache, partial
 
 from text2sql import config
 
@@ -28,9 +28,8 @@ class Reply:
 
     @property
     def cost_usd(self) -> float:
-        if config.LLM_PROVIDER != "anthropic":
-            return 0.0
-        price_in, price_out = PRICES[config.LLM_MODEL]
+        """0 for a local model and for a model that is not in PRICES."""
+        price_in, price_out = PRICES.get(config.LLM_MODEL, (0, 0))
         return (self.input_tokens * price_in + self.output_tokens * price_out) / 1e6
 
 
@@ -77,14 +76,16 @@ def _openai_client():
 def _openai(system: str, messages: list[dict]) -> Reply:
     import openai
 
+    create = partial(
+        _openai_client().chat.completions.create,
+        model=config.LLM_MODEL,
+        messages=[{"role": "system", "content": system}, *messages],
+    )
     try:
-        response = _openai_client().chat.completions.create(
-            model=config.LLM_MODEL,
-            messages=[{"role": "system", "content": system}, *messages],
-            max_tokens=600,
-            temperature=0,
-            seed=0,
-        )
+        try:
+            response = create(max_tokens=600, temperature=0, seed=0)
+        except openai.BadRequestError:  # some hosted models reject these settings
+            response = create()
     except openai.OpenAIError as e:
         raise LLMError(f"{config.OPENAI_BASE_URL}: {e}") from e
     usage = response.usage
