@@ -52,4 +52,6 @@ def main() -> None:
             print("Assumption:", note)
     else:
         app = config.ROOT / "app.py"
-        sys.exit(subprocess.call([sys.executable, "-m", "streamlit", "run", str(app)]))
+        # Streamlit listens on every network interface by default; a local demo should not.
+        command = [sys.executable, "-m", "streamlit", "run", str(app), "--server.address=localhost"]
+        sys.exit(subprocess.call(command))
