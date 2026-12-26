@@ -23,6 +23,8 @@ flowchart LR
 
 ## Results
 
+**The model is small, on purpose.** The SQL was written by `qwen2.5-coder:0.5b`, a very small model that runs on a laptop. It is the bottleneck, not the search: the tables it needed were almost always in the prompt. I expect a stronger model to write better SQL, but that was not measured. The guard does not depend on the model.
+
 A question counts as correct only if the generated query returns the same result as the gold query
 (**execution accuracy**). The order of rows and columns is ignored; extra columns make it wrong.
 
